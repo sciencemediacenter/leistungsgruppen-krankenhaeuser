@@ -1,0 +1,10 @@
+IK,Standortnummer,Name_Krankenhaus,beantragender_Standort_Name,Bundesland,Kreis,Leistungsgruppe,Leistungsgruppe_Id,beantragte_Fallzahl,genehmigte_Fallzahl,Zuweisung_ab,Zuweisung_bis,Bemerkung,historische_fallzahl,mm_leistungsbereich,Mindestmenge_2027,Ort,lat,lon,Zuweisungstyp,status,intensiv_stufe
+260730161,771621000,Universitätsmedizin der Johannes Gutenberg-Universität Mainz,Universitätsmedizin der Johannes Gutenberg-Universität Mainz,Rheinland-Pfalz,Mainz,Pankreastransplantation,63,,,,,,,,,Mainz,49.99295,8.259166,Fallzahl,zugewiesen,
+260510381,771967000,Universitätsklinikum Essen AöR,Universitätsklinikum Essen,Nordrhein-Westfalen,Essen,Pankreastransplantation,63,4,0,,,,,,,"Essen, Ruhr",51.43627,6.989787,Fallzahl,abgelehnt,
+260530103,772247000,Universitätsklinikum Bonn AöR,Universitätsklinikum Bonn - Campus Venusberg,Nordrhein-Westfalen,Bonn,Pankreastransplantation,63,10,0,,,,,,,Bonn,50.70153,7.102468,Fallzahl,abgelehnt,
+260550131,772432000,Universitätskliniken Münster AöR,Universitätsklinikum Münster,Nordrhein-Westfalen,Münster,Pankreastransplantation,63,31,7,,,,,,,"Münster, Westfalen",51.9612,7.595886,Fallzahl,zugewiesen,
+260612124,772858000,Universitätsklinikum Frankfurt,Universitätsklinikum Frankfurt,Hessen,"Frankfurt am Main, Stadt",Pankreastransplantation,63,,,,,,,,,Frankfurt am Main,50.09543,8.661681,Fallzahl,zugewiesen,
+261600736,772874000,Universitätsklinikum Jena,"Universitätsklinikum Jena, Standort Jena Lobeda",Thüringen,Jena,Pankreastransplantation,63,,1,,,,,,,Jena,50.88527,11.62147,Fallzahl,zugewiesen,
+260591608,772932000,Universitätsklinikum'Knappschaftskrankenhaus Bochum-Langendreer,Universitätsklinikum Knappschaftskrankenhaus Bochum,Nordrhein-Westfalen,Bochum,Pankreastransplantation,63,30,24,,,,,,,Bochum,51.46435,7.327428,Fallzahl,zugewiesen,
+260530283,773491000,Universitätsklinikum Köln AöR,Uniklinik Köln,Nordrhein-Westfalen,Köln,Pankreastransplantation,63,2,3,,,,,,,Köln,50.92331,6.917503,Fallzahl,zugewiesen,
+260200013,773675000,Universitätsklinikum Hamburg-Eppendorf (UKE),Universitätsklinikum Hamburg-Eppendorf,Hamburg,Hamburg,Pankreastransplantation,63,,20,,,,,,,Hamburg,53.58991,9.974762,Fallzahl,zugewiesen,

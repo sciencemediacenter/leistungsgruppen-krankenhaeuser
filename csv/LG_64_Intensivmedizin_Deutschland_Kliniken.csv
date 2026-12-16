@@ -1,0 +1,704 @@
+IK,Standortnummer,Name_Krankenhaus,beantragender_Standort_Name,Bundesland,Kreis,Leistungsgruppe,Leistungsgruppe_Id,beantragte_Fallzahl,genehmigte_Fallzahl,Zuweisung_ab,Zuweisung_bis,Bemerkung,historische_fallzahl,mm_leistungsbereich,Mindestmenge_2027,Ort,lat,lon,Zuweisungstyp,status,intensiv_stufe
+260590071,771001000,Katholisches Klinikum Bochum,Katholisches Klinikum Bochum - Martin-Luther-Krankenhaus Wattenscheid,Nordrhein-Westfalen,Bochum,Intensivmedizin,64,320,,,,,,,,Bochum,51.4826,7.143526,Stufen,zugewiesen,komplex
+260511166,771055000,St. Marien-Krankenhaus,St.Marien-Krankenhaus Ratingen,Nordrhein-Westfalen,Mettmann,Intensivmedizin,64,270,,,,,,,,Ratingen,51.30024,6.852115,Stufen,abgelehnt,
+260570603,771056000,Herz- und Diabeteszentrum Nordrhein-Westfalen,Herz- und Diabeteszentrum Nordrhein-Westfalen,Nordrhein-Westfalen,Minden-Lübbecke,Intensivmedizin,64,5900,,,,,,,,Bad Oeynhausen,52.19184,8.795144,Stufen,zugewiesen,hochkomplex
+260730309,771057000,Diakonissen-Stiftungs-Krankenhaus Speyer,Diakonissen-Stiftungs-Krankenhaus Speyer,Rheinland-Pfalz,Speyer,Intensivmedizin,64,,,,,,,,,Speyer,49.31058,8.435868,Stufen,zugewiesen,
+260640480,771061000,GPR Klinikum Rüsselsheim,GPR Klinikum Rüsselsheim,Hessen,Landkreis Groß-Gerau,Intensivmedizin,64,,,,,,,,,Rüsselsheim,49.98336,8.423936,Stufen,zugewiesen,
+260620022,771064000,Vitos Orthopädische Klinik Kassel,Vitos Orthopädische Klinik Kassel,Hessen,"Kassel, documenta-Stadt",Intensivmedizin,64,,,,,,,,,"Kassel, Hess",51.31234,9.430254,Stufen,zugewiesen,
+260911810,771065000,Urologische Klinik München - Planegg,Urologische Klinik München-Planegg,Bayern,München,Intensivmedizin,64,,,,,,,,,Planegg,48.10879,11.41507,Stufen,zugewiesen,
+260940416,771070000,Helios Frankenwaldklinik Kronach,HELIOS Frankenwaldklinik Kronach,Bayern,Kronach,Intensivmedizin,64,,,,,,,,,"Kronach, Oberfr",50.2436,11.33251,Stufen,zugewiesen,
+260590925,771071000,DGD Lungenklinik Hemer,DGD Lungenklinik Hemer,Nordrhein-Westfalen,Märkischer Kreis,Intensivmedizin,64,1200,,,,,,,,Hemer,51.39282,7.765916,Stufen,zugewiesen,komplex
+260530988,771072000,St. Elisabeth-Krankenhaus,St. Elisabeth Krankenhaus Geilenkirchen,Nordrhein-Westfalen,Kreis: Heinsberg,Intensivmedizin,64,,,,,,,,,Geilenkirchen,50.96569,6.123836,Stufen,zugewiesen,hochkomplex
+260950179,771076000,Kliniken Dr. Erler,"Klinik Dr. Erler, Nürnberg",Bayern,Nürnberg,Intensivmedizin,64,,,,,,,,,"Nürnberg, Mittelfranken",49.45377,11.06758,Stufen,zugewiesen,
+260551132,771077000,Josephs-Hospital,Josephs-Hospital Warendorf,Nordrhein-Westfalen,Warendorf,Intensivmedizin,64,2300,,,,,,,,Warendorf,51.96087,8.002703,Stufen,zugewiesen,hochkomplex
+260570306,771078000,Kreiskliniken Herford-Bünde,Lukas-Krankenhaus Bünde,Nordrhein-Westfalen,Herford,Intensivmedizin,64,2400,,,,,,,,Bünde,52.19827,8.593982,Stufen,zugewiesen,hochkomplex
+260511587,771079000,St. Josef-Hospital,Sankt Josef-Hospital,Nordrhein-Westfalen,Wesel,Intensivmedizin,64,745,,,,,,,,Xanten,51.64319,6.452771,Stufen,zugewiesen,komplex
+260913468,771084000,München Klinik - Neuperlach,München Klinik Neuperlach,Bayern,München,Intensivmedizin,64,,,,,,,,,München,48.0954,11.65651,Stufen,zugewiesen,
+260940449,771090000,Klinikum Kulmbach,Klinikum Kulmbach,Bayern,Kulmbach,Intensivmedizin,64,,,,,,,,,Kulmbach,50.11841,11.46602,Stufen,zugewiesen,
+260960547,771093000,Haßberg-Kliniken,Haßberg-Kliniken -Haus Haßfurt-,Bayern,Haßberge,Intensivmedizin,64,,,,,,,,,Haßfurt,50.04036,10.5148,Stufen,zugewiesen,
+261600883,771095000,HELIOS Klinikum Meiningen,Helios Klinikum Meiningen,Thüringen,Schmalkalden-Meiningen,Intensivmedizin,64,,,,,,,,,Meiningen,50.55777,10.39715,Stufen,zugewiesen,
+260930414,771098000,Kreisklinik Wörth an der Donau,Kreisklinik Wörth a.d. Donau,Bayern,Regensburg,Intensivmedizin,64,,,,,,,,,Wörth an der Donau,48.99902,12.39925,Stufen,zugewiesen,
+261000013,771100000,Klinikum saarbrücken,Klinikum Saarbrücken,Saarland,Regionalverband Saarbrücken,Intensivmedizin,64,,,,,,,,,Saarbrücken,49.22107,6.996766,Stufen,zugewiesen,
+260511565,771102000,Ev. Krankenhaus,Ev. Krankenhaus Wesel,Nordrhein-Westfalen,Wesel,Intensivmedizin,64,375,,,,,,,,Wesel am Rhein,51.66008,6.654884,Stufen,zugewiesen,hochkomplex
+260590242,771105000,Knappschaftskrankenhaus Lütgendortmund,Knappschaftskrankenhaus Lütgendortmund,Nordrhein-Westfalen,Dortmund,Intensivmedizin,64,550,,,,,,,,Dortmund,51.50198,7.330142,Stufen,zugewiesen,Intensivmedizin
+260591619,771106000,Klinikum Westfalen,Hellmig-Krankenhaus Kamen,Nordrhein-Westfalen,Unna,Intensivmedizin,64,650,,,,,,,,"Kamen, Westfalen",51.59545,7.662779,Stufen,zugewiesen,hochkomplex
+260591619,771107000,Klinikum Westfalen,Klinik am Park Lünen-Brambauer,Nordrhein-Westfalen,Unna,Intensivmedizin,64,1100,,,,,,,,Lünen,51.58997,7.44147,Stufen,zugewiesen,hochkomplex
+260591619,771108000,Klinikum Westfalen,Knappschaftskrankenhaus Dortmund,Nordrhein-Westfalen,Dortmund,Intensivmedizin,64,1600,,,,,,,,Dortmund,51.52003,7.533151,Stufen,zugewiesen,hochkomplex
+260730412,771109000,Kreiskrankenhaus Grünstadt,Kreiskrankenhaus Grünstadt,Rheinland-Pfalz,Bad Dürkheim,Intensivmedizin,64,,,,,,,,,Grünstadt,49.56386,8.157812,Stufen,zugewiesen,
+260930492,771113000,Krankenhaus St. Barbara Schwandorf,St. Barbara Krankenhaus Schwandorf,Bayern,Schwandorf,Intensivmedizin,64,,,,,,,,,"Schwandorf, Bayern",49.31651,12.11444,Stufen,zugewiesen,
+260530682,771115000,St. Augustinus-Krankenhaus,St. Augustinus Krankenhaus,Nordrhein-Westfalen,Kreis: Düren,Intensivmedizin,64,1160,,,,,,,,"Düren, Rheinland",50.77035,6.487881,Stufen,zugewiesen,hochkomplex
+260550186,771116000,EVK Münster - Alexianer Johannisstift,EVK Münster Alexianer Johannisstift,Nordrhein-Westfalen,Münster,Intensivmedizin,64,300,,,,,,,,"Münster, Westfalen",51.97264,7.624687,Stufen,abgelehnt,
+260710748,771119000,St. Nikolaus-Stiftshospital,St. Nikolaus-Stiftshospital,Rheinland-Pfalz,Mayen-Koblenz,Intensivmedizin,64,,,,,,,,,Andernach,50.44037,7.404746,Stufen,zugewiesen,
+260510611,771123000,Krankenhaus Maria-Hilf Krefeld,Krankenhaus Maria-Hilf Krefeld,Nordrhein-Westfalen,Krefeld,Intensivmedizin,64,938,,,,,,,,Krefeld,51.32575,6.584695,Stufen,zugewiesen,hochkomplex
+260940198,771124000,Sana Klinikum Hof,Sana Klinikum Hof,Bayern,Hof,Intensivmedizin,64,,,,,,,,,"Hof, Saale",50.30271,11.9153,Stufen,zugewiesen,
+260900407,771125000,RHÖN-KLINIKUM Campus Bad Neustadt,RHÖN-KLINIKUM Campus Bad Neustadt a.d. Saale,Bayern,Rhön-Grabfeld,Intensivmedizin,64,,,,,,,,,Bad Neustadt a. d. Saale,50.32355,10.23571,Stufen,zugewiesen,
+260620271,771129000,Klinikum Bad Hersfeld,Klinikum Bad Hersfeld,Hessen,Landkreis Hersfeld-Rotenburg,Intensivmedizin,64,,,,,,,,,Bad Hersfeld,50.87602,9.714173,Stufen,zugewiesen,
+260930061,771144000,Caritas-Krankenhaus St. Josef,Krankenhaus St. Josef Regensburg,Bayern,Regensburg,Intensivmedizin,64,,,,,,,,,Regensburg,49.00702,12.11844,Stufen,zugewiesen,
+260911239,771151000,Klinikum Landkreis Erding,Klinikum Landkreis Erding,Bayern,Erding,Intensivmedizin,64,,,,,,,,,Erding,48.29461,11.89617,Stufen,zugewiesen,
+260570486,771162000,Klinikum Lippe,Klinikum Lippe - Lemgo,Nordrhein-Westfalen,Lippe,Intensivmedizin,64,911,,,,,,,,Lemgo,52.03754,8.901256,Stufen,zugewiesen,hochkomplex
+260590798,771166000,Fachkrankenhaus Kloster Grafschaft,Fachkrankenhaus Kloster Grafschaft,Nordrhein-Westfalen,Hochsauerlandkreis,Intensivmedizin,64,500,,,,,,,,Schmallenberg,51.14413,8.325611,Stufen,zugewiesen,hochkomplex
+261000331,771167000,Marienhaus Klinikum St. Elisabeth Saarlouis,Marienhaus Klinikum St. Elisabeth Saarlouis,Saarland,Saarlouis,Intensivmedizin,64,,,,,,,,,Saarlouis,49.3152,6.756521,Stufen,zugewiesen,
+260920606,771168000,Arberlandklinik Viechtach,ARBERLANDKlinik Viechtach,Bayern,Regen,Intensivmedizin,64,,,,,,,,,Viechtach,49.08542,12.87584,Stufen,zugewiesen,
+260530012,771173000,Universitätsklinikum Aachen AöR,Franziskus,Nordrhein-Westfalen,Kreis: Städteregion Aachen (einschl. Stadt Aachen),Intensivmedizin,64,,,,,,,,,Aachen,50.76545,6.069213,Stufen,zugewiesen,Intensivmedizin
+260950523,771174000,Klinikum Altmühlfranken Gunzenhausen,Klinikum Altmühlfranken Gunzenhausen,Bayern,Weißenburg-Gunzenhausen,Intensivmedizin,64,,,,,,,,,Gunzenhausen am Altmühlsee,49.10758,10.77412,Stufen,zugewiesen,
+260510871,771176000,Städt. Klinikum Solingen,Städtisches Klinikum Solingen,Nordrhein-Westfalen,Solingen,Intensivmedizin,64,2600,,,,,,,,Solingen,51.1855,7.069405,Stufen,zugewiesen,hochkomplex
+260570113,771179000,Klinikum Gütersloh,Klinikum Gütersloh,Nordrhein-Westfalen,Gütersloh,Intensivmedizin,64,2096,,,,,,,,Gütersloh,51.89767,8.383289,Stufen,zugewiesen,hochkomplex
+260530498,771183000,Ev. Krankenhaus - Kalk,Evangelisches Krankenhaus Kalk,Nordrhein-Westfalen,Kreis: Köln,Intensivmedizin,64,2500,,,,,,,,Köln,50.94137,7.009345,Stufen,zugewiesen,hochkomplex
+260570486,771184000,Klinikum Lippe,Klinikum Lippe - Detmold,Nordrhein-Westfalen,Lippe,Intensivmedizin,64,2311,,,,,,,,Detmold,51.94182,8.878952,Stufen,zugewiesen,hochkomplex
+260950419,771186000,Krankenhäuser Nürnberger Land,Krankenhaus Lauf a.d. Pegnitz,Bayern,Nürnberger Land,Intensivmedizin,64,,,,,,,,,Lauf an der Pegnitz,49.52008,11.27924,Stufen,zugewiesen,
+260920617,771187000,Arberlandklinik Zwiesel,ARBERLANDKlinik Zwiesel,Bayern,Regen,Intensivmedizin,64,,,,,,,,,Zwiesel,49.00745,13.21773,Stufen,zugewiesen,
+260550460,771191000,Christophorus-Kliniken,"Christophorus-Kliniken Coesfeld, Betriebsstelle Coesfeld",Nordrhein-Westfalen,Coesfeld,Intensivmedizin,64,450,,,,,,,,Coesfeld,51.94403,7.170287,Stufen,zugewiesen,hochkomplex
+260550460,771192000,Christophorus-Kliniken,"Christophorus-Kliniken Coesfeld, Betriebsstelle Dülmen",Nordrhein-Westfalen,Coesfeld,Intensivmedizin,64,350,,,,,,,,Dülmen,51.82742,7.280107,Stufen,zugewiesen,komplex
+260550460,771193000,Christophorus-Kliniken,"Christophorus-Kliniken Coesfeld, Betriebsstelle Nottuln",Nordrhein-Westfalen,Coesfeld,Intensivmedizin,64,150,,,,,,,,Nottuln,51.93338,7.353879,Stufen,zugewiesen,Intensivmedizin
+260620180,771197000,Herz-Jesu-Krankenhaus Fulda,Herz-Jesu-Krankenhaus Fulda,Hessen,Landkreis Fulda,Intensivmedizin,64,,,,,,,,,Fulda,50.56244,9.674081,Stufen,zugewiesen,
+260570885,771201000,Brüderkrankenhaus St. Josef,Brüderkrankenhaus St. Josef Paderborn,Nordrhein-Westfalen,Paderborn,Intensivmedizin,64,1600,,,,,,,,Paderborn,51.71051,8.759642,Stufen,zugewiesen,hochkomplex
+260590709,771209000,St. Marien-Hospital Marsberg,St.-Marien-Hospital Marsberg,Nordrhein-Westfalen,Hochsauerlandkreis,Intensivmedizin,64,600,,,,,,,,Marsberg,51.46525,8.844153,Stufen,zugewiesen,Intensivmedizin
+260710087,771220000,Marienhaus Klinikum im Kreis Ahrweiler,Marienhaus Klinikum im Kreis Ahrweiler - Krankenhaus Maria Hilf,Rheinland-Pfalz,Ahrweiler,Intensivmedizin,64,,,,,,,,,Bad Neuenahr-Ahrweiler,50.54095,7.127765,Stufen,zugewiesen,
+260970173,771223000,Klinikverbund Allgäu,Klinik Immenstadt,Bayern,Oberallgäu,Intensivmedizin,64,,,,,,,,,Immenstadt i. Allgäu,47.5626,10.22786,Stufen,zugewiesen,
+260511509,771226000,St. Josef-Krankenhaus,St. Josef Krankenhaus Moers,Nordrhein-Westfalen,Wesel,Intensivmedizin,64,1400,,,,,,,,Moers,51.44555,6.639752,Stufen,zugewiesen,hochkomplex
+260511393,771230000,LVR-Klinik für Orthopädie Viersen,LVR-Klinik für Orthopädie Viersen,Nordrhein-Westfalen,Viersen,Intensivmedizin,64,,,,,,,,,Viersen,51.29101,6.351467,Stufen,zugewiesen,Intensivmedizin
+261600521,771235000,Hufeland Klinikum,"Hufeland Klinikum, Standort Mühlhausen",Thüringen,Unstrut-Hainich-Kreis,Intensivmedizin,64,,,,,,,,,Mühlhausen/Thüringen,51.20124,10.46685,Stufen,zugewiesen,
+261600521,771236000,Hufeland Klinikum,"Hufeland Klinikum, Standort Bad Langensalza",Thüringen,Unstrut-Hainich-Kreis,Intensivmedizin,64,,,,,,,,,Bad Langensalza,51.10571,10.64967,Stufen,zugewiesen,
+260610097,771237000,Krankenhaus Nordwest,Krankenhaus Nordwest Frankfurt,Hessen,"Frankfurt am Main, Stadt",Intensivmedizin,64,,,,,,,,,Frankfurt,50.15054,8.618339,Stufen,zugewiesen,
+260610133,771238000,Hospital zum Heiligen Geist,Hospital zum heiligen Geist Frankfurt,Hessen,"Frankfurt am Main, Stadt",Intensivmedizin,64,,,,,,,,,Frankfurt am Main,50.1106,8.692804,Stufen,zugewiesen,
+260570044,771239000,Ev. Klinikum Bethel,Ev .Klinikum Bethel - Standort Johannesstift,Nordrhein-Westfalen,Bielefeld,Intensivmedizin,64,1400,,,,,,,,Bielefeld,52.04168,8.541192,Stufen,zugewiesen,hochkomplex
+260530524,771240000,Krankenhaus Porz am Rhein,Krankenhaus Porz am Rhein,Nordrhein-Westfalen,Kreis: Köln,Intensivmedizin,64,2000,,,,,,,,Köln,50.89267,7.051347,Stufen,zugewiesen,hochkomplex
+260530502,771243000,Ev. Krankenhaus Köln Weyertal,Evangelisches Krankenhaus Köln-Weyertal,Nordrhein-Westfalen,Kreis: Köln,Intensivmedizin,64,810,,,,,,,,Köln,50.92757,6.924943,Stufen,zugewiesen,komplex
+260511111,771247000,GFO Kliniken Mettmann-Süd,GFO Klinik Langefeld St. Martinus Krankenhaus (Flächenstandort GFO Kliniken Mettmann-Süd mit b)),Nordrhein-Westfalen,Mettmann,Intensivmedizin,64,298,,,,,,,,Langenfeld(Rheinland),51.13052,6.942113,Stufen,zugewiesen,Intensivmedizin
+260510325,771251000,Ev. Klinikum Niederrhein,Evangelisches Krankenhaus Duisburg-Nord,Nordrhein-Westfalen,Duisburg,Intensivmedizin,64,2500,,,,,,,,Duisburg,51.51499,6.766582,Stufen,zugewiesen,hochkomplex
+260510325,771252000,Ev. Klinikum Niederrhein,Johanniter Krankenhaus Oberhausen,Nordrhein-Westfalen,Oberhausen,Intensivmedizin,64,800,,,,,,,,"Oberhausen, Rheinland",51.5097,6.854231,Stufen,zugewiesen,hochkomplex
+260510325,771253000,Ev. Klinikum Niederrhein,Herzzentrum Duisburg,Nordrhein-Westfalen,Duisburg,Intensivmedizin,64,,,,,,,,,Duisburg,51.46237,6.77576,Stufen,abgelehnt,
+260920092,771254000,Barmherzige Brüder Klinikum St. Elisabeth Straubing,"Barmherzige Brüder Klinikum St. Elisabeth, Straubing",Bayern,Straubing-Bogen,Intensivmedizin,64,,,,,,,,,Straubing,48.88658,12.59177,Stufen,zugewiesen,
+260510325,771258000,Ev. Klinikum Niederrhein,Evangelisches Krankenhaus Dinslaken,Nordrhein-Westfalen,Wesel,Intensivmedizin,64,1000,,,,,,,,Dinslaken,51.5588,6.731091,Stufen,zugewiesen,hochkomplex
+260510826,771259000,Sana-Klinikum Remscheid,Sana-Klinikum Remscheid,Nordrhein-Westfalen,Remscheid,Intensivmedizin,64,2212,,,,,,,,Remscheid,51.16162,7.188715,Stufen,zugewiesen,hochkomplex
+261000386,771261000,Universitätsklinikum des Saarlandes,Universitätsklinikum des Saarlandes,Saarland,Saarpfalz-Kreis,Intensivmedizin,64,,,,,,,,,"Homburg, Saar",49.30952,7.34514,Stufen,zugewiesen,
+260530671,771262000,St. Marien-Hospital Düren,St. Marien-Hospital,Nordrhein-Westfalen,Kreis: Düren,Intensivmedizin,64,1400,,,,,,,,"Düren, Rheinland",50.82242,6.46668,Stufen,zugewiesen,hochkomplex
+260511144,771265000,Ev. Krankenhaus,Evangelisches Krankenhaus Mettmann,Nordrhein-Westfalen,Mettmann,Intensivmedizin,64,1050,,,,,,,,Mettmann,51.25074,6.970764,Stufen,zugewiesen,hochkomplex
+260531193,771266000,Krankenhaus Wermelskirchen,Krankenhaus Wermelskirchen,Nordrhein-Westfalen,Kreis: Rheinisch-Bergischer Kreis,Intensivmedizin,64,1100,,,,,,,,Wermelskirchen,51.13474,7.221927,Stufen,zugewiesen,komplex
+260660134,771267000,Herz-Kreislauf-Zentrum Klinikum Hersfeld-Rotenburg,Herz- und Kreislaufzentrum Rotenburg,Hessen,Landkreis Hersfeld-Rotenburg,Intensivmedizin,64,,,,,,,,,Rotenburg an der Fulda,51.00477,9.73737,Stufen,zugewiesen,
+260920639,771269000,Krankenhaus Eggenfelden,Kreiskrankenhaus Eggenfelden,Bayern,Rottal-Inn,Intensivmedizin,64,,,,,,,,,Eggenfelden,48.41335,12.76091,Stufen,zugewiesen,
+260550277,771284000,Klinikum Westmünsterland,St. Marien-Krankenhaus Ahaus,Nordrhein-Westfalen,Borken,Intensivmedizin,64,1933,,,,,,,,Ahaus,52.0688,6.992941,Stufen,zugewiesen,komplex
+260550277,771286000,Klinikum Westmünsterland,St. Agnes-Hospital Bocholt,Nordrhein-Westfalen,Borken,Intensivmedizin,64,1849,,,,,,,,Bocholt,51.85522,6.627452,Stufen,zugewiesen,hochkomplex
+260550277,771288000,Klinikum Westmünsterland,St. Marien-Hospital Borken,Nordrhein-Westfalen,Borken,Intensivmedizin,64,1000,,,,,,,,"Borken, Westfalen",51.842,6.861078,Stufen,zugewiesen,komplex
+260712012,771294000,Kamillus Klinik Asbach,Kamillus Klinik,Rheinland-Pfalz,Neuwied,Intensivmedizin,64,,,,,,,,,"Asbach, Westerwald",50.66756,7.424713,Stufen,zugewiesen,
+260550313,771299000,St. Antonius-Hospital,St. Antonius-Hospital Gronau,Nordrhein-Westfalen,Borken,Intensivmedizin,64,1500,,,,,,,,Gronau,52.20831,7.02068,Stufen,zugewiesen,komplex
+260711852,771301000,Katholisches Klinikum Koblenz Montabaur,"Katholisches Klinikum Koblenz - Montabaur, Standort Koblenz",Rheinland-Pfalz,Koblenz,Intensivmedizin,64,,,,,,,,,Koblenz am Rhein,50.35427,7.587126,Stufen,zugewiesen,
+260551449,771304000,Helios Klinik Lengerich,Helios Klinik Lengerich,Nordrhein-Westfalen,Steinfurt,Intensivmedizin,64,707,,,,,,,,"Lengerich, Westfalen",52.19879,7.843792,Stufen,zugewiesen,komplex
+260550621,771306000,Kath. Kliniken Emscher-Lippe,"Kath. Kliniken Emscher-Lippe, Betriebsstelle Gladbeck",Nordrhein-Westfalen,Recklinghausen,Intensivmedizin,64,1200,,,,,,,,Gladbeck,51.57421,6.987963,Stufen,zugewiesen,hochkomplex
+260940520,771308000,Kommunalunternehmen Klinikum Fichtelgebirge,Klinikum Fichtelgebirge Marktredwitz,Bayern,Wunsiedel i.Fichtelgebirge,Intensivmedizin,64,,,,,,,,,Marktredwitz,50.00179,12.06703,Stufen,zugewiesen,
+260511805,771311000,Krankenhaus Mörsenbroich-Rath,Augusta-Krankenhaus Düsseldorf,Nordrhein-Westfalen,Düsseldorf,Intensivmedizin,64,1000,,,,,,,,Düsseldorf,51.26662,6.824413,Stufen,zugewiesen,hochkomplex
+260620475,771338000,DGD Diakonie- Krankenhaus Wehrda,Diakonie-Krankenhaus Marburg-Wehrda,Hessen,Landkreis Marburg-Biedenkopf,Intensivmedizin,64,,,,,,,,,Marburg,50.83054,8.761592,Stufen,zugewiesen,
+260612124,771347000,Universitätsklinikum Frankfurt,Universitätsklinikum Frankfurt Schiffer Campus,Hessen,"Frankfurt am Main, Stadt",Intensivmedizin,64,,,,,,,,,Frankfurt am Main,50.10669,8.68367,Stufen,zugewiesen,
+260711852,771348000,Katholisches Klinikum Koblenz Montabaur,"Katholisches Klinikum Koblenz - Montabaur, Standort Montabaur",Rheinland-Pfalz,Westerwaldkreis,Intensivmedizin,64,,,,,,,,,Montabaur,50.43137,7.831786,Stufen,zugewiesen,
+260960796,771351000,Orthopädisches Krankenhaus Schloss Werneck,Orthopädisches Krankenhaus Schloss Werneck,Bayern,Schweinfurt,Intensivmedizin,64,,,,,,,,,Werneck,49.98016,10.10137,Stufen,zugewiesen,
+260570794,771354000,Karl-Hansen-Klinik,Karl-Hansen-Klinik,Nordrhein-Westfalen,Paderborn,Intensivmedizin,64,292,,,,,,,,Bad Lippspringe,51.78248,8.826894,Stufen,zugewiesen,Intensivmedizin
+260950727,771357000,Klinikum Altmühlfranken Weißenburg,Klinikum Altmühlfranken Weißenburg,Bayern,Weißenburg-Gunzenhausen,Intensivmedizin,64,,,,,,,,,Weißenburg in Bayern,49.03443,10.98482,Stufen,zugewiesen,
+260200320,771358000,Helios ENDO-Klinik Hamburg,Helios ENDO-Klinik Hamburg,Hamburg,Hamburg,Intensivmedizin,64,,,,,,,,,Hamburg,53.55091,9.95519,Stufen,zugewiesen,Intensivmedizin
+260950099,771374000,Klinikum Nürnberg,Klinikum Nürnberg -Betriebsstätte Nord-,Bayern,Nürnberg,Intensivmedizin,64,,,,,,,,,"Nürnberg, Mittelfranken",49.46318,11.06341,Stufen,zugewiesen,
+260950099,771375000,Klinikum Nürnberg,Klinikum Nürnberg -Betriebsstätte Süd-,Bayern,Nürnberg,Intensivmedizin,64,,,,,,,,,"Nürnberg, Mittelfranken",49.41301,11.14925,Stufen,zugewiesen,
+260970970,771379000,St. Vinzenz Klinik Pfronten im Allgäu,St. Vinzenz Klinik,Bayern,Ostallgäu,Intensivmedizin,64,,,,,,,,,Pfronten,47.58449,10.55749,Stufen,zugewiesen,
+260950066,771393000,Malteser Waldkrankenhaus St. Marien,"Waldkrankenhaus St. Marien, Erlangen",Bayern,Erlangen,Intensivmedizin,64,,,,,,,,,Erlangen,49.61041,11.01982,Stufen,zugewiesen,
+260591506,771395000,KLW St. Paulus,St. Marien Hospital Lünen,Nordrhein-Westfalen,Unna,Intensivmedizin,64,3495,,,,,,,,Lünen,51.61906,7.519006,Stufen,zugewiesen,hochkomplex
+260591506,771396000,KLW St. Paulus,St. Christophorus Krankenhaus Werne,Nordrhein-Westfalen,Unna,Intensivmedizin,64,1163,,,,,,,,Werne,51.67543,7.617157,Stufen,zugewiesen,Intensivmedizin
+260611156,771397000,Kreiskrankenhaus Weilburg,Kreiskrankenhaus Weilburg,Hessen,Landkreis Limburg-Weilburg,Intensivmedizin,64,,,,,,,,,Weilburg,50.4857,8.252863,Stufen,zugewiesen,
+260610360,771398000,Ketteler Krankenhaus,Ketteler Krankenhaus Offenbach,Hessen,"Offenbach am Main, Stadt",Intensivmedizin,64,,,,,,,,,Offenbach am Main,50.0949,8.784797,Stufen,zugewiesen,
+260511111,771411000,GFO Kliniken Mettmann-Süd,St. Josefs Krankenhaus Hilden (Flächenstandort GFO Kliniken Mettmann-Süd mit a)),Nordrhein-Westfalen,Mettmann,Intensivmedizin,64,550,,,,,,,,Hilden,51.16852,6.942882,Stufen,abgelehnt,
+260970549,771419000,Asklepios Klinik Lindau,Asklepios Klinik Lindau,Bayern,Lindau (Bodensee),Intensivmedizin,64,,,,,,,,,Lindau(Bodensee),47.56359,9.683593,Stufen,zugewiesen,
+260940029,771420000,Klinikum Bamberg,Klinikum Bamberg -Betriebsstätte am Bruderwald-,Bayern,Bamberg,Intensivmedizin,64,,,,,,,,,Bamberg,49.86772,10.89106,Stufen,zugewiesen,
+260610031,771432000,Stiftung Alice-Hospital vom Roten Kreuz zu Darmstadt,Alice-Hospital Darmstadt,Hessen,"Darmstadt, Wissenschaftsstadt",Intensivmedizin,64,,,,,,,,,Darmstadt,49.87747,8.664816,Stufen,zugewiesen,
+260910604,771433000,HNO-Klinik Bogenhausen Dr. Gaertner,Privatklinik Dr. Gaertner,Bayern,München,Intensivmedizin,64,,,,,,,,,München,48.14392,11.60643,Stufen,zugewiesen,
+260530012,771450000,Universitätsklinikum Aachen AöR,Universitätsklinikum Aachen (incl. TK Allgemeinpsychiatrie & TK KiJu Psychiatrie und -psychotherapie),Nordrhein-Westfalen,Kreis: Städteregion Aachen (einschl. Stadt Aachen),Intensivmedizin,64,,,,,,,,,Aachen,50.77622,6.043888,Stufen,zugewiesen,hochkomplex
+260511417,771451000,St. Irmgardis-Krankenhaus Süchteln,St. Irmgardis Krankenhaus Süchteln,Nordrhein-Westfalen,Viersen,Intensivmedizin,64,660,,,,,,,,Viersen,51.28572,6.375237,Stufen,zugewiesen,Intensivmedizin
+260900338,771453000,Klinik Hallerwiese-Cnopfsche Kinderklinik,Klinik Hallerwiese -Cnopf'sche Kinderklinik Nürnberg,Bayern,Nürnberg,Intensivmedizin,64,,,,,,,,,"Nürnberg, Mittelfranken",49.45695,11.06657,Stufen,zugewiesen,
+260531104,771457000,Sana Krankenhaus Radevormwald,Sana Krankenhaus Radevormwald,Nordrhein-Westfalen,Kreis: Oberbergischer Kreis,Intensivmedizin,64,658,,,,,,,,Radevormwald,51.19861,7.35101,Stufen,zugewiesen,Intensivmedizin
+260720034,771463000,Klinikum Mutterhaus der Borromäerinnen,Klinikum Mutterhaus der Borromäerinnen - Standort Mitte/Nord,Rheinland-Pfalz,Trier,Intensivmedizin,64,,,,,,,,,Trier,49.75448,6.630994,Stufen,zugewiesen,
+260591517,771493000,Marienkrankenhaus Schwerte,Marienkrankenhaus Schwerte,Nordrhein-Westfalen,Unna,Intensivmedizin,64,1475,,,,,,,,Schwerte,51.44376,7.567519,Stufen,zugewiesen,Intensivmedizin
+260200217,771495000,BG Klinikum Hamburg,BG Klinikum Hamburg,Hamburg,Hamburg,Intensivmedizin,64,,,,,,,,,Hamburg,53.50611,10.17721,Stufen,zugewiesen,hochkomplex
+260511280,771507000,Johanna-Etienne-Krankenhaus,Johanna-Etienne-Krankenhaus,Nordrhein-Westfalen,Rhein-Kreis Neuss,Intensivmedizin,64,2400,,,,,,,,Neuss,51.21367,6.658748,Stufen,zugewiesen,hochkomplex
+260530831,771510000,Dreifaltigkeits-Krankenhaus,Dreifaltigkeits-Krankenhaus Wesseling,Nordrhein-Westfalen,Kreis: Rhein-Erft-Kreis,Intensivmedizin,64,950,,,,,,,,"Wesseling, Rheinland",50.82212,6.986273,Stufen,zugewiesen,hochkomplex
+260511359,771516000,Städtisches Krankenhaus Nettetal,Städt. Krankenhaus Nettetal,Nordrhein-Westfalen,Viersen,Intensivmedizin,64,400,,,,,,,,Nettetal,51.30935,6.271489,Stufen,zugewiesen,komplex
+260730014,771517000,Stadtklinik Frankenthal,Stadtklinik Frankenthal,Rheinland-Pfalz,Frankenthal (Pfalz),Intensivmedizin,64,,,,,,,,,Frankenthal(Pfalz),49.54297,8.330806,Stufen,zugewiesen,
+260950384,771521000,Krankenhaus Rummelsberg,"Krankenhaus Rummelsberg, Schwarzenbruck",Bayern,Nürnberger Land,Intensivmedizin,64,,,,,,,,,Schwarzenbruck,49.36213,11.26395,Stufen,zugewiesen,
+260550153,771527000,Herz-Jesu-Krankenhaus,Herz-Jesu-Krankenhaus Hiltrup,Nordrhein-Westfalen,Münster,Intensivmedizin,64,1200,,,,,,,,"Münster, Westfalen",51.90861,7.634223,Stufen,zugewiesen,hochkomplex
+260960046,771529000,Leopoldina-Krankenhaus der Stadt Schweinfurt,Leopoldina Krankenhaus der Stadt Schweinfurt,Bayern,Schweinfurt,Intensivmedizin,64,,,,,,,,,Schweinfurt,50.05194,10.24357,Stufen,zugewiesen,
+260590583,771535000,Helios Klinikum Schwelm,Helios Klinik Schwelm,Nordrhein-Westfalen,Ennepe-Ruhr-Kreis,Intensivmedizin,64,2200,,,,,,,,Schwelm,51.29345,7.311883,Stufen,zugewiesen,hochkomplex
+260641403,771536000,Asklepios Neurologische Klinik Falkenstein,Asklepios Neurologische Klinik Falkenstein Königstein,Hessen,Hochtaunuskreis,Intensivmedizin,64,,,,,,,,,Königstein im Taunus,50.1911,8.482941,Stufen,zugewiesen,
+260530773,771538000,Marien-Hospital,Marien-Hospital Erftstadt-Frauenthal,Nordrhein-Westfalen,Kreis: Rhein-Erft-Kreis,Intensivmedizin,64,600,,,,,,,,Erftstadt,50.80762,6.8092,Stufen,zugewiesen,hochkomplex
+261600428,771547000,Lungenklinik Neustadt,Lungenklinik Neustadt,Thüringen,Nordhausen,Intensivmedizin,64,,,,,,,,,Harztor - Neustadt,51.56,10.83984,Stufen,zugewiesen,
+260510256,771548000,Helios Klinikum Duisburg,Helios St. Johannes Klinik Duisburg,Nordrhein-Westfalen,Duisburg,Intensivmedizin,64,780,,,,,,,,Duisburg,51.48998,6.76089,Stufen,zugewiesen,hochkomplex
+260510256,771549000,Helios Klinikum Duisburg,Helios Marien Klinik,Nordrhein-Westfalen,Duisburg,Intensivmedizin,64,171,,,,,,,,Duisburg,51.41282,6.754675,Stufen,zugewiesen,komplex
+260960057,771550000,Krankenhaus St. Josef,Krankenhaus St. Josef Schweinfurt,Bayern,Schweinfurt,Intensivmedizin,64,,,,,,,,,Schweinfurt,50.04385,10.22556,Stufen,zugewiesen,
+260940381,771553000,Kliniken HochFranken,Klinik Naila,Bayern,Hof,Intensivmedizin,64,,,,,,,,,Naila,50.32475,11.72098,Stufen,zugewiesen,
+260912526,771554000,Krankenhaus Weilheim,Krankenhaus Weilheim,Bayern,Weilheim-Schongau,Intensivmedizin,64,,,,,,,,,Weilheim in Oberbayern,47.83741,11.14431,Stufen,zugewiesen,
+260510666,771555000,Kliniken Maria Hilf,Kliniken Maria Hilf,Nordrhein-Westfalen,Mönchengladbach,Intensivmedizin,64,3500,,,,,,,,Mönchengladbach,51.21847,6.419625,Stufen,zugewiesen,hochkomplex
+260610199,771561000,Frankfurter Rotkreuz-Kliniken,Klinik Rotes Kreuz Frankfurt,Hessen,"Frankfurt am Main, Stadt",Intensivmedizin,64,,,,,,,,,Frankfurt am Main,50.11693,8.697997,Stufen,zugewiesen,
+260510939,771562000,Cellitinnen-Klinikverbund St. Petrus und St. Josef,Cellitinnen-Krankenhaus St. Petrus,Nordrhein-Westfalen,Wuppertal,Intensivmedizin,64,1400,,,,,,,,Wuppertal,51.27553,7.191768,Stufen,zugewiesen,hochkomplex
+260510939,771563000,Cellitinnen-Klinikverbund St. Petrus und St. Josef,Cellitinnen-Krankenhaus St. Josef,Nordrhein-Westfalen,Wuppertal,Intensivmedizin,64,750,,,,,,,,Wuppertal,51.25984,7.143359,Stufen,zugewiesen,Intensivmedizin
+260611511,771569000,Kreiskrankenhaus Erbach,Kreiskrankenhaus Erbach,Hessen,Odenwaldkreis,Intensivmedizin,64,,,,,,,,,"Erbach, Odenw",49.65183,9.000307,Stufen,zugewiesen,
+260530966,771574000,Hermann-Josef-Krankenhaus,Hermann-Josef-Krankenhaus,Nordrhein-Westfalen,Kreis: Heinsberg,Intensivmedizin,64,,,,,,,,,Erkelenz,51.07512,6.313207,Stufen,zugewiesen,hochkomplex
+260910911,771575000,Kreisklinik Wolfratshausen,Kreisklinik Wolfratshausen,Bayern,Bad Tölz-Wolfratshausen,Intensivmedizin,64,,,,,,,,,Wolfratshausen,47.91174,11.4283,Stufen,zugewiesen,
+260914868,771576000,Kliniken im Naturpark Altmühltal A.d.ö.R.,Klinik Eichstätt,Bayern,Eichstätt,Intensivmedizin,64,,,,,,,,,"Eichstätt, Bayern",48.88993,11.19255,Stufen,zugewiesen,
+260960649,771578000,Helios-Klinik Erlenbach,HELIOS Klinik Erlenbach a. Main,Bayern,Miltenberg,Intensivmedizin,64,,,,,,,,,Erlenbach am Main,49.81151,9.166757,Stufen,zugewiesen,
+260593085,771580000,Diakonie Klinikum,Jung-Stilling-Krankenhaus,Nordrhein-Westfalen,Siegen-Wittgenstein,Intensivmedizin,64,3200,,,,,,,,Siegen,50.85121,8.018404,Stufen,zugewiesen,hochkomplex
+260593085,771581000,Diakonie Klinikum,Diakonie Klinikum Bethesda,Nordrhein-Westfalen,Siegen-Wittgenstein,Intensivmedizin,64,300,,,,,,,,"Freudenberg, Westfalen",50.89959,7.864718,Stufen,zugewiesen,Intensivmedizin
+260512032,771585000,Helios Klinikum Niederberg,Helios Klinikum Niederberg- Standort Velbert,Nordrhein-Westfalen,Mettmann,Intensivmedizin,64,1245,,,,,,,,Velbert,51.35037,7.011749,Stufen,zugewiesen,hochkomplex
+260970297,771587000,Wertachklinik Schwabmünchen,Wertachklinik Schwabmünchen,Bayern,Augsburg,Intensivmedizin,64,,,,,,,,,Schwabmünchen,48.17583,10.74609,Stufen,zugewiesen,
+260970275,771588000,Wertachklinik Bobingen,Wertachklinik Bobingen,Bayern,Augsburg,Intensivmedizin,64,,,,,,,,,Bobingen,48.28161,10.82292,Stufen,zugewiesen,
+260930050,771597000,Krankenhaus Barmherzige Brüder Regensburg,Krankenhaus Barmherzige Brüder,Bayern,Regensburg,Intensivmedizin,64,,,,,,,,,Regensburg,49.0175,12.06478,Stufen,zugewiesen,
+260510531,771601000,Alfried-Krupp-Krankenhaus,Alfried Krupp von Bohlen und Halbach Krankenhaus - Standort Rüttenscheid,Nordrhein-Westfalen,Essen,Intensivmedizin,64,3992,,,,,,,,"Essen, Ruhr",51.42631,7.007736,Stufen,zugewiesen,hochkomplex
+260960605,771610000,Klinikum Main-Spessart,Klinikum Main-Spessart Lohr,Bayern,Main-Spessart,Intensivmedizin,64,,,,,,,,,Lohr am Main,49.99611,9.57211,Stufen,zugewiesen,
+260501632,771618000,St. Marien-Hospital Lüdinghausen,St. Marien-Hospital Lüdinghausen,Nordrhein-Westfalen,Coesfeld,Intensivmedizin,64,733,,,,,,,,Lüdinghausen,51.76925,7.447484,Stufen,zugewiesen,Intensivmedizin
+260531035,771620000,GFO Klinik Engelskirchen St. Josef Krankenhaus,GFO Klinik Engelskirchen St. Josef-Krankenhaus,Nordrhein-Westfalen,Kreis: Oberbergischer Kreis,Intensivmedizin,64,933,,,,,,,,Engelskirchen,50.98578,7.378701,Stufen,zugewiesen,komplex
+260730161,771621000,Universitätsmedizin der Johannes Gutenberg-Universität Mainz,Universitätsmedizin der Johannes Gutenberg-Universität Mainz,Rheinland-Pfalz,Mainz,Intensivmedizin,64,,,,,,,,,Mainz,49.99295,8.259166,Stufen,zugewiesen,
+260550585,771639000,Vestische Kinder- und Jugendklinik,Vestische Kinder- und Jugendklinik Datteln,Nordrhein-Westfalen,Recklinghausen,Intensivmedizin,64,101,,,,,,,,Datteln,51.64254,7.338056,Stufen,zugewiesen,komplex
+260530454,771640000,Cellitinnen-Krankenhaus St. Antonius,Cellitinnen-Krankenhaus St. Antonius,Nordrhein-Westfalen,Kreis: Köln,Intensivmedizin,64,2000,,,,,,,,Köln,50.9102,6.966396,Stufen,zugewiesen,komplex
+260530751,771641000,GFO Klinik Brühl Marienhospital,GFO Klinik Brühl Marienhospital,Nordrhein-Westfalen,Kreis: Rhein-Erft-Kreis,Intensivmedizin,64,1450,,,,,,,,"Brühl, Rheinland",50.82733,6.900974,Stufen,zugewiesen,hochkomplex
+260531159,771642000,GFO Kliniken Rhein-Berg,Vinzenz Pallotti Hospital,Nordrhein-Westfalen,Kreis: Rheinisch-Bergischer Kreis,Intensivmedizin,64,1035,,,,,,,,Bergisch Gladbach,50.96193,7.175029,Stufen,zugewiesen,komplex
+260531159,771643000,GFO Kliniken Rhein-Berg,Marien-Krankenhaus,Nordrhein-Westfalen,Kreis: Rheinisch-Bergischer Kreis,Intensivmedizin,64,977,,,,,,,,Bergisch Gladbach,50.99383,7.13059,Stufen,zugewiesen,komplex
+260550108,771647000,St. Marien-Hospital Buer,Sankt Marien-Hospital Buer,Nordrhein-Westfalen,Gelsenkirchen,Intensivmedizin,64,1223,,,,,,,,Gelsenkirchen,51.58151,7.048549,Stufen,zugewiesen,hochkomplex
+260611236,771648000,Klinikum Hanau,Klinikum Hanau,Hessen,"Hanau, Brüder-Grimm-Stadt",Intensivmedizin,64,,,,,,,,,Hanau,50.1335,8.922372,Stufen,zugewiesen,
+261600304,771652000,Waldkliniken Eisenberg,Waldkliniken Eisenberg,Thüringen,Saale-Holzland-Kreis,Intensivmedizin,64,,,,,,,,,"Eisenberg, Thüringen",50.9575,11.88268,Stufen,zugewiesen,
+260550084,771656000,Elisabeth Krankenhaus Gelsenkirchen,Elisabeth Krankenhaus Gelsenkirchen,Nordrhein-Westfalen,Gelsenkirchen,Intensivmedizin,64,12,,,,,,,,Gelsenkirchen,51.56313,7.084764,Stufen,zugewiesen,Intensivmedizin
+260550095,771657000,Marienhospital Gelsenkirchen,Marienhospital Gelsenkirchen,Nordrhein-Westfalen,Gelsenkirchen,Intensivmedizin,64,1396,,,,,,,,Gelsenkirchen,51.49534,7.101418,Stufen,zugewiesen,hochkomplex
+260970480,771662000,Klinik Krumbach,Klinik Krumbach,Bayern,Günzburg,Intensivmedizin,64,,,,,,,,,Krumbach(Schwaben),48.23722,10.36592,Stufen,zugewiesen,
+260570384,771663000,Helios Klinikum Warburg,Helios Klinikum Warburg,Nordrhein-Westfalen,Höxter,Intensivmedizin,64,1000,,,,,,,,"Warburg, Westfalen",51.4875,9.140362,Stufen,zugewiesen,komplex
+260950306,771666000,Kreiskrankenhaus St. Anna Höchstadt an der Aisch,Kreiskrankenhaus St. Anna Höchstadt a.d. Aisch,Bayern,Erlangen-Höchstadt,Intensivmedizin,64,,,,,,,,,Höchstadt an der Aisch,49.70597,10.80481,Stufen,zugewiesen,
+260200319,771668000,Katholisches Kinderkrankenhaus Wilhelmstift,Katholisches Kinderkrankenhaus Wilhelmstift - Hauptstandort,Hamburg,Hamburg,Intensivmedizin,64,,,,,,,,,Hamburg,53.58689,10.16439,Stufen,zugewiesen,Intensivmedizin
+260510815,771679000,Ev. Krankenhaus Oberhausen,Evangelisches Krankenhaus Oberhausen,Nordrhein-Westfalen,Oberhausen,Intensivmedizin,64,2850,,,,,,,,"Oberhausen, Rheinland",51.47423,6.866135,Stufen,zugewiesen,hochkomplex
+260530591,771680000,Katholische Kranken- und Pflegeeinrichtung Leverkusen,St. Remigius Krankenhaus Opladen,Nordrhein-Westfalen,Kreis: Leverkusen,Intensivmedizin,64,700,,,,,,,,Leverkusen,51.06808,7.004954,Stufen,zugewiesen,hochkomplex
+260911137,771686000,Helios Amper-Klinikum,HELIOS Amper-Klinikum Dachau,Bayern,Dachau,Intensivmedizin,64,,,,,,,,,Dachau,48.26541,11.42886,Stufen,zugewiesen,
+260730321,771693000,Klinikum Worms,Klinikum Worms,Rheinland-Pfalz,Worms,Intensivmedizin,64,,,,,,,,,Worms,49.64979,8.320514,Stufen,zugewiesen,
+260530443,771696000,Cellitinnen-Krankenhaus St. Vinzenz,Cellitinnen-Krankenhaus St. Vinzenz,Nordrhein-Westfalen,Kreis: Köln,Intensivmedizin,64,1128,,,,,,,,Köln,50.96714,6.946928,Stufen,zugewiesen,hochkomplex
+260530886,771698000,Marien-Hospital Euskirchen,Marien-Hospital Euskirchen,Nordrhein-Westfalen,Kreis: Euskirchen,Intensivmedizin,64,700,,,,,,,,Euskirchen,50.64193,6.790845,Stufen,zugewiesen,hochkomplex
+260530637,771699000,Bethlehem-Krankenhaus,Bethlehem Gesundheitszentrum Stolberg,Nordrhein-Westfalen,Kreis: Städteregion Aachen (einschl. Stadt Aachen),Intensivmedizin,64,1950,,,,,,,,Stolberg,50.77277,6.229546,Stufen,zugewiesen,hochkomplex
+260910205,771703000,Barmherzige Brüder Krankenhaus München,Krankenhaus Barmherzige Brüder München,Bayern,München,Intensivmedizin,64,,,,,,,,,München,48.1557,11.51006,Stufen,zugewiesen,
+260921231,771712000,Kliniken am Goldenen Steig,Kreiskrankenhaus Grafenau,Bayern,Freyung-Grafenau,Intensivmedizin,64,,,,,,,,,"Grafenau, Niederbayern",48.85919,13.39278,Stufen,zugewiesen,
+260921231,771713000,Kliniken am Goldenen Steig,Kreiskrankenhaus Freyung,Bayern,Freyung-Grafenau,Intensivmedizin,64,,,,,,,,,"Freyung, Niederbayern",48.80536,13.54616,Stufen,zugewiesen,
+260640505,771715000,Darmstädter gemeinnützige Kinderklinikenbetriebs-GmbH,Darmstädter Kinderkliniken Prinzessin Margaret,Hessen,"Darmstadt, Wissenschaftsstadt",Intensivmedizin,64,,,,,,,,,Darmstadt,49.87697,8.663853,Stufen,zugewiesen,
+260620910,771717000,Werner Wicker Klinik Orthopädisches Schwerpunktklinikum Werner Wicker,Werner Wicker Klinik Bad Wildungen,Hessen,Landkreis Waldeck-Frankenberg,Intensivmedizin,64,,,,,,,,,Bad Wildungen,51.10944,9.085568,Stufen,zugewiesen,
+260940154,771718000,Sana Kliniken Oberfranken Coburg,Sana Klinikum Coburg,Bayern,Coburg,Intensivmedizin,64,,,,,,,,,Coburg,50.24706,10.97273,Stufen,zugewiesen,
+260940483,771719000,Sana Klinikum Lichtenfels,Sana Klinikum Lichtenfels,Bayern,Lichtenfels,Intensivmedizin,64,,,,,,,,,"Lichtenfels, Bayern",50.13832,11.08082,Stufen,zugewiesen,
+261600918,771721000,Henneberg Klinik Hildburghausen,Henneberg-Kliniken Hildburghausen,Thüringen,Hildburghausen,Intensivmedizin,64,,,,,,,,,Hildburghausen,50.42898,10.72797,Stufen,zugewiesen,
+260611032,771723000,Asklepios Klinik Lich,Asklepios Klinik Lich,Hessen,Landkreis Gießen,Intensivmedizin,64,,,,,,,,,"Lich, Hess",50.52503,8.806201,Stufen,zugewiesen,
+261600872,771725000,MEDINOS Kliniken des Landkreises Sonneberg,"MEDINOS Kliniken des Landkreises Sonneberg, Standort Sonneberg",Thüringen,Sonneberg,Intensivmedizin,64,,,,,,,,,"Sonneberg, Thüringen",50.35419,11.16316,Stufen,zugewiesen,
+260592277,771727000,VAMED Klinik Bad Berleburg,VAMED Klinik Bad Berleburg,Nordrhein-Westfalen,Siegen-Wittgenstein,Intensivmedizin,64,1100,,,,,,,,Bad Berleburg,51.06057,8.402625,Stufen,zugewiesen,komplex
+260551143,771728000,Knappschaftskrankenhaus,Knappschaftskrankenhaus Bottrop,Nordrhein-Westfalen,Bottrop,Intensivmedizin,64,1700,,,,,,,,Bottrop,51.51492,6.907341,Stufen,zugewiesen,hochkomplex
+260720307,771730000,Marienhaus Klinikum Eifel,Marienhaus Klinikum Eifel - Standort Bitburg,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,Intensivmedizin,64,,,,,,,,,Bitburg,49.9717,6.526986,Stufen,zugewiesen,
+260590253,771739000,Hüttenhospital Dortmund-Hörde,Hüttenhospital Dortmund-Hörde,Nordrhein-Westfalen,Dortmund,Intensivmedizin,64,990,,,,,,,,Dortmund,51.48068,7.509635,Stufen,zugewiesen,Intensivmedizin
+260950055,771744000,"Klinikum am Europakanal, Erlangen",Klinik Neustadt a.d. Aisch,Bayern,Neustadt a.d.Aisch-Bad Windsheim,Intensivmedizin,64,,,,,,,,,Neustadt an der Aisch,49.58162,10.62362,Stufen,zugewiesen,
+260950055,771746000,"Klinikum am Europakanal, Erlangen",Klinikum am Europakanal,Bayern,Erlangen,Intensivmedizin,64,,,,,,,,,Erlangen,49.60451,10.96861,Stufen,zugewiesen,
+260611748,771757000,Kreiskrankenhaus Schotten,Kreiskrankenhaus Schotten,Hessen,Vogelsbergkreis,Intensivmedizin,64,,,,,,,,,"Schotten, Hess",50.50675,9.104162,Stufen,zugewiesen,
+260641722,771758000,Gesundheitszentrum Wetterau Bad Nauheim-Friedberg-Gedern,"Gesundheitszentrum Wetterau, Hochwaldkrankenhaus Bad Nauheim",Hessen,Wetteraukreis,Intensivmedizin,64,,,,,,,,,Bad Nauheim,50.35672,8.729891,Stufen,zugewiesen,
+260641722,771759000,Gesundheitszentrum Wetterau Bad Nauheim-Friedberg-Gedern,"Gesundheitszentrum Wetterau, Bürgerhospital Friedberg",Hessen,Wetteraukreis,Intensivmedizin,64,,,,,,,,,Friedberg(Hessen),50.33454,8.75137,Stufen,zugewiesen,
+260620066,771764000,Marien-Elisabeth-Kliniken Kassel,Marienkrankenhaus Kassel,Hessen,"Kassel, documenta-Stadt",Intensivmedizin,64,,,,,,,,,Kassel,51.32849,9.481295,Stufen,zugewiesen,
+260530579,771766000,Klinikum Leverkusen,Klinikum Leverkusen,Nordrhein-Westfalen,Kreis: Leverkusen,Intensivmedizin,64,7000,,,,,,,,Leverkusen,51.03198,7.033404,Stufen,zugewiesen,hochkomplex
+260591345,771769000,Ev. Krankenhaus,Evangelisches Krankenhaus Lippstadt,Nordrhein-Westfalen,Soest,Intensivmedizin,64,3000,,,,,,,,Lippstadt,51.68498,8.343058,Stufen,zugewiesen,hochkomplex
+260550222,771779000,Fachklinik Hornheide,Fachklinik Hornheide,Nordrhein-Westfalen,Münster,Intensivmedizin,64,200,,,,,,,,"Münster, Westfalen",52.01326,7.709049,Stufen,zugewiesen,Intensivmedizin
+260711000,771790000,Hufeland-Klinik Bad Ems,Hufeland-Klinik Bad Ems,Rheinland-Pfalz,Rhein-Lahn-Kreis,Intensivmedizin,64,,,,,,,,,Bad Ems,50.33392,7.726969,Stufen,zugewiesen,
+260950226,771792000,Krankenhaus Schwabach,NAVICARE-MED Kliniken Schwabach,Bayern,Schwabach,Intensivmedizin,64,,,,,,,,,Schwabach,49.33265,11.01252,Stufen,zugewiesen,
+260200240,771793000,Evangelisches Krankenhaus Alsterdorf,Evangelisches Krankenhaus Alsterdorf,Hamburg,Hamburg,Intensivmedizin,64,,,,,,,,,Hamburg,53.61409,10.02451,Stufen,zugewiesen,Intensivmedizin
+260201229,771803000,Bundeswehrkrankenhaus Hamburg,Bundeswehrkrankenhaus Hamburg,Hamburg,Hamburg,Intensivmedizin,64,,,,,,,,,Hamburg,53.59401,10.07461,Stufen,zugewiesen,hochkomplex
+260610019,771807000,Klinikum Darmstadt,Klinikum Darmstadt,Hessen,"Darmstadt, Wissenschaftsstadt",Intensivmedizin,64,,,,,,,,,Darmstadt,49.87403,8.646875,Stufen,zugewiesen,
+260700472,771808000,Diakonie Klinikum Kirchen,Diakonie Klinikum Kirchen,Rheinland-Pfalz,Altenkirchen (Westerwald),Intensivmedizin,64,,,,,,,,,Kirchen(Sieg),50.80636,7.879177,Stufen,zugewiesen,
+260914653,771810000,Maria-Theresia-Klinik,Maria-Theresia-Klinik,Bayern,München,Intensivmedizin,64,,,,,,,,,München,48.12667,11.54929,Stufen,zugewiesen,
+260914492,771813000,Rotkreuzklinikum München,Rotkreuzklinikum München,Bayern,München,Intensivmedizin,64,,,,,,,,,München,48.15414,11.53267,Stufen,zugewiesen,
+260511462,771827000,GFO Kliniken Niederrhein,St. Vinzenz-Hospital (incl. TK Dinslaken),Nordrhein-Westfalen,Wesel,Intensivmedizin,64,931,,,,,,,,Dinslaken,51.55924,6.726081,Stufen,zugewiesen,komplex
+261601021,771835000,Helios Klinikum Erfurt,Helios Klinikum Erfurt,Thüringen,Erfurt,Intensivmedizin,64,,,,,,,,,Erfurt,50.99406,11.01154,Stufen,zugewiesen,
+260730991,771836000,Klinikum Landau-Südliche Weinstraße,Klinikum Landau-Südliche Weinstraße Landau,Rheinland-Pfalz,Landau in der Pfalz,Intensivmedizin,64,,,,,,,,,Landau in der Pfalz,49.20593,8.103766,Stufen,zugewiesen,
+260730991,771837000,Klinikum Landau-Südliche Weinstraße,Klinikum Landau-Südliche Weinstraße Bad Bergzabern,Rheinland-Pfalz,Südliche Weinstraße,Intensivmedizin,64,,,,,,,,,Bad Bergzabern,49.1062,7.999967,Stufen,zugewiesen,
+260530900,771847000,Kreiskrankenhaus Mechernich / Krankenhaus Schleiden,Krankenhaus Schleiden,Nordrhein-Westfalen,Kreis: Euskirchen,Intensivmedizin,64,209,,,,,,,,"Schleiden, Eifel",50.53335,6.486921,Stufen,abgelehnt,
+260530900,771848000,Kreiskrankenhaus Mechernich / Krankenhaus Schleiden,Kreiskrankenhaus Mechernich,Nordrhein-Westfalen,Kreis: Euskirchen,Intensivmedizin,64,1065,,,,,,,,Mechernich,50.59277,6.650274,Stufen,zugewiesen,hochkomplex
+260530192,771850000,GFO Kliniken Bonn,St. Josef,Nordrhein-Westfalen,Kreis: Bonn,Intensivmedizin,64,1195,,,,,,,,Bonn,50.73572,7.11836,Stufen,zugewiesen,komplex
+260530192,771851000,GFO Kliniken Bonn,St. Marien,Nordrhein-Westfalen,Kreis: Bonn,Intensivmedizin,64,1712,,,,,,,,Bonn,50.71674,7.093688,Stufen,zugewiesen,hochkomplex
+260530192,771852000,GFO Kliniken Bonn,Cura Krankenhaus,Nordrhein-Westfalen,Kreis: Rhein-Sieg-Kreis,Intensivmedizin,64,524,,,,,,,,Bad Honnef,50.64717,7.226161,Stufen,zugewiesen,komplex
+260720330,771854000,Verbundkrankenhaus Bernkastel/Wittlich,St. Elisabeth Krankenhaus Wittlich,Rheinland-Pfalz,Bernkastel-Wittlich,Intensivmedizin,64,,,,,,,,,Wittlich,50.00055,6.892509,Stufen,zugewiesen,
+260511257,771861000,"Rheinland Klinikum, Grevenbroich",Rheinland Klinikum Grevenbroich Elisabeth-Krankenhaus,Nordrhein-Westfalen,Rhein-Kreis Neuss,Intensivmedizin,64,500,,,,,,,,Grevenbroich,51.09044,6.593625,Stufen,zugewiesen,hochkomplex
+260511257,771862000,"Rheinland Klinikum, Grevenbroich",Rheinland Klinikum Dormagen,Nordrhein-Westfalen,Rhein-Kreis Neuss,Intensivmedizin,64,1400,,,,,,,,Dormagen,51.07273,6.808673,Stufen,zugewiesen,hochkomplex
+260590629,771872000,Orthopädische Kliniken Volmarstein,Orthopädische Klinik Volmarstein,Nordrhein-Westfalen,Ennepe-Ruhr-Kreis,Intensivmedizin,64,200,,,,,,,,Wetter(Ruhr),51.36904,7.375201,Stufen,zugewiesen,Intensivmedizin
+260620486,771873000,Hinterland Klinik Biedenkopf,Hinterland-Klinik Biedenkopf,Hessen,Landkreis Marburg-Biedenkopf,Intensivmedizin,64,,,,,,,,,Biedenkopf,50.91346,8.52326,Stufen,zugewiesen,
+261600985,771875000,m&i-Fachklinik Bad Liebenstein,m&i-Fachklinik Bad Liebenstein,Thüringen,Wartburgkreis,Intensivmedizin,64,,,,,,,,,Bad Liebenstein,50.81393,10.35329,Stufen,zugewiesen,
+260610280,771876000,Klinikum Wetzlar-Braunfels,Lahn-Dill-Kliniken Wetzlar,Hessen,Lahn-Dill-Kreis,Intensivmedizin,64,,,,,,,,,Wetzlar,50.53813,8.529958,Stufen,zugewiesen,
+260611009,771878000,Dill-Kliniken,Lahn-Dill-Kliniken Dillenburg,Hessen,Lahn-Dill-Kreis,Intensivmedizin,64,,,,,,,,,Dillenburg,50.74542,8.284552,Stufen,zugewiesen,
+260570896,771887000,St. Johannisstift Ev. Krankenhaus Paderborn,St. Johannisstift Evangelisches Krankenhaus Paderborn,Nordrhein-Westfalen,Paderborn,Intensivmedizin,64,1200,,,,,,,,Paderborn,51.7228,8.747578,Stufen,zugewiesen,komplex
+260530023,771888000,Marienhospital Aachen,Marienhospital Aachen,Nordrhein-Westfalen,Kreis: Städteregion Aachen (einschl. Stadt Aachen),Intensivmedizin,64,1000,,,,,,,,Aachen,50.76218,6.095329,Stufen,zugewiesen,hochkomplex
+260510746,771889000,Ev. Krankenhaus Mülheim an der Ruhr,Evangelisches Krankenhaus Mülheim an der Ruhr,Nordrhein-Westfalen,Mülheim an der Ruhr,Intensivmedizin,64,2500,,,,,,,,Mülheim an der Ruhr,51.4247,6.882789,Stufen,zugewiesen,hochkomplex
+260550596,771891000,St. Vincenz-Krankenhaus Datteln,St. Vincenz-Krankenhaus Datteln,Nordrhein-Westfalen,Recklinghausen,Intensivmedizin,64,1300,,,,,,,,Datteln,51.65231,7.344831,Stufen,zugewiesen,hochkomplex
+260730150,771899000,Berufsgenossenschaftliche Unfallklinik Ludwigshafen,BG Klinik Ludwigshafen,Rheinland-Pfalz,Ludwigshafen am Rhein,Intensivmedizin,64,,,,,,,,,Ludwigshafen am Rhein,49.48587,8.388783,Stufen,zugewiesen,
+260591005,771900000,Sportklinik Hellersen,Sportklinik Hellersen,Nordrhein-Westfalen,Märkischer Kreis,Intensivmedizin,64,500,,,,,,,,Lüdenscheid,51.20823,7.657808,Stufen,zugewiesen,Intensivmedizin
+260620282,771904000,Kreiskrankenhaus Rotenburg a. d. Fulda,Kreiskrankenhaus Rotenburg,Hessen,Landkreis Hersfeld-Rotenburg,Intensivmedizin,64,,,,,,,,,Rotenburg an der Fulda,50.99544,9.721353,Stufen,zugewiesen,
+260710873,771905000,Verbund-KH Linz-Remagen,Franziskus Krankenhaus Linz / Verbundkrankenhaus Linz-Remagen,Rheinland-Pfalz,Neuwied,Intensivmedizin,64,,,,,,,,,Linz am Rhein,50.56448,7.318353,Stufen,zugewiesen,
+260910374,771910000,Internistisches Klinikum München Süd,Internistisches Klinikum München Süd,Bayern,München,Intensivmedizin,64,,,,,,,,,München,48.10234,11.54791,Stufen,zugewiesen,
+260200898,771913000,Praxis-Klinik Bergedorf,Praxis-Klinik Bergedorf,Hamburg,Hamburg,Intensivmedizin,64,,,,,,,,,Hamburg,53.49412,10.20643,Stufen,abgelehnt,
+260590106,771915000,Augusta-Kranken-Anstalt,Augusta-Kranken-Anstalt Bochum-Mitte,Nordrhein-Westfalen,Bochum,Intensivmedizin,64,830,,,,,,,,Bochum,51.48522,7.222675,Stufen,zugewiesen,hochkomplex
+260610587,771922000,St. Josef Krankenhaus,St. Josef-Krankenhaus Viernheim,Hessen,Landkreis Bergstraße,Intensivmedizin,64,,,,,,,,,Viernheim,49.53607,8.57501,Stufen,zugewiesen,
+260711658,771924000,Marienhaus Klinikum Neuwied - Waldbreitbach,Marienhaus Klinikum - St. Elisabeth Neuwied,Rheinland-Pfalz,Neuwied,Intensivmedizin,64,,,,,,,,,Neuwied,50.42789,7.471944,Stufen,zugewiesen,
+260590765,771935000,Elisabeth-Klinik,Elisabeth-Klinik Bigge,Nordrhein-Westfalen,Hochsauerlandkreis,Intensivmedizin,64,1360,,,,,,,,Olsberg,51.35693,8.473465,Stufen,zugewiesen,Intensivmedizin
+260530216,771937000,Waldkrankenhaus,Waldkrankenhaus Bonn,Nordrhein-Westfalen,Kreis: Bonn,Intensivmedizin,64,1100,,,,,,,,Bonn,50.68217,7.128064,Stufen,zugewiesen,komplex
+260530205,771938000,Johanniter-Krankenhaus Bonn,Johanniter Krankenhaus Bonn,Nordrhein-Westfalen,Kreis: Bonn,Intensivmedizin,64,1000,,,,,,,,Bonn,50.71283,7.131837,Stufen,zugewiesen,hochkomplex
+261600952,771939000,Sophien- und Hufeland-Klinikum,Sophien- und Hufeland-Klinikum Weimar,Thüringen,Weimar,Intensivmedizin,64,,,,,,,,,"Weimar, Thüringen",50.96144,11.32263,Stufen,zugewiesen,
+261600417,771941000,Südharz Klinikum Nordhausen,Südharz Klinikum Nordhausen,Thüringen,Nordhausen,Intensivmedizin,64,,,,,,,,,"Nordhausen, Thüringen",51.51569,10.79502,Stufen,zugewiesen,
+260532935,771944000,Helios Klinik Wipperfürth,Helios Klinik Wipperfürth,Nordrhein-Westfalen,Kreis: Oberbergischer Kreis,Intensivmedizin,64,1100,,,,,,,,Wipperfürth,51.11321,7.385229,Stufen,zugewiesen,Intensivmedizin
+260710862,771949000,Evangelisches Krankenhaus Dierdorf/Selters,Evangelisches Krankenhaus - Betriebsstätte Selters,Rheinland-Pfalz,Westerwaldkreis,Intensivmedizin,64,,,,,,,,,Selters(Westerwald),50.52918,7.75885,Stufen,zugewiesen,
+260710862,771950000,Evangelisches Krankenhaus Dierdorf/Selters,Evangelisches Krankenhaus - Betriebsstätte Dierdorf,Rheinland-Pfalz,Neuwied,Intensivmedizin,64,,,,,,,,,Dierdorf,50.54815,7.661566,Stufen,zugewiesen,
+260511428,771955000,Allgemeines Krankenhaus,Allgemeines Krankenhaus Viersen,Nordrhein-Westfalen,Viersen,Intensivmedizin,64,1200,,,,,,,,Viersen,51.25121,6.382836,Stufen,zugewiesen,hochkomplex
+260720443,771956000,Krankenhaus der Barmherzigen Brüder Trier,Krankenhaus der Barmherzigen Brüder TR,Rheinland-Pfalz,Trier,Intensivmedizin,64,,,,,,,,,Trier,49.76208,6.64068,Stufen,zugewiesen,
+260593041,771964000,Ev. Krankenhaus Hagen-Haspe,Evangelisches Krankenhaus Hagen-Haspe,Nordrhein-Westfalen,Hagen,Intensivmedizin,64,1200,,,,,,,,"Hagen, Westfalen",51.34749,7.412242,Stufen,zugewiesen,hochkomplex
+260500298,771965000,Maria-Josef-Hospital,Maria-Josef-Hospital Greven,Nordrhein-Westfalen,Steinfurt,Intensivmedizin,64,730,,,,,,,,"Greven, Westfalen",52.08856,7.610746,Stufen,zugewiesen,Intensivmedizin
+260510381,771966000,Universitätsklinikum Essen AöR,Herzchirurgie Huttrop,Nordrhein-Westfalen,Essen,Intensivmedizin,64,750,,,,,,,,"Essen, Ruhr",51.44543,7.034262,Stufen,zugewiesen,hochkomplex
+260510381,771967000,Universitätsklinikum Essen AöR,Universitätsklinikum Essen,Nordrhein-Westfalen,Essen,Intensivmedizin,64,8500,,,,,,,,"Essen, Ruhr",51.43627,6.989787,Stufen,zugewiesen,hochkomplex
+260940303,771968000,Sana Klinik Pegnitz,Sana Klinik Pegnitz,Bayern,Bayreuth,Intensivmedizin,64,,,,,,,,,Pegnitz,49.75749,11.52757,Stufen,zugewiesen,
+260591061,771970000,Helios Klinik Attendorn,Helios Klinik Attendorn,Nordrhein-Westfalen,Olpe,Intensivmedizin,64,180,,,,,,,,Attendorn,51.12586,7.897001,Stufen,zugewiesen,hochkomplex
+261600634,771973000,Zentralklinik Bad Berka,Zentralklinik Bad Berka,Thüringen,Weimarer Land,Intensivmedizin,64,,,,,,,,,Bad Berka,50.88971,11.26699,Stufen,zugewiesen,
+260550983,771974000,St. Elisabeth-Hospital Beckum,St. Elisabeth-Hospital Beckum,Nordrhein-Westfalen,Warendorf,Intensivmedizin,64,1250,,,,,,,,"Beckum, Westfalen",51.75271,8.038718,Stufen,zugewiesen,Intensivmedizin
+260510461,771980000,Elisabeth-Krankenhaus Essen,Elisabeth-Krankenhaus,Nordrhein-Westfalen,Essen,Intensivmedizin,64,1300,,,,,,,,"Essen, Ruhr",51.44547,7.033164,Stufen,zugewiesen,hochkomplex
+260530432,771981000,Cellitinnen-Krankenhaus St. Marien,Cellitinnen-Krankenhaus St. Marien,Nordrhein-Westfalen,Kreis: Köln,Intensivmedizin,64,530,,,,,,,,Köln,50.94732,6.96253,Stufen,zugewiesen,komplex
+260610122,771984000,Bürgerhospital und Clementine Kinderhospital,Bürgerhospital Frankfurt,Hessen,"Frankfurt am Main, Stadt",Intensivmedizin,64,,,,,,,,,Frankfurt am Main,50.13074,8.686793,Stufen,zugewiesen,
+260551757,771988000,Marien-Hospital,Marienhospital Bottrop,Nordrhein-Westfalen,Bottrop,Intensivmedizin,64,1200,,,,,,,,Bottrop,51.53473,6.917582,Stufen,zugewiesen,hochkomplex
+260590652,771997000,Ev. Krankenhaus Witten,Ev. Krankenhaus Witten,Nordrhein-Westfalen,Ennepe-Ruhr-Kreis,Intensivmedizin,64,1100,,,,,,,,Witten,51.4456,7.343876,Stufen,zugewiesen,hochkomplex
+260590505,771999000,Ev. Krankenhaus Herne,Evangelisches Krankenhaus Herne-Eickel,Nordrhein-Westfalen,Herne,Intensivmedizin,64,1000,,,,,,,,Herne,51.51066,7.175529,Stufen,zugewiesen,hochkomplex
+260590505,772000000,Ev. Krankenhaus Herne,Evangelisches Krankenhaus Herne-Mitte,Nordrhein-Westfalen,Herne,Intensivmedizin,64,1200,,,,,,,,"Herne, Westfalen",51.53445,7.230587,Stufen,zugewiesen,hochkomplex
+260720216,772006000,"Krankenhaus Maria Hilf, 54550 Daun",Krankenhaus Maria Hilf,Rheinland-Pfalz,Vulkaneifel,Intensivmedizin,64,,,,,,,,,Daun,50.19321,6.832306,Stufen,zugewiesen,
+260660270,772008000,Neurologische Klinik Westend Bad Wildungen,Neurologische Klinik Westend Bad Wildungen,Hessen,Landkreis Waldeck-Frankenberg,Intensivmedizin,64,,,,,,,,,Bad Wildungen,51.11218,9.10804,Stufen,zugewiesen,
+260590572,772009000,Gemeinschaftskrankenhaus Herdecke,Gemeinschaftskrankenhaus Herdecke,Nordrhein-Westfalen,Ennepe-Ruhr-Kreis,Intensivmedizin,64,500,,,,,,,,"Herdecke, Ruhr",51.41124,7.399343,Stufen,zugewiesen,hochkomplex
+260730639,772015000,DRK Schmerz-Zentrum Mainz,Deutsches Schmerz-Zentrum Mainz,Rheinland-Pfalz,Mainz,Intensivmedizin,64,,,,,,,,,Mainz am Rhein,49.99221,8.281131,Stufen,zugewiesen,
+260510405,772016000,St. Josef Krankenhaus Essen-Werden,St. Josef Krankenhaus Essen-Werden,Nordrhein-Westfalen,Essen,Intensivmedizin,64,800,,,,,,,,"Essen, Ruhr",51.38903,7.005952,Stufen,zugewiesen,komplex
+260640048,772028000,Kreiskrankenhaus Bergstraße in Heppenheim,Kreiskrankenhaus Bergstraße Heppenheim,Hessen,Landkreis Bergstraße,Intensivmedizin,64,,,,,,,,,Heppenheim(Bergstraße),49.62841,8.625203,Stufen,zugewiesen,
+260551837,772049000,Kath. Klinikum Ruhrgebiet-Nord,St. Elisabeth-Krankenhaus Dorsten,Nordrhein-Westfalen,Recklinghausen,Intensivmedizin,64,2000,,,,,,,,Dorsten,51.6571,6.956028,Stufen,zugewiesen,hochkomplex
+260551837,772050000,Kath. Klinikum Ruhrgebiet-Nord,St. Sixtus-Hospital Haltern,Nordrhein-Westfalen,Recklinghausen,Intensivmedizin,64,1200,,,,,,,,Haltern am See,51.74567,7.194133,Stufen,zugewiesen,komplex
+260551837,772051000,Kath. Klinikum Ruhrgebiet-Nord,Marien-Hospital Marl,Nordrhein-Westfalen,Recklinghausen,Intensivmedizin,64,2500,,,,,,,,"Marl, Westfalen",51.65245,7.083755,Stufen,zugewiesen,hochkomplex
+260551837,772052000,Kath. Klinikum Ruhrgebiet-Nord,Gertrudis-Hospital Westerholt,Nordrhein-Westfalen,Recklinghausen,Intensivmedizin,64,750,,,,,,,,"Herten, Westfalen",51.59994,7.085793,Stufen,zugewiesen,Intensivmedizin
+260591243,772061000,St. Marien-Krankenhaus,St.-Marien-Krankenhaus Siegen,Nordrhein-Westfalen,Siegen-Wittgenstein,Intensivmedizin,64,1350,,,,,,,,Siegen,50.87946,8.03042,Stufen,zugewiesen,hochkomplex
+260530795,772062000,Sana-Krankenhaus Hürth,Sana-Krankenhaus Hürth,Nordrhein-Westfalen,Kreis: Rhein-Erft-Kreis,Intensivmedizin,64,434,,,,,,,,"Hürth, Rheinland",50.88397,6.887294,Stufen,zugewiesen,hochkomplex
+260550723,772069000,St. Laurentius-Stift,St.-Laurentius-Stift Waltrop,Nordrhein-Westfalen,Recklinghausen,Intensivmedizin,64,300,,,,,,,,Waltrop,51.62098,7.387683,Stufen,zugewiesen,Intensivmedizin
+260530999,772072000,Städt. Krankenhaus Heinsberg,Städtisches Krankenhaus Heinsberg,Nordrhein-Westfalen,Kreis: Heinsberg,Intensivmedizin,64,1000,,,,,,,,"Heinsberg, Rheinland",51.06483,6.09453,Stufen,zugewiesen,hochkomplex
+260530465,772075000,Cellitinnen-Krankenhaus St. Franziskus,Cellitinnen-Krankenhaus St. Franziskus,Nordrhein-Westfalen,Kreis: Köln,Intensivmedizin,64,1150,,,,,,,,Köln,50.954,6.917175,Stufen,zugewiesen,hochkomplex
+260530056,772078000,Luisenhospital Aachen,Luisenhospital,Nordrhein-Westfalen,Kreis: Städteregion Aachen (einschl. Stadt Aachen),Intensivmedizin,64,1360,,,,,,,,Aachen,50.7676,6.076466,Stufen,zugewiesen,hochkomplex
+260510791,772080000,AMEOS Klinika Oberhausen,AMEOS Klinikum St. Clemens Oberhausen,Nordrhein-Westfalen,Oberhausen,Intensivmedizin,64,1600,,,,,,,,"Oberhausen, Rheinland",51.51731,6.844844,Stufen,zugewiesen,hochkomplex
+260512657,772083000,St. Bernhard-Hospital Kamp-Lintfort,St. Bernhard-Hospital Kamp-Lintfort,Nordrhein-Westfalen,Wesel,Intensivmedizin,64,500,,,,,,,,Kamp-Lintfort,51.49219,6.516324,Stufen,zugewiesen,hochkomplex
+260512679,772084000,St. Elisabeth-Hospital Meerbusch-Lank,St. Elisabeth-Hospital Meerbusch-Lank,Nordrhein-Westfalen,Rhein-Kreis Neuss,Intensivmedizin,64,90,,,,,,,,Meerbusch,51.30479,6.677385,Stufen,zugewiesen,Intensivmedizin
+260920285,772085000,Caritas-Krankenhaus St. Lukas,Kreiskrankenhaus Kelheim,Bayern,Kelheim,Intensivmedizin,64,,,,,,,,,Kelheim,48.92373,11.88516,Stufen,zugewiesen,
+260500481,772088000,AGAPLESION Allgemeines Krankenhaus Hagen,AGAPLESION Allgemeines KH Hagen,Nordrhein-Westfalen,Hagen,Intensivmedizin,64,1500,,,,,,,,Hagen,51.3544,7.465772,Stufen,zugewiesen,hochkomplex
+260590219,772089000,St. Lukas Klinikum,St. Josefs Hospital Dortmund-Hörde,Nordrhein-Westfalen,Dortmund,Intensivmedizin,64,1438,,,,,,,,Dortmund,51.48484,7.504728,Stufen,zugewiesen,hochkomplex
+260590219,772090000,St. Lukas Klinikum,St. Rochus Hospital Castrop-Rauxel,Nordrhein-Westfalen,Recklinghausen,Intensivmedizin,64,819,,,,,,,,Castrop-Rauxel,51.54655,7.315627,Stufen,zugewiesen,hochkomplex
+260590219,772091000,St. Lukas Klinikum,Kath. Krankenhaus Dortmund-West,Nordrhein-Westfalen,Dortmund,Intensivmedizin,64,1005,,,,,,,,Dortmund,51.52426,7.368413,Stufen,zugewiesen,Intensivmedizin
+260660839,772094000,AGAPLESION DIAKONIE KLINIKEN KASSEL,Agaplesion Diakonie-Kliniken Kassel,Hessen,"Kassel, documenta-Stadt",Intensivmedizin,64,,,,,,,,,"Kassel, Hess",51.31402,9.462657,Stufen,zugewiesen,
+260611112,772097000,ATOS Orthopädische Klinik Braunfels,Atos Orthopädische Klinik Braunfels,Hessen,Lahn-Dill-Kreis,Intensivmedizin,64,,,,,,,,,Braunfels,50.52584,8.383135,Stufen,zugewiesen,
+260711180,772098000,Herz-Jesu-Krankenhaus Dernbach,Herz-Jesu-Krankenhaus Dernbach,Rheinland-Pfalz,Westerwaldkreis,Intensivmedizin,64,,,,,,,,,Dernbach(Westerwald),50.45253,7.784991,Stufen,zugewiesen,
+260593096,772099000,St. Johannes-Hospital,St.-Johannes-Hospital Dortmund,Nordrhein-Westfalen,Dortmund,Intensivmedizin,64,3665,,,,,,,,Dortmund,51.51152,7.457699,Stufen,zugewiesen,hochkomplex
+260531661,772113000,Rhein-Maas-Klinikum,Rhein-Maas Klinikum,Nordrhein-Westfalen,Kreis: Städteregion Aachen (einschl. Stadt Aachen),Intensivmedizin,64,1853,,,,,,,,Würselen,50.81538,6.142894,Stufen,zugewiesen,hochkomplex
+260531990,772114000,Asklepios Krankenhaus Sankt Augustin,Asklepios Sankt Augustin,Nordrhein-Westfalen,Kreis: Rhein-Sieg-Kreis,Intensivmedizin,64,350,,,,,,,,Sankt Augustin,50.77531,7.181503,Stufen,zugewiesen,hochkomplex
+260513259,772117000,Sana Fabricius-Klinik Remscheid,Fabricius-Klinik Remscheid,Nordrhein-Westfalen,Remscheid,Intensivmedizin,64,1,,,,,,,,Remscheid,51.18026,7.180976,Stufen,zugewiesen,Intensivmedizin
+260590845,772118000,St. Franziskus-Hospital Winterberg,St. Franziskus-Hospital Winterberg,Nordrhein-Westfalen,Hochsauerlandkreis,Intensivmedizin,64,600,,,,,,,,"Winterberg, Westfalen",51.19331,8.538109,Stufen,zugewiesen,Intensivmedizin
+260590388,772119000,St. Marien-Hospital Hamm,St. Marien-Hospital Hamm - Klinik Knappenstraße,Nordrhein-Westfalen,Hamm,Intensivmedizin,64,1800,,,,,,,,Hamm,51.68815,7.849152,Stufen,zugewiesen,komplex
+260590388,772120000,St. Marien-Hospital Hamm,St. Marien-Hospital Hamm- Klinik Nassauerstraße,Nordrhein-Westfalen,Hamm,Intensivmedizin,64,1500,,,,,,,,"Hamm, Westfalen",51.67944,7.818176,Stufen,zugewiesen,hochkomplex
+260531046,772124000,Klinikum Oberberg,Kreiskrankenhaus Waldbröl,Nordrhein-Westfalen,Kreis: Oberbergischer Kreis,Intensivmedizin,64,1150,,,,,,,,Waldbröl,50.87795,7.630743,Stufen,zugewiesen,komplex
+260531046,772125000,Klinikum Oberberg,Kreiskrankenhaus Gummersbach,Nordrhein-Westfalen,Kreis: Oberbergischer Kreis,Intensivmedizin,64,1000,,,,,,,,Gummersbach,51.01541,7.568194,Stufen,zugewiesen,hochkomplex
+260910238,772130000,Klinik Josephinum,Klinik Josephinum,Bayern,München,Intensivmedizin,64,,,,,,,,,München,48.14569,11.58132,Stufen,zugewiesen,
+260510494,772133000,Alfried-Krupp-Krankenhaus Steele,Alfried-Krupp-Krankenhaus Steele,Nordrhein-Westfalen,Essen,Intensivmedizin,64,840,,,,,,,,"Essen, Ruhr",51.44991,7.09154,Stufen,zugewiesen,hochkomplex
+260570681,772139000,Krankenhaus Lübbecke,Krankenhaus Lübbecke,Nordrhein-Westfalen,Minden-Lübbecke,Intensivmedizin,64,1350,,,,,,,,"Lübbecke, Westfalen",52.29568,8.602168,Stufen,zugewiesen,hochkomplex
+260611258,772141000,St. Vinzenz-Krankenhaus Hanau,St. Vinzenz-Krankenhaus Hanau,Hessen,"Hanau, Brüder-Grimm-Stadt",Intensivmedizin,64,,,,,,,,,Hanau,50.13537,8.912376,Stufen,zugewiesen,
+260620157,772144000,Klinikum Fulda,"Klinikum Fulda, Außenstelle Gersfeld",Hessen,Landkreis Fulda,Intensivmedizin,64,,,,,,,,,Gersfeld(Rhön),50.45662,9.918275,Stufen,zugewiesen,
+260620157,772145000,Klinikum Fulda,Klinikum Fulda,Hessen,Landkreis Fulda,Intensivmedizin,64,,,,,,,,,Fulda,50.5472,9.70584,Stufen,zugewiesen,
+260510973,772151000,St. Willibrord-Spital Emmerich,St. Willibrord-Spital Emmerich-Rees,Nordrhein-Westfalen,Kleve,Intensivmedizin,64,200,,,,,,,,Emmerich am Rhein,51.83276,6.240158,Stufen,zugewiesen,komplex
+260960810,772152000,Main-Klinik Ochsenfurt,Main-Klinik Ochsenfurt,Bayern,Würzburg,Intensivmedizin,64,,,,,,,,,"Ochsenfurt, Unterfranken",49.66033,10.08808,Stufen,zugewiesen,
+260720192,772156000,St. Joseph-Krankenhaus,St. Joseph Krankenhaus Prüm,Rheinland-Pfalz,Eifelkreis Bitburg-Prüm,Intensivmedizin,64,,,,,,,,,Prüm,50.21184,6.410396,Stufen,zugewiesen,
+260610758,772158000,Kreisklinik Groß-Gerau,Kreisklinik Groß-Gerau,Hessen,Landkreis Groß-Gerau,Intensivmedizin,64,,,,,,,,,Groß-Gerau,49.9128,8.47525,Stufen,zugewiesen,
+260591038,772160000,radprax Krankenhaus Plettenberg,radprax Krankenhaus Plettenberg,Nordrhein-Westfalen,Märkischer Kreis,Intensivmedizin,64,400,,,,,,,,Plettenberg,51.21342,7.886491,Stufen,zugewiesen,Intensivmedizin
+261600020,772165000,Elisabeth Klinikum Schmalkalden,Elisabeth Klinikum Schmalkalden,Thüringen,Schmalkalden-Meiningen,Intensivmedizin,64,,,,,,,,,Schmalkalden,50.72227,10.44188,Stufen,zugewiesen,
+260610337,772166000,St. Josefs Krankenhaus Balserische Stiftung,St.-Josefs-Krankenhaus Balserische Stiftung Gießen,Hessen,Landkreis Gießen,Intensivmedizin,64,,,,,,,,,"Gießen, Lahn",50.57915,8.668328,Stufen,zugewiesen,
+260710715,772167000,Marienkrankenhaus Cochem,Marienkrankenhaus Cochem,Rheinland-Pfalz,Cochem-Zell,Intensivmedizin,64,,,,,,,,,Cochem,50.15574,7.179317,Stufen,zugewiesen,
+260611602,772169000,Helios Kliniken Idstein,Helios Klinik Idstein,Hessen,Rheingau-Taunus-Kreis,Intensivmedizin,64,,,,,,,,,Idstein,50.20882,8.263708,Stufen,zugewiesen,
+260711965,772170000,BundeswehrZentralkrankenhaus Koblenz,Bundeswehrzentralkrankenhaus Koblenz,Rheinland-Pfalz,Koblenz,Intensivmedizin,64,,,,,,,,,Koblenz am Rhein,50.36999,7.541915,Stufen,zugewiesen,
+260591221,772174000,Kreisklinikum Siegen,Hauptstandort Kreisklinikum Siegen,Nordrhein-Westfalen,Siegen-Wittgenstein,Intensivmedizin,64,1200,,,,,,,,Siegen,50.90304,8.020399,Stufen,zugewiesen,hochkomplex
+260610439,772176000,St. Josefs-Hospital Wiesbaden,St. Josefs-Hospital Wiesbaden,Hessen,"Wiesbaden, Landeshauptstadt",Intensivmedizin,64,,,,,,,,,Wiesbaden,50.07641,8.2541620000000009,Stufen,zugewiesen,
+260530272,772178000,LVR-Klinik Bonn,LVR-Klinik Bonn - Hauptstandort,Nordrhein-Westfalen,Kreis: Bonn,Intensivmedizin,64,,,,,,,,,Bonn,50.74533,7.089146,Stufen,zugewiesen,Intensivmedizin
+260530604,772187000,St.-Antonius-Hospital,St.-Antonius-Hospital,Nordrhein-Westfalen,Kreis: Städteregion Aachen (einschl. Stadt Aachen),Intensivmedizin,64,2000,,,,,,,,"Eschweiler, Rheinland",50.818600000000004,6.264196,Stufen,zugewiesen,hochkomplex
+260511781,772188000,"Rheinland Klinikum, Neuss",Rheinland Klinikum Lukaskrankenhaus Neuss,Nordrhein-Westfalen,Rhein-Kreis Neuss,Intensivmedizin,64,2100,,,,,,,,Neuss,51.1903,6.673051,Stufen,zugewiesen,hochkomplex
+260910352,772189000,Clinic Dr. Decker,Clinic Dr. Decker,Bayern,München,Intensivmedizin,64,,,,,,,,,München,48.1587,11.58973,Stufen,zugewiesen,
+260551416,772191000,"St. Franziskus-Hospital, Münster",St. Franziskus-Hospital Münster,Nordrhein-Westfalen,Münster,Intensivmedizin,64,2949,,,,,,,,"Münster, Westfalen",51.96063,7.648671,Stufen,zugewiesen,hochkomplex
+260530363,772193000,Eduardus-Krankenhaus,Eduardus-Krankenhaus,Nordrhein-Westfalen,Kreis: Köln,Intensivmedizin,64,660,,,,,,,,Köln,50.93271,6.98037,Stufen,zugewiesen,hochkomplex
+260910114,772195000,Helios Klinik München Perlach,HELIOS Klinik München Perlach,Bayern,München,Intensivmedizin,64,,,,,,,,,München,48.10222,11.62977,Stufen,zugewiesen,
+260612191,772197000,Asklepios Neurologische Klinik Bad Salzhausen,Asklepios Neurologische Klinik Bad Salzhausen,Hessen,Wetteraukreis,Intensivmedizin,64,,,,,,,,,Nidda,50.41962,8.988391,Stufen,zugewiesen,
+260710997,772202000,Diakonie Kliniken Hunsrück,Diakonie Kliniken Hunsrück,Rheinland-Pfalz,Rhein-Hunsrück-Kreis,Intensivmedizin,64,,,,,,,,,"Simmern, Hunsrück",49.98043,7.517383,Stufen,zugewiesen,
+260970468,772203000,Bezirkskrankenhaus Günzburg,Bezirkskrankenhaus Günzburg,Bayern,Günzburg,Intensivmedizin,64,,,,,,,,,Günzburg,48.4601,10.29111,Stufen,zugewiesen,
+260591107,772205000,GFO Kliniken Südwestfalen,St. Martinus-Hospital,Nordrhein-Westfalen,Olpe,Intensivmedizin,64,1600,,,,,,,,"Olpe, Biggesee",51.02746,7.846918,Stufen,zugewiesen,hochkomplex
+260591107,772206000,GFO Kliniken Südwestfalen,St. Josefs-Hospital,Nordrhein-Westfalen,Olpe,Intensivmedizin,64,500,,,,,,,,Lennestadt,51.1078,8.069856,Stufen,zugewiesen,Intensivmedizin
+260910090,772207000,Helios Klinikum München West,HELIOS Klinikum München West,Bayern,München,Intensivmedizin,64,,,,,,,,,München,48.14582,11.45423,Stufen,zugewiesen,
+260511645,772209000,Johanniter-Krankenhaus Rheinhausen,Johanniter-Krankenhaus Rheinhausen,Nordrhein-Westfalen,Duisburg,Intensivmedizin,64,1500,,,,,,,,Duisburg,51.41226,6.699234,Stufen,zugewiesen,hochkomplex
+260912274,772218000,Klinikum Seefeld,Klinikum Herrsching Schindlbeck,Bayern,Starnberg,Intensivmedizin,64,,,,,,,,,Herrsching am Ammersee,47.99476,11.17057,Stufen,zugewiesen,
+260530114,772222000,Gemeinschaftskrankenhaus Bonn St. Petrus (inkl. St. Elisabeth),"Gemeinschaftskrankenhaus Bonn St. Petrus (inkl. St. Elisabeth, Prinz-Albert-Str. 40)",Nordrhein-Westfalen,Kreis: Bonn,Intensivmedizin,64,1900,,,,,,,,Bonn,50.72759,7.103258,Stufen,zugewiesen,hochkomplex
+260913663,772223000,Dr. Lubos Kliniken Bogenhausen,Dr. Lubos Kliniken Bogenhausen,Bayern,München,Intensivmedizin,64,,,,,,,,,München,48.14872,11.61462,Stufen,zugewiesen,
+260910396,772233000,Artemed Klinikum München Süd,Artemed Klinikum München Süd,Bayern,München,Intensivmedizin,64,,,,,,,,,München,48.1028,11.54888,Stufen,zugewiesen,
+260510940,772234000,Agaplesion Bethesda Krankenhaus,Agaplesion Bethesda Krankenhaus Wuppertal,Nordrhein-Westfalen,Wuppertal,Intensivmedizin,64,1500,,,,,,,,Wuppertal,51.26815,7.130714,Stufen,zugewiesen,hochkomplex
+260914425,772236000,Krankenhaus Martha-Maria München,"Krankenhaus Martha-Maria, München-Solln",Bayern,München,Intensivmedizin,64,,,,,,,,,München,48.08529,11.53417,Stufen,zugewiesen,
+260930049,772241000,Bezirksklinikum Regensburg,Bezirksklinikum Regensburg,Bayern,Regensburg,Intensivmedizin,64,,,,,,,,,Regensburg,48.99817,12.08739,Stufen,zugewiesen,
+261600371,772244000,Helios Klinik Blankenhain,Helios Klinik Blankenhain,Thüringen,Weimarer Land,Intensivmedizin,64,,,,,,,,,"Blankenhain, Thüringen",50.85985,11.33934,Stufen,zugewiesen,
+260510096,772246000,Marien Hospital Düsseldorf,Marien Hospital Düsseldorf,Nordrhein-Westfalen,Düsseldorf,Intensivmedizin,64,1000,,,,,,,,Düsseldorf,51.23592,6.785017,Stufen,zugewiesen,hochkomplex
+260530103,772247000,Universitätsklinikum Bonn AöR,Universitätsklinikum Bonn - Campus Venusberg,Nordrhein-Westfalen,Kreis: Bonn,Intensivmedizin,64,9472,,,,,,,,Bonn,50.70153,7.102468,Stufen,zugewiesen,hochkomplex
+269713012,772248000,Ruhrlandklinik Essen - Westdeutsches Lungenzentrum am Universitätsklinikum Essen,Ruhrlandklinik,Nordrhein-Westfalen,Essen,Intensivmedizin,64,1650,,,,,,,,"Essen, Ruhr",51.36284,6.989072,Stufen,zugewiesen,hochkomplex
+261600337,772251000,"Katholisches Krankenhaus ""St. Johann Nepomuk"" Erfurt","Katholisches Krankenhaus „St. Johann Nepomuk"" Erfurt",Thüringen,Erfurt,Intensivmedizin,64,,,,,,,,,Erfurt,50.94725,11.0856,Stufen,zugewiesen,
+260591539,772252000,Christliches Klinikum Unna,Christliches Klinikum Unna Mitte,Nordrhein-Westfalen,Unna,Intensivmedizin,64,1900,,,,,,,,Unna,51.53682,7.685192,Stufen,zugewiesen,hochkomplex
+260591458,772253000,Mariannen-Hospital Werl,Mariannen-Hospital Werl,Nordrhein-Westfalen,Soest,Intensivmedizin,64,900,,,,,,,,Werl,51.5519,7.906319,Stufen,zugewiesen,Intensivmedizin
+261600188,772256000,"Thüringen Kliniken ""Georgius Agricola""","Thüringen-Kliniken „Georgius Agricola"", Standort Rudolstadt",Thüringen,Saalfeld-Rudolstadt,Intensivmedizin,64,,,,,,,,,Rudolstadt,50.70705,11.31563,Stufen,zugewiesen,
+260593018,772259000,Marienkrankenhaus,Marienkrankenhaus,Nordrhein-Westfalen,Soest,Intensivmedizin,64,1900,,,,,,,,"Soest, Westfalen",51.57474,8.112002,Stufen,zugewiesen,hochkomplex
+260530740,772261000,Cellitinnen-Krankenhaus Maria-Hilf,Cellitinnen-Krankenhaus Maria-Hilf,Nordrhein-Westfalen,Kreis: Rhein-Erft-Kreis,Intensivmedizin,64,980,,,,,,,,"Bergheim, Erft",50.95257,6.638103,Stufen,zugewiesen,hochkomplex
+260511177,772265000,Fachklinik 360°,Fachklinik 360°,Nordrhein-Westfalen,Mettmann,Intensivmedizin,64,762,,,,,,,,Ratingen,51.30028,6.858804,Stufen,zugewiesen,Intensivmedizin
+260660657,772268000,Neuro-Spine-Center Dr. Al-Hami,Neuro-Spine-Center Dr. Samir Al-Hami Fulda,Hessen,Landkreis Fulda,Intensivmedizin,64,,,,,,,,,Fulda,50.55095,9.64006,Stufen,zugewiesen,
+260912456,772269000,Kreisklinik Trostberg,Kreisklinik Trostberg,Bayern,Traunstein,Intensivmedizin,64,,,,,,,,,Trostberg,48.02823,12.54201,Stufen,zugewiesen,
+260910933,772271000,Kreisklinik Bad Reichenhall,Kreisklinik Bad Reichenhall,Bayern,Berchtesgadener Land,Intensivmedizin,64,,,,,,,,,Bad Reichenhall,47.72846,12.87131,Stufen,zugewiesen,
+260912434,772274000,Klinikum Traunstein,Klinikum Traunstein,Bayern,Traunstein,Intensivmedizin,64,,,,,,,,,"Traunstein, Oberbayern",47.87384,12.63248,Stufen,zugewiesen,
+260510029,772275000,Sana Kliniken Düsseldorf,Sana Kliniken Düsseldorf- Sana Krankenhaus Gerresheim,Nordrhein-Westfalen,Düsseldorf,Intensivmedizin,64,1140,,,,,,,,Düsseldorf,51.24321,6.855117,Stufen,zugewiesen,hochkomplex
+260510029,772276000,Sana Kliniken Düsseldorf,Sana Kliniken Düsseldorf - Sana Krankenhaus Benrath,Nordrhein-Westfalen,Düsseldorf,Intensivmedizin,64,813,,,,,,,,Düsseldorf,51.15261,6.870934,Stufen,zugewiesen,hochkomplex
+260532811,772277000,Krankenhaus Jülich,Krankenhaus Jülich,Nordrhein-Westfalen,Kreis: Düren,Intensivmedizin,64,740,,,,,,,,Jülich,50.92561,6.363588,Stufen,zugewiesen,hochkomplex
+260620408,772280000,Fachklinik für Lungenerkrankungen - Philippstiftung,Fachklinik für Lungenerkrankungen Immenhausen,Hessen,Landkreis Kassel,Intensivmedizin,64,,,,,,,,,"Immenhausen, Hess",51.42313,9.477583,Stufen,zugewiesen,
+260570692,772283000,Johannes Wesling Klinikum,Johannes Wesling Klinikum Minden,Nordrhein-Westfalen,Minden-Lübbecke,Intensivmedizin,64,7900,,,,,,,,"Minden, Westfalen",52.26091,8.89027,Stufen,zugewiesen,hochkomplex
+260710646,772307000,Klinikum Idar-Oberstein,Klinikum Idar-Oberstein,Rheinland-Pfalz,Birkenfeld,Intensivmedizin,64,,,,,,,,,Idar-Oberstein,49.71639,7.321048,Stufen,zugewiesen,
+261601123,772308000,St. Georg Klinikum Eisenach,St. Georg Klinikum Eisenach,Thüringen,Wartburgkreis,Intensivmedizin,64,,,,,,,,,"Eisenach, Thüringen",50.98871,10.31502,Stufen,zugewiesen,
+260510575,772315000,Helios Klinikum Krefeld,Helios Klinik Hüls,Nordrhein-Westfalen,Krefeld,Intensivmedizin,64,614,,,,,,,,Krefeld,51.37617,6.514596,Stufen,zugewiesen,Intensivmedizin
+260531967,772322000,Helios Klinikum Siegburg,Helios Klinikum Siegburg,Nordrhein-Westfalen,Kreis: Rhein-Sieg-Kreis,Intensivmedizin,64,3013,,,,,,,,Siegburg,50.79901,7.205888,Stufen,zugewiesen,hochkomplex
+260511805,772331000,Krankenhaus Mörsenbroich-Rath,St. Vinzenz-Krankenhaus,Nordrhein-Westfalen,Düsseldorf,Intensivmedizin,64,850,,,,,,,,Düsseldorf,51.24243,6.791371,Stufen,zugewiesen,hochkomplex
+260730138,772337000,Krankenhaus Zum Guten Hirten Ludwigshafen,Krankenhaus Zum Guten Hirten,Rheinland-Pfalz,Ludwigshafen am Rhein,Intensivmedizin,64,,,,,,,,,Ludwigshafen am Rhein,49.48762,8.385319,Stufen,zugewiesen,
+260940256,772340000,Kliniken des Landkreises Bamberg,Juraklinik Scheßlitz,Bayern,Bamberg,Intensivmedizin,64,,,,,,,,,Scheßlitz,49.97906,11.03832,Stufen,zugewiesen,
+260940256,772341000,Kliniken des Landkreises Bamberg,Steigerwaldklinik Burgebrach,Bayern,Bamberg,Intensivmedizin,64,,,,,,,,,Burgebrach,49.81891,10.73133,Stufen,zugewiesen,
+260530476,772347000,St. Elisabeth-Krankenhaus,St. Elisabeth-Krankenhaus Köln,Nordrhein-Westfalen,Kreis: Köln,Intensivmedizin,64,1900,,,,,,,,Köln,50.92395,6.897684,Stufen,zugewiesen,hochkomplex
+260730398,772351000,Evangelische Krankenhaus Bad Dürkheim,Evangelisches Krankenhaus Bad Dürkheim,Rheinland-Pfalz,Bad Dürkheim,Intensivmedizin,64,,,,,,,,,Bad Dürkheim,49.46654,8.178757,Stufen,zugewiesen,
+260610359,772356000,Sana Klinikum Offenbach,Sana Klinikum Offenbach,Hessen,"Offenbach am Main, Stadt",Intensivmedizin,64,,,,,,,,,Offenbach am Main,50.09419,8.756854,Stufen,zugewiesen,
+260550701,772358000,Stiftungsklinikum PROSELIS,Stiftungsklinikum Proselis - Prosper-Hospital Recklinghausen,Nordrhein-Westfalen,Recklinghausen,Intensivmedizin,64,2000,,,,,,,,"Recklinghausen, Westfalen",51.60648,7.191815,Stufen,zugewiesen,hochkomplex
+260511554,772359000,Marien-Hospital,Marien-Hospital Wesel,Nordrhein-Westfalen,Wesel,Intensivmedizin,64,700,,,,,,,,Wesel am Rhein,51.65566,6.611606,Stufen,zugewiesen,hochkomplex
+260570545,772361000,Krankenhaus Bad Oeynhausen,Krankenhaus Bad Oeynhausen,Nordrhein-Westfalen,Minden-Lübbecke,Intensivmedizin,64,1250,,,,,,,,Bad Oeynhausen,52.19331,8.796408,Stufen,zugewiesen,hochkomplex
+261600246,772367000,Helios Klinik Bleicherode,Helios Klinik Bleicherode - Fachkrankenhaus für Orthopädie,Thüringen,Nordhausen,Intensivmedizin,64,,,,,,,,,Bleicherode,51.44314,10.5668,Stufen,zugewiesen,
+261600894,772368000,Helios Klinikum Gotha,Helios Klinikum Gotha,Thüringen,Gotha,Intensivmedizin,64,,,,,,,,,"Gotha, Thüringen",50.9285,10.67828,Stufen,zugewiesen,
+260590457,772372000,Marienhospital Herne,Marienhospital Herne Klinik Mitte,Nordrhein-Westfalen,Herne,Intensivmedizin,64,1400,,,,,,,,Herne,51.52886,7.225762,Stufen,zugewiesen,hochkomplex
+260500389,772373000,St. Mauritius Therapieklinik,St. Mauritius Therapieklinik,Nordrhein-Westfalen,Rhein-Kreis Neuss,Intensivmedizin,64,430,,,,,,,,Meerbusch,51.27931,6.627281,Stufen,abgelehnt,
+260570556,772375000,Auguste-Viktoria-Klinik,Auguste-Viktoria-Klinik Bad Oeynhausen,Nordrhein-Westfalen,Minden-Lübbecke,Intensivmedizin,64,900,,,,,,,,Bad Oeynhausen,52.20653,8.786101,Stufen,zugewiesen,Intensivmedizin
+261000126,772376000,SHG Kliniken Völklingen,SHG-Kliniken Völklingen,Saarland,Regionalverband Saarbrücken,Intensivmedizin,64,,,,,,,,,Völklingen,49.2576,6.851946,Stufen,zugewiesen,
+260200570,772380000,Krankenhaus Tabea,Krankenhaus Tabea,Hamburg,Hamburg,Intensivmedizin,64,,,,,,,,,Hamburg,53.56439,9.791365,Stufen,zugewiesen,Intensivmedizin
+260530784,772393000,St. Katharinen-Hospital,St. Katharinen-Hospital Frechen,Nordrhein-Westfalen,Kreis: Rhein-Erft-Kreis,Intensivmedizin,64,1600,,,,,,,,Frechen,50.92316,6.80863,Stufen,zugewiesen,hochkomplex
+260530739,772394000,Krankenhaus St. Hubertusstift,St. Hubertus-Stift,Nordrhein-Westfalen,Kreis: Rhein-Erft-Kreis,Intensivmedizin,64,700,,,,,,,,"Bedburg, Erft",50.99788,6.576905,Stufen,zugewiesen,Intensivmedizin
+260531364,772395000,GFO Kliniken Troisdorf,St. Johannes-Krankenhaus,Nordrhein-Westfalen,Kreis: Rhein-Sieg-Kreis,Intensivmedizin,64,500,,,,,,,,Troisdorf,50.79737,7.117432,Stufen,zugewiesen,Intensivmedizin
+260531364,772396000,GFO Kliniken Troisdorf,St. Josef-Hospital Troisdorf,Nordrhein-Westfalen,Kreis: Rhein-Sieg-Kreis,Intensivmedizin,64,1178,,,,,,,,Troisdorf,50.81743,7.159311,Stufen,zugewiesen,komplex
+261000422,772400000,Marienhaus Klinikum St. Wendel-Ottweiler,Marienhaus Klinikum St. Wendel,Saarland,St. Wendel,Intensivmedizin,64,,,,,,,,,"St. Wendel, Saar",49.45413,7.178329,Stufen,zugewiesen,
+260911854,772412000,Kreiskrankenhaus Schrobenhausen,Kreiskrankenhaus Schrobenhausen,Bayern,Neuburg-Schrobenhausen,Intensivmedizin,64,,,,,,,,,Schrobenhausen,48.57227,11.26436,Stufen,zugewiesen,
+260920172,772415000,DONAUISAR Klinikum Deggendorf-Dingolfing-Landau gKU,DONAUISAR Klinikum Dingolfing,Bayern,Dingolfing-Landau,Intensivmedizin,64,,,,,,,,,Dingolfing,48.62243,12.49036,Stufen,zugewiesen,
+260590468,772418000,St. Anna-Hospital,St. Anna Hospital Herne,Nordrhein-Westfalen,Herne,Intensivmedizin,64,4100,,,,,,,,"Herne, Westfalen",51.53745,7.158938,Stufen,zugewiesen,hochkomplex
+260510085,772419000,St. Martinus-Krankenhaus,St. Martinus-Krankenhaus Düsseldorf,Nordrhein-Westfalen,Düsseldorf,Intensivmedizin,64,492,,,,,,,,Düsseldorf,51.2118,6.760554,Stufen,zugewiesen,Intensivmedizin
+260511770,772425000,Krankenhaus Neuwerk Maria von den Aposteln,"Krankenhaus Neuwerk ""Maria von den Aposteln""",Nordrhein-Westfalen,Mönchengladbach,Intensivmedizin,64,1450,,,,,,,,Mönchengladbach,51.22457,6.470495,Stufen,zugewiesen,hochkomplex
+260730478,772426000,Nardini Klinikum,Nardini Klinikum - Standort St. Johannis Landstuhl,Rheinland-Pfalz,Kaiserslautern,Intensivmedizin,64,,,,,,,,,Landstuhl,49.399,7.581995,Stufen,zugewiesen,
+260730478,772427000,Nardini Klinikum,Nardini Klinikum - Standort St. Elisabeth Krankenhaus Zweibrücken,Rheinland-Pfalz,Zweibrücken,Intensivmedizin,64,,,,,,,,,"Zweibrücken, Pfalz",49.24643,7.363771,Stufen,zugewiesen,
+260930799,772430000,Sana Kliniken des Landkreises Cham,Sana Kliniken -Krankenhaus Cham,Bayern,Cham,Intensivmedizin,64,,,,,,,,,"Cham, Oberpfalz",49.22549,12.65963,Stufen,zugewiesen,
+260611862,772431000,Kerckhoff-Klinik,Kerckhoff-Klinik Bad Nauheim,Hessen,Wetteraukreis,Intensivmedizin,64,,,,,,,,,Bad Nauheim,50.36981,8.742328,Stufen,zugewiesen,
+260550131,772432000,Universitätskliniken Münster AöR,Universitätsklinikum Münster,Nordrhein-Westfalen,Münster,Intensivmedizin,64,3000,,,,,,,,"Münster, Westfalen",51.9612,7.595886,Stufen,zugewiesen,hochkomplex
+260590641,772434000,Marien-Hospital Witten,Marien-Hospital Witten,Nordrhein-Westfalen,Ennepe-Ruhr-Kreis,Intensivmedizin,64,2500,,,,,,,,Witten,51.44524,7.337106,Stufen,zugewiesen,hochkomplex
+260700290,772440000,Diakonie Krankenhaus Kirn,Diakonie Krankenhaus Kirn,Rheinland-Pfalz,Bad Kreuznach,Intensivmedizin,64,,,,,,,,,Kirn,49.79477,7.456014,Stufen,zugewiesen,
+260641301,772448000,AGAPLESION ELISABETHENSTIFT EVANGELSICHES KRANKENHAUS,Agaplesion Elisabethenstift Ev. Krankenhaus Darmstadt,Hessen,"Darmstadt, Wissenschaftsstadt",Intensivmedizin,64,,,,,,,,,Darmstadt,49.87348,8.665796,Stufen,zugewiesen,
+260610100,772451000,Sankt Katharinen-Krankenhaus,St. Katharinen-Krankenhaus Frankfurt,Hessen,"Frankfurt am Main, Stadt",Intensivmedizin,64,,,,,,,,,Frankfurt am Main,50.136,8.71091,Stufen,zugewiesen,
+260550712,772452000,Elisabeth Krankenhaus,Elisabeth Krankenhaus Recklinghausen,Nordrhein-Westfalen,Recklinghausen,Intensivmedizin,64,295,,,,,,,,"Recklinghausen, Westfalen",51.56842,7.208084,Stufen,zugewiesen,hochkomplex
+260600255,772453000,Heilig-Geist Hospital,Heilig-Geist Hospital Bensheim,Hessen,Landkreis Bergstraße,Intensivmedizin,64,,,,,,,,,Bensheim,49.67828,8.620447,Stufen,zugewiesen,
+260921162,772461000,Landkreis Passau Gesundheitseinrichtungen,Kreiskrankenhaus Vilshofen,Bayern,Passau,Intensivmedizin,64,,,,,,,,,Vilshofen,48.6278,13.19837,Stufen,zugewiesen,
+260921162,772462000,Landkreis Passau Gesundheitseinrichtungen,Kreiskrankenhaus Rotthalmünster,Bayern,Passau,Intensivmedizin,64,,,,,,,,,Rotthalmünster,48.35438,13.20204,Stufen,zugewiesen,
+260611247,772469000,Main-Kinzig-Kliniken Schlüchtern,Main-Kinzig-Kliniken Schlüchtern,Hessen,Main-Kinzig-Kreis,Intensivmedizin,64,,,,,,,,,Schlüchtern,50.35319,9.527116,Stufen,zugewiesen,
+260611225,772471000,Main-Kinzig-Kliniken Gelnhausen,Main-Kinzig-Kliniken Gelnhausen,Hessen,Main-Kinzig-Kreis,Intensivmedizin,64,,,,,,,,,Gelnhausen,50.20662,9.181176,Stufen,zugewiesen,
+260551165,772472000,Klinikum Vest,Paracelsus-Klinik Marl,Nordrhein-Westfalen,Recklinghausen,Intensivmedizin,64,650,,,,,,,,"Marl, Westfalen",51.66211,7.123744,Stufen,zugewiesen,komplex
+260551165,772473000,Klinikum Vest,Knappschaftskrankenhaus Recklinghausen,Nordrhein-Westfalen,Recklinghausen,Intensivmedizin,64,1800,,,,,,,,"Recklinghausen, Westfalen",51.62032,7.175755,Stufen,zugewiesen,hochkomplex
+260511510,772474000,Krankenhaus Bethanien,Krankenhaus Bethanien Moers,Nordrhein-Westfalen,Wesel,Intensivmedizin,64,1400,,,,,,,,Moers,51.46097,6.634029,Stufen,zugewiesen,hochkomplex
+260571421,772475000,Kath. Hospitalvereinigung Ostwestfalen,Kath. Hospitalvereinigung Ostwestfalen - Marienhospital Oelde,Nordrhein-Westfalen,Warendorf,Intensivmedizin,64,600,,,,,,,,"Oelde, Westfalen",51.82152,8.142862,Stufen,zugewiesen,Intensivmedizin
+260571421,772477000,Kath. Hospitalvereinigung Ostwestfalen,Kath. Hospitalvereinigung Ostwestfalen - Sankt Elisabeth Hospital Gütersloh,Nordrhein-Westfalen,Gütersloh,Intensivmedizin,64,1300,,,,,,,,Gütersloh,51.88274,8.381512,Stufen,zugewiesen,hochkomplex
+260610645,772483000,Schön Klinik Lorsch,Schön Klinik Lorsch,Hessen,Landkreis Bergstraße,Intensivmedizin,64,,,,,,,,,"Lorsch, Hess",49.65233,8.562699,Stufen,zugewiesen,
+260913823,772484000,Schön Klinik Bad Aibling SE & Co. KG,Schön Klinik Bad Aibling,Bayern,Rosenheim,Intensivmedizin,64,,,,,,,,,Bad Aibling,47.85685,12.02904,Stufen,zugewiesen,
+260641038,772486000,Asklepios Schlossberg Klinik Bad König,Asklepios Schlossberg Klinik Bad König,Hessen,Odenwaldkreis,Intensivmedizin,64,,,,,,,,,Bad König,49.74489,9.005384,Stufen,zugewiesen,
+260730376,772490000,Kreiskrankenhaus Alzey,Kreiskrankenhaus Alzey,Rheinland-Pfalz,Alzey-Worms,Intensivmedizin,64,,,,,,,,,Alzey,49.74645,8.103998,Stufen,zugewiesen,
+260940655,772495000,Schön Klinik Bad Staffelstein SE & Co. KG,Schön Klinik Bad Staffelstein,Bayern,Lichtenfels,Intensivmedizin,64,,,,,,,,,Bad Staffelstein,50.11116,10.99241,Stufen,zugewiesen,
+260660862,772507000,Kliniken des Landkreises Kassel,Kreiskliniken Kassel Wolfhagen,Hessen,Landkreis Kassel,Intensivmedizin,64,,,,,,,,,Wolfhagen,51.31992,9.190701,Stufen,zugewiesen,
+260660862,772508000,Kliniken des Landkreises Kassel,Kreiskliniken Kassel Hofgeismar,Hessen,Landkreis Kassel,Intensivmedizin,64,,,,,,,,,Hofgeismar,51.49595,9.369422,Stufen,zugewiesen,
+260930016,772510000,Klinikum St. Marien Amberg,Klinikum St. Marien Amberg,Bayern,Amberg,Intensivmedizin,64,,,,,,,,,"Amberg, Oberpfalz",49.44757,11.86703,Stufen,zugewiesen,
+260500620,772516000,UKM Marienhospital Steinfurt,Marienhospital Steinfurt,Nordrhein-Westfalen,Steinfurt,Intensivmedizin,64,1823,,,,,,,,"Steinfurt, Westfalen",52.12667,7.401269,Stufen,zugewiesen,komplex
+260971802,772527000,Therapiezentrum Burgau neurologische Fachklinik,Therapiezentrum Burgau,Bayern,Günzburg,Intensivmedizin,64,,,,,,,,,"Burgau, Schwab",48.43512,10.40609,Stufen,zugewiesen,
+260711863,772529000,Gesundheitszentrum Glantal,Gesundheitszentrum Glantal,Rheinland-Pfalz,Bad Kreuznach,Intensivmedizin,64,,,,,,,,,"Meisenheim, Glan",49.70656,7.677173,Stufen,zugewiesen,
+260200046,772530000,Schön Klinik Hamburg Eilbek SE & Co. KG,Schön Klinik Hamburg,Hamburg,Hamburg,Intensivmedizin,64,,,,,,,,,Hamburg,53.57792,10.05419,Stufen,zugewiesen,hochkomplex
+260200400,772533000,Kath. Marienkrankenhaus,Katholisches Marienkrankenhaus,Hamburg,Hamburg,Intensivmedizin,64,,,,,,,,,Hamburg,53.55869,10.03016,Stufen,zugewiesen,hochkomplex
+260530660,772534000,Krankenhaus Düren,Krankenhaus Düren,Nordrhein-Westfalen,Kreis: Düren,Intensivmedizin,64,1750,,,,,,,,"Düren, Rheinland",50.80803,6.496522,Stufen,zugewiesen,hochkomplex
+261600042,772539000,Klinikum Bad Salzungen,Klinikum Bad Salzungen,Thüringen,Wartburgkreis,Intensivmedizin,64,,,,,,,,,Bad Salzungen,50.80381,10.21808,Stufen,zugewiesen,
+260920036,772541000,Kinderkrankenhaus St. Marien,LA-Regio Kliniken Kinderklinik St. Marien Landshut,Bayern,Landshut,Intensivmedizin,64,,,,,,,,,"Landshut, Isar",48.53447,12.16445,Stufen,zugewiesen,
+260920387,772548000,Krankenhaus Vilsbiburg,LA-Regio Kliniken Krankenhaus Vilsbiburg,Bayern,Landshut,Intensivmedizin,64,,,,,,,,,Vilsbiburg,48.44534,12.36002,Stufen,zugewiesen,
+260551154,772550000,Bergmannsheil und Kinderklinik Buer,Bergmannsheil- und Kinderklinik Buer,Nordrhein-Westfalen,Gelsenkirchen,Intensivmedizin,64,1700,,,,,,,,Gelsenkirchen,51.57139,7.060248,Stufen,zugewiesen,hochkomplex
+260710759,772551000,Rhein-Mosel-Fachklinik,Rhein-Mosel-Fachklinik,Rheinland-Pfalz,Mayen-Koblenz,Intensivmedizin,64,,,,,,,,,Andernach,50.42896,7.397558,Stufen,zugewiesen,
+260711636,772554000,Diakonie Kliniken Bad Kreuznach,Diakonie Kliniken Bad Kreuznach,Rheinland-Pfalz,Bad Kreuznach,Intensivmedizin,64,,,,,,,,,Bad Kreuznach,49.8369,7.863158,Stufen,zugewiesen,
+260913709,772556000,Schön Klinik München Harlaching,Schön Klinik München Harlaching,Bayern,München,Intensivmedizin,64,,,,,,,,,München,48.10408,11.56679,Stufen,zugewiesen,
+260593030,772560000,Kath. Kliniken im Märkischen Kreis,Bethanien Krankenhaus Iserlohn,Nordrhein-Westfalen,Märkischer Kreis,Intensivmedizin,64,750,,,,,,,,Iserlohn,51.37116,7.693295,Stufen,zugewiesen,Intensivmedizin
+260592084,772561000,St. Barbara Klinik Hamm,St. Barbara-Klinik Hamm,Nordrhein-Westfalen,Hamm,Intensivmedizin,64,3774,,,,,,,,"Hamm, Westfalen",51.70824,7.841748,Stufen,zugewiesen,hochkomplex
+260620011,772565000,Klinikum Kassel,Klinikum Kassel,Hessen,"Kassel, documenta-Stadt",Intensivmedizin,64,,,,,,,,,"Kassel, Hess",51.32855,9.509433,Stufen,zugewiesen,
+260730387,772577000,Rheinhessen-Fachklinik,Rheinhessen-Fachklinik Alzey,Rheinland-Pfalz,Alzey-Worms,Intensivmedizin,64,,,,,,,,,Alzey,49.74261,8.12986,Stufen,zugewiesen,
+260200035,772584000,Asklepios Klinik Barmbek,Asklepios Klinik Barmbek,Hamburg,Hamburg,Intensivmedizin,64,,,,,,,,,Hamburg,53.60625,10.03665,Stufen,zugewiesen,hochkomplex
+260640743,772588000,Asklepios Klinik Seligenstadt,Asklepios Klinik Seligenstadt,Hessen,Landkreis Offenbach,Intensivmedizin,64,,,,,,,,,"Seligenstadt, Hess",50.04169,8.964988,Stufen,zugewiesen,
+260551074,772589000,St. Josef-Stift Sendenhorst,St. Josef-Stift Sendenhorst,Nordrhein-Westfalen,Warendorf,Intensivmedizin,64,4000,,,,,,,,Sendenhorst,51.8433,7.821975,Stufen,zugewiesen,Intensivmedizin
+260730127,772591000,St. Marienkrankenhaus und St. Annastiftskrankenhaus,St. Marienkrankenhaus Ludwigshafen,Rheinland-Pfalz,Ludwigshafen am Rhein,Intensivmedizin,64,,,,,,,,,Ludwigshafen am Rhein,49.45812,8.408191,Stufen,zugewiesen,
+260660258,772593000,Helios St. Elisabeth Klinik Hünfeld,Helios St. Elisabeth-Klinik Hünfeld,Hessen,Landkreis Fulda,Intensivmedizin,64,,,,,,,,,Hünfeld,50.66319,9.767075,Stufen,zugewiesen,
+260510143,772595000,Paracelsus Klinik Golzheim,Paracelsus Klinik Golzheim,Nordrhein-Westfalen,Düsseldorf,Intensivmedizin,64,300,,,,,,,,Düsseldorf,51.25431,6.759437,Stufen,zugewiesen,Intensivmedizin
+260593600,772596000,Klinikum Hochsauerland,St. Walburga-Krankenhaus Meschede,Nordrhein-Westfalen,Hochsauerlandkreis,Intensivmedizin,64,746,,,,,,,,Meschede,51.34296,8.288784,Stufen,zugewiesen,hochkomplex
+260593600,772597000,Klinikum Hochsauerland,Karolinen-Hospital Hüsten,Nordrhein-Westfalen,Hochsauerlandkreis,Intensivmedizin,64,3791,,,,,,,,"Arnsberg, Westfalen",51.4267,7.9991390000000004,Stufen,zugewiesen,hochkomplex
+260593600,772598000,Klinikum Hochsauerland,St. Johannes Hospital,Nordrhein-Westfalen,Hochsauerlandkreis,Intensivmedizin,64,530,,,,,,,,"Arnsberg, Westfalen",51.45029,7.963874,Stufen,zugewiesen,Intensivmedizin
+260510575,772603000,Helios Klinikum Krefeld,Helios St. Josefshospital Uerdingen,Nordrhein-Westfalen,Krefeld,Intensivmedizin,64,701,,,,,,,,Krefeld-Uerdingen,51.35286,6.6481,Stufen,zugewiesen,Intensivmedizin
+261000320,772610000,Krankenhaus Saarlouis vom DRK,Krankenhaus Saarlouis vom DRK,Saarland,Saarlouis,Intensivmedizin,64,,,,,,,,,Saarlouis,49.31378,6.74425,Stufen,zugewiesen,
+260591403,772614000,Krankenhaus Maria Hilf,Krankenhaus Maria Hilf Warstein,Nordrhein-Westfalen,Soest,Intensivmedizin,64,600,,,,,,,,Warstein,51.44175,8.355967,Stufen,zugewiesen,hochkomplex
+260530283,772616000,Universitätsklinikum Köln AöR,CardioCliniC Köln,Nordrhein-Westfalen,Kreis: Köln,Intensivmedizin,64,450,,,,,,,,Köln,50.94121,7.008974,Stufen,zugewiesen,hochkomplex
+261600188,772621000,"Thüringen Kliniken ""Georgius Agricola""","Thüringen-Kliniken „Georgius Agricola"", Standort Saalfeld",Thüringen,Saalfeld-Rudolstadt,Intensivmedizin,64,,,,,,,,,Saalfeld/Saale,50.64416,11.34393,Stufen,zugewiesen,
+260500254,772646000,Schön Klinik Düsseldorf,Schön Klinik Düsseldorf,Nordrhein-Westfalen,Düsseldorf,Intensivmedizin,64,850,,,,,,,,Düsseldorf,51.23146,6.727645,Stufen,zugewiesen,hochkomplex
+260513282,772651000,Helios Rhein-Ruhr-Klinikum,Helios Rhein-Ruhr Kliniken - St. Anna Klinik Duisburg,Nordrhein-Westfalen,Duisburg,Intensivmedizin,64,1090,,,,,,,,Duisburg-Huckingen,51.3645,6.754267,Stufen,zugewiesen,hochkomplex
+260513282,772652000,Helios Rhein-Ruhr-Klinikum,Helios Rhein-Ruhr Kliniken - Klinik Duisburg-Homberg,Nordrhein-Westfalen,Duisburg,Intensivmedizin,64,475,,,,,,,,Duisburg-Homberg,51.45331,6.7103,Stufen,zugewiesen,hochkomplex
+260640732,772654000,Asklepios Klinik Langen,Asklepios Klinik Langen,Hessen,Landkreis Offenbach,Intensivmedizin,64,,,,,,,,,Langen(Hessen),49.99842,8.683549,Stufen,zugewiesen,
+260591389,772657000,Klinikum Stadt Soest,Klinikum Stadt Soest,Nordrhein-Westfalen,Soest,Intensivmedizin,64,1800,,,,,,,,"Soest, Westfalen",51.56514,8.078619,Stufen,zugewiesen,hochkomplex
+260940109,772661000,Klinikum Bayreuth,Klinik Hohe Warte,Bayern,Bayreuth,Intensivmedizin,64,,,,,,,,,Bayreuth,49.967,11.58479,Stufen,zugewiesen,
+260620670,772662000,Hessenklinik Stadtkrankenhaus Korbach,Hessenklinik Stadtkrankenhaus Korbach,Hessen,Landkreis Waldeck-Frankenberg,Intensivmedizin,64,,,,,,,,,Korbach,51.26732,8.870617,Stufen,zugewiesen,
+261000898,772663000,Marienhaus Klinikum Neunkirchen,Marienhaus Klinikum Neunkirchen,Saarland,Neunkirchen,Intensivmedizin,64,,,,,,,,,"Neunkirchen, Saar",49.31781,7.227322,Stufen,zugewiesen,
+261600280,772664000,SRH Krankenhaus Waltershausen-Friedrichroda,SRH Krankenhaus Waltershausen - Friedrichroda,Thüringen,Gotha,Intensivmedizin,64,,,,,,,,,Friedrichroda,50.8608,10.56018,Stufen,zugewiesen,
+260570874,772673000,St. Vincenz-Krankenhaus Paderborn,St. Vincenz,Nordrhein-Westfalen,Paderborn,Intensivmedizin,64,1800,,,,,,,,Paderborn,51.71859,8.759052,Stufen,zugewiesen,hochkomplex
+260570874,772674000,St. Vincenz-Krankenhaus Paderborn,St. Josef,Nordrhein-Westfalen,Paderborn,Intensivmedizin,64,530,,,,,,,,Salzkotten,51.67774,8.617555,Stufen,zugewiesen,Intensivmedizin
+260910693,772675000,Innklinikum Altötting und Mühldorf,InnKlinikum Altötting,Bayern,Altötting,Intensivmedizin,64,,,,,,,,,Altötting,48.23344,12.675840000000001,Stufen,zugewiesen,
+260200901,772680000,Bethesda Krankenhaus Bergedorf,Agaplesion Bethesda Krankenhaus Bergedorf,Hamburg,Hamburg,Intensivmedizin,64,,,,,,,,,Hamburg,53.48621,10.23593,Stufen,zugewiesen,hochkomplex
+260200024,772681000,Asklepios Klinik St. Georg,Asklepios Klinik St. Georg,Hamburg,Hamburg,Intensivmedizin,64,,,,,,,,,Hamburg,53.56032,10.01616,Stufen,zugewiesen,hochkomplex
+261000397,772682000,Kreiskrankenhaus St. Ingbert,Kreiskrankenhaus St. Ingbert,Saarland,Saarpfalz-Kreis,Intensivmedizin,64,,,,,,,,,St. Ingbert,49.29055,7.113415,Stufen,zugewiesen,
+260530181,772686000,Helios Klinikum Bonn/Rhein-Sieg,Helios Klinikum Bonn/Rhein-Sieg,Nordrhein-Westfalen,Kreis: Bonn,Intensivmedizin,64,1003,,,,,,,,Bonn,50.70735,7.031853,Stufen,zugewiesen,hochkomplex
+260531898,772687000,Cellitinnen-Krankenhaus St. Hildegardis,Cellitinnen-Krankenhaus St. Hildegardis,Nordrhein-Westfalen,Kreis: Köln,Intensivmedizin,64,1000,,,,,,,,Köln,50.93109,6.923667,Stufen,zugewiesen,hochkomplex
+260510906,772691000,Helios Universitätsklinikum Wuppertal,Helios Universitätsklinikum Wuppertal,Nordrhein-Westfalen,Wuppertal,Intensivmedizin,64,2353,,,,,,,,Wuppertal,51.274,7.174431,Stufen,zugewiesen,hochkomplex
+260510906,772692000,Helios Universitätsklinikum Wuppertal,"Helios Klinikum Wuppertal, Standort Elberfeld",Nordrhein-Westfalen,Wuppertal,Intensivmedizin,64,1581,,,,,,,,Wuppertal,51.24979,7.133326,Stufen,zugewiesen,hochkomplex
+260710635,772695000,"ESB Krankenhaus der Elisabeth-Stiftung, Walter-Bleicker-Platz, 55765 Birkenfeld",Krankenhaus der Elisabeth Stiftung,Rheinland-Pfalz,Birkenfeld,Intensivmedizin,64,,,,,,,,,"Birkenfeld, Nahe",49.64687,7.159896,Stufen,zugewiesen,
+261600315,772698000,Kreiskrankenhaus Greiz,Kreiskrankenhaus Greiz-Ronneburg Greiz,Thüringen,Greiz,Intensivmedizin,64,,,,,,,,,Greiz,50.66295,12.1984,Stufen,zugewiesen,
+260913607,772701000,VITREA Klinik Kipfenberg,VITRA Klinik Kipfenberg,Bayern,Eichstätt,Intensivmedizin,64,,,,,,,,,"Kipfenberg, Oberbayern",48.95201,11.39429,Stufen,zugewiesen,
+260920274,772702000,Asklepios Klinikum Bad Abbach,Asklepios Klinikum Bad Abbach,Bayern,Kelheim,Intensivmedizin,64,,,,,,,,,Bad Abbach,48.93307,12.03793,Stufen,zugewiesen,
+260620658,772704000,Kreiskrankenhaus Frankenberg,Kreiskrankenhaus Frankenberg,Hessen,Landkreis Waldeck-Frankenberg,Intensivmedizin,64,,,,,,,,,Frankenberg(Eder),51.06225,8.792199,Stufen,zugewiesen,
+260530626,772720000,Eifelklinik St. Brigida,Eifelklinik St. Brigida,Nordrhein-Westfalen,Kreis: Städteregion Aachen (einschl. Stadt Aachen),Intensivmedizin,64,900,,,,,,,,Simmerath,50.60498,6.301682,Stufen,zugewiesen,Intensivmedizin
+260950841,772725000,Dr. Becker Kiliani Klinik - Akut,Dr. Becker Kiliani-Klinik Bad Windsheim,Bayern,Neustadt a.d.Aisch-Bad Windsheim,Intensivmedizin,64,,,,,,,,,Bad Windsheim,49.50911,10.41183,Stufen,zugewiesen,
+260611759,772726000,Krankenhaus Eichhof,Krankenhaus Eichhof Lauterbach,Hessen,Vogelsbergkreis,Intensivmedizin,64,,,,,,,,,Lauterbach(Hessen),50.63009,9.391266,Stufen,zugewiesen,
+260730263,772728000,Städtisches Krankenhaus Pirmasens,"Städtisches Krankenhaus Pirmasens, Standort Rodalben",Rheinland-Pfalz,Südwestpfalz,Intensivmedizin,64,,,,,,,,,Rodalben,49.24139,7.634123,Stufen,zugewiesen,
+260641243,772736000,AGAPLESION Frankfurter Diakonie Kliniken,Agaplesion Bethanien Krankenhaus,Hessen,"Frankfurt am Main, Stadt",Intensivmedizin,64,,,,,,,,,Frankfurt am Main,50.12918,8.706433,Stufen,zugewiesen,
+260641243,772737000,AGAPLESION Frankfurter Diakonie Kliniken,Agaplesion Markus Krankenhaus,Hessen,"Frankfurt am Main, Stadt",Intensivmedizin,64,,,,,,,,,Frankfurt am Main,50.13673,8.647392,Stufen,zugewiesen,
+261601010,772741000,Eichsfeld Klinikum,"Eichsfeld Klinikum, Standort Heilbad Heiligenstadt",Thüringen,Eichsfeld,Intensivmedizin,64,,,,,,,,,Heilbad Heiligenstadt,51.37677,10.14137,Stufen,zugewiesen,
+261601010,772743000,Eichsfeld Klinikum,"Eichsfeld Klinikum, Standort Niederorschel (Reifenstein)",Thüringen,Eichsfeld,Intensivmedizin,64,,,,,,,,,Kleinbartloff,51.34725,10.36315,Stufen,zugewiesen,
+260590071,772744000,Katholisches Klinikum Bochum,St. Josef-Hospital/St. Elisabeth-Hospital Bochum,Nordrhein-Westfalen,Bochum,Intensivmedizin,64,1900,,,,,,,,Bochum,51.49392,7.228268,Stufen,zugewiesen,hochkomplex
+260590071,772746000,Katholisches Klinikum Bochum,Katholisches Klinikum Bochum - Klinik Blankenstein,Nordrhein-Westfalen,Ennepe-Ruhr-Kreis,Intensivmedizin,64,50,,,,,,,,"Hattingen, Ruhr",51.40484,7.222514,Stufen,abgelehnt,
+260591334,772754000,Dreifaltigkeits-Hospital,Dreifaltigkeits-Hospital Lippstadt,Nordrhein-Westfalen,Soest,Intensivmedizin,64,1000,,,,,,,,Lippstadt,51.67328,8.338461,Stufen,zugewiesen,hochkomplex
+260591334,772755000,Dreifaltigkeits-Hospital,Marienhospital Erwitte,Nordrhein-Westfalen,Soest,Intensivmedizin,64,450,,,,,,,,Erwitte,51.61505,8.339356,Stufen,zugewiesen,komplex
+260591301,772756000,Hospital Zum Heiligen Geist,Hospital zum Hl. Geist Geseke,Nordrhein-Westfalen,Soest,Intensivmedizin,64,100,,,,,,,,Geseke,51.63661,8.510186,Stufen,zugewiesen,Intensivmedizin
+260511031,772766000,St. Antonius - Hospital,St.-Antonius-Hospital Kleve,Nordrhein-Westfalen,Kleve,Intensivmedizin,64,1100,,,,,,,,"Kleve, Niederrhein",51.7733,6.136408,Stufen,zugewiesen,hochkomplex
+260511020,772767000,Marienhospital,Marienhospital Kevelaer,Nordrhein-Westfalen,Kleve,Intensivmedizin,64,1300,,,,,,,,Kevelaer,51.58405,6.249994,Stufen,zugewiesen,hochkomplex
+260510995,772768000,Wilhelm-Anton-Hospital,Wilhelm-Anton-Hospital Goch,Nordrhein-Westfalen,Kleve,Intensivmedizin,64,1100,,,,,,,,Goch,51.67721,6.181284,Stufen,zugewiesen,hochkomplex
+260610690,772772000,Kreiskliniken Darmstadt-Dieburg,Kreiskliniken Darmstadt-Dieburg Groß-Umstadt,Hessen,Landkreis Darmstadt-Dieburg,Intensivmedizin,64,,,,,,,,,Groß-Umstadt,49.86739,8.93679,Stufen,zugewiesen,
+260610690,772773000,Kreiskliniken Darmstadt-Dieburg,Kreiskliniken Darmstadt-Dieburg Seeheim-Jugenheim,Hessen,Landkreis Darmstadt-Dieburg,Intensivmedizin,64,,,,,,,,,Seeheim-Jugenheim,49.75343,8.638485,Stufen,zugewiesen,
+260510699,772781000,Johanniter - Ev. Krankenhaus Bethesda Mönchengladbach,Johanniter - Ev. Krankenhaus Bethesda Mönchengladbach,Nordrhein-Westfalen,Mönchengladbach,Intensivmedizin,64,1800,,,,,,,,Mönchengladbach,51.1989,6.425375,Stufen,zugewiesen,hochkomplex
+260510575,772782000,Helios Klinikum Krefeld,Helios Klinikum Krefeld,Nordrhein-Westfalen,Krefeld,Intensivmedizin,64,5142,,,,,,,,Krefeld,51.31997,6.566555,Stufen,zugewiesen,hochkomplex
+260730229,772789000,Marienhaus Klinikum Hetzelstift Neustadt/W,Marienhaus Klinikum Hetzelstift,Rheinland-Pfalz,Neustadt an der Weinstraße,Intensivmedizin,64,,,,,,,,,Neustadt an der Weinstraße,49.34656,8.149719,Stufen,zugewiesen,
+260550119,772790000,Ev. Klinikum Gelsenkirchen,Evangelisches Klinikum Gelsenkirchen,Nordrhein-Westfalen,Gelsenkirchen,Intensivmedizin,64,2452,,,,,,,,Gelsenkirchen,51.5099,7.089297,Stufen,zugewiesen,hochkomplex
+260730116,772801000,Klinikum der Stadt Ludwigshafen am Rhein,Klinikum der Stadt Ludwigshafen am Rhein,Rheinland-Pfalz,Ludwigshafen am Rhein,Intensivmedizin,64,,,,,,,,,Ludwigshafen am Rhein,49.49086,8.423894,Stufen,zugewiesen,
+260550961,772804000,"St. Franziskus-Hospital, Ahlen",St. Franziskus-Hospital Ahlen,Nordrhein-Westfalen,Warendorf,Intensivmedizin,64,1100,,,,,,,,"Ahlen, Westfalen",51.7669,7.885046,Stufen,zugewiesen,hochkomplex
+260620044,772805000,Helios Kliniken Kassel,Helios Kliniken Kassel,Hessen,"Kassel, documenta-Stadt",Intensivmedizin,64,,,,,,,,,"Kassel, Hess",51.31198,9.454062,Stufen,zugewiesen,
+260611156,772808000,Kreiskrankenhaus Weilburg,Kreiskrankenhaus Weilburg Standort Weilmünster,Hessen,Landkreis Limburg-Weilburg,Intensivmedizin,64,,,,,,,,,Weilmünster,50.42424,8.390742,Stufen,zugewiesen,
+260531730,772819000,Städt. Krankenhaus Köln-Merheim,Kliniken Köln - Krankenhaus Köln-Merheim,Nordrhein-Westfalen,Kreis: Köln,Intensivmedizin,64,5569,,,,,,,,Köln,50.93828,7.053504,Stufen,zugewiesen,hochkomplex
+260570022,772829000,Klinikum Bielefeld,Krankenhaus Halle,Nordrhein-Westfalen,Gütersloh,Intensivmedizin,64,875,,,,,,,,Halle(Westfalen),52.0548,8.355353,Stufen,zugewiesen,Intensivmedizin
+260570022,772830000,Klinikum Bielefeld,Klinikum Bielefeld Rosenhöhe,Nordrhein-Westfalen,Bielefeld,Intensivmedizin,64,1696,,,,,,,,Bielefeld,51.98268,8.532294,Stufen,zugewiesen,komplex
+260570022,772831000,Klinikum Bielefeld,Klinikum Bielefeld Mitte,Nordrhein-Westfalen,Bielefeld,Intensivmedizin,64,4898,,,,,,,,Bielefeld,52.01435,8.544199,Stufen,zugewiesen,hochkomplex
+260532888,772833000,Sana Dreifaltigkeits-Krankenhaus Köln,Dreifaltigkeits-Krankenhaus Köln,Nordrhein-Westfalen,Kreis: Köln,Intensivmedizin,64,1200,,,,,,,,Köln,50.93675,6.904641,Stufen,zugewiesen,komplex
+260730183,772834000,Marienhaus Klinikum Mainz,Marienhaus Klinikum Mainz,Rheinland-Pfalz,Mainz,Intensivmedizin,64,,,,,,,,,Mainz am Rhein,49.98929,8.270441,Stufen,zugewiesen,
+260201194,772836000,AGAPLESION DIAKONIEKLINIKUM HAMBURG,Agaplesion Diakonieklinikum Hamburg,Hamburg,Hamburg,Intensivmedizin,64,,,,,,,,,Hamburg,53.57119,9.965228,Stufen,zugewiesen,hochkomplex
+260200206,772845000,Evangelisches Amalie Sieveking -Krankenhaus,Evangelisches Amalie Sieveking Krankenhaus,Hamburg,Hamburg,Intensivmedizin,64,,,,,,,,,Hamburg,53.64147,10.15157,Stufen,zugewiesen,hochkomplex
+260510121,772846000,Florence-Nightingale-Krankenhaus,Florence-Nightingale-Krankenhaus,Nordrhein-Westfalen,Düsseldorf,Intensivmedizin,64,2400,,,,,,,,Düsseldorf,51.30032,6.7494,Stufen,zugewiesen,hochkomplex
+260911945,772847000,RoMed Klinik Bad Aibling,RoMed Klinik Bad Aibling,Bayern,Rosenheim,Intensivmedizin,64,,,,,,,,,Bad Aibling,47.86583,12.01694,Stufen,zugewiesen,
+260910637,772848000,RoMed Klinikum Rosenheim Prien,RoMed Klinik Prien am Chiemsee,Bayern,Rosenheim,Intensivmedizin,64,,,,,,,,,Prien am Chiemsee,47.8499,12.36807,Stufen,zugewiesen,
+260910637,772849000,RoMed Klinikum Rosenheim Prien,RoMed Klinikum Rosenheim,Bayern,Rosenheim,Intensivmedizin,64,,,,,,,,,"Rosenheim, Oberbayern",47.86033,12.13129,Stufen,zugewiesen,
+260530318,772851000,Krankenhaus Köln-Holweide,Kliniken Köln - Krankenhaus Köln-Holweide,Nordrhein-Westfalen,Kreis: Köln,Intensivmedizin,64,782,,,,,,,,Köln,50.96695,7.055555,Stufen,zugewiesen,hochkomplex
+260612124,772858000,Universitätsklinikum Frankfurt,Universitätsklinikum Frankfurt,Hessen,"Frankfurt am Main, Stadt",Intensivmedizin,64,,,,,,,,,Frankfurt am Main,50.09543,8.661681,Stufen,zugewiesen,
+261600382,772860000,Robert-Koch-Krankenhaus Apolda,Robert-Koch-Krankenhaus Apolda,Thüringen,Weimarer Land,Intensivmedizin,64,,,,,,,,,Apolda,51.01282,11.51238,Stufen,zugewiesen,
+260730310,772863000,Sankt Vincentius Krankenhaus Speyer,Sankt Vincentius-Krankenhaus-Speyer,Rheinland-Pfalz,Speyer,Intensivmedizin,64,,,,,,,,,Speyer,49.31544,8.421671,Stufen,zugewiesen,
+260650369,772864000,Agaplesion Evangelisches Krankenhaus Mittelhessen,Agaplesion Ev. Krankenhaus Mittelhessen Gießen,Hessen,Landkreis Gießen,Intensivmedizin,64,,,,,,,,,"Gießen, Lahn",50.5923,8.649139,Stufen,zugewiesen,
+260930425,772866000,Asklepios Klinik im Städtedreieck,Asklepios Klinik im Städtedreieck,Bayern,Schwandorf,Intensivmedizin,64,,,,,,,,,Burglengenfeld,49.20359,12.03531,Stufen,zugewiesen,
+260960774,772867000,Geomed-Kreisklinik,Geomed-Kreislinik Gerolzhofen,Bayern,Schweinfurt,Intensivmedizin,64,,,,,,,,,Gerolzhofen,49.90032,10.35572,Stufen,zugewiesen,
+260530421,772871000,Cellitinnen-Severinsklösterchen Krankenhaus der Augustinerinnen,Cellitinnen-Severinsklösterchen Krankenhaus der Augustinerinnen,Nordrhein-Westfalen,Kreis: Köln,Intensivmedizin,64,1600,,,,,,,,Köln,50.92526,6.956084,Stufen,zugewiesen,hochkomplex
+260550142,772873000,Ludgerus-Kliniken Münster (Standort Clemenshospital & Standort R,Clemenshospital,Nordrhein-Westfalen,Münster,Intensivmedizin,64,2350,,,,,,,,"Münster, Westfalen",51.93295,7.61459,Stufen,zugewiesen,hochkomplex
+261600736,772874000,Universitätsklinikum Jena,"Universitätsklinikum Jena, Standort Jena Lobeda",Thüringen,Jena,Intensivmedizin,64,,,,,,,,,Jena,50.88527,11.62147,Stufen,zugewiesen,
+260660873,772876000,Klinikum Werra-Meißner,Klinikum Werra-Meißner Eschwege,Hessen,Werra-Meißner-Kreis,Intensivmedizin,64,,,,,,,,,Eschwege,51.18258,10.05035,Stufen,zugewiesen,
+260660873,772877000,Klinikum Werra-Meißner,Klinikum Werra-Meißner Witzenhausen,Hessen,Werra-Meißner-Kreis,Intensivmedizin,64,,,,,,,,,Witzenhausen,51.34336,9.859974,Stufen,zugewiesen,
+260531273,772883000,St. Franziskus Krankenhaus,St. Franziskus Krankenhaus,Nordrhein-Westfalen,Kreis: Rhein-Sieg-Kreis,Intensivmedizin,64,620,,,,,,,,Eitorf,50.76764,7.452225,Stufen,zugewiesen,Intensivmedizin
+260730081,772900000,Vinzentius-Krankenhaus Landau,Vinzentius Krankenhaus Landau,Rheinland-Pfalz,Landau in der Pfalz,Intensivmedizin,64,,,,,,,,,Landau in der Pfalz,49.19031,8.114565,Stufen,zugewiesen,
+260200079,772901000,Asklepios Klinikum Harburg,Asklepios Klinikum Harburg,Hamburg,Hamburg,Intensivmedizin,64,,,,,,,,,Hamburg,53.46071,9.950499,Stufen,zugewiesen,hochkomplex
+260611203,772912000,St. Vincenz-Krankenhaus Limburg,St. Vincenz-Krankenhaus Limburg,Hessen,Landkreis Limburg-Weilburg,Intensivmedizin,64,,,,,,,,,Limburg an der Lahn,50.38781,8.051593,Stufen,zugewiesen,
+260910739,772913000,Asklepios Stadtklinik Bad Tölz,Asklepios Stadtklinik Bad Tölz,Bayern,Bad Tölz-Wolfratshausen,Intensivmedizin,64,,,,,,,,,Bad Tölz,47.75689,11.55125,Stufen,zugewiesen,
+260200104,772924000,Asklepios Klinik Wandsbek,Asklepios Klinik Wandsbek,Hamburg,Hamburg,Intensivmedizin,64,,,,,,,,,Hamburg,53.56984,10.08898,Stufen,zugewiesen,hochkomplex
+260591608,772932000,Universitätsklinikum'Knappschaftskrankenhaus Bochum-Langendreer,Universitätsklinikum Knappschaftskrankenhaus Bochum,Nordrhein-Westfalen,Bochum,Intensivmedizin,64,2100,,,,,,,,Bochum,51.46435,7.327428,Stufen,zugewiesen,hochkomplex
+260530396,772936000,Cellitinnen-Krankenhaus Heilig Geist,Cellitinnen-Krankenhaus Heilig Geist,Nordrhein-Westfalen,Kreis: Köln,Intensivmedizin,64,1000,,,,,,,,Köln,50.99222,6.923839,Stufen,zugewiesen,hochkomplex
+260611101,772938000,BDH-Klinik Braunfels,BDH-Klinik Braunfels,Hessen,Lahn-Dill-Kreis,Intensivmedizin,64,,,,,,,,,Braunfels,50.51496,8.394308,Stufen,zugewiesen,
+260590903,772939000,DGD Stadtklinik Hemer,Paracelsus-Klinik Hemer (neu: DGD Stadtklinik Hemer),Nordrhein-Westfalen,Märkischer Kreis,Intensivmedizin,64,400,,,,,,,,Hemer,51.3899,7.757627,Stufen,zugewiesen,Intensivmedizin
+260510644,772941000,Städt. Kliniken Mönchengladbach,Städtische Kliniken Mönchengladbach - Elisabeth-Krankenhaus Rheydt,Nordrhein-Westfalen,Mönchengladbach,Intensivmedizin,64,1600,,,,,,,,Mönchengladbach,51.15809,6.420086,Stufen,zugewiesen,hochkomplex
+261000466,772950000,Knappschaftskrankenhaus Püttlingen,Knappschaft Kliniken Püttlingen,Saarland,Regionalverband Saarbrücken,Intensivmedizin,64,,,,,,,,,Püttlingen,49.27688,6.868356,Stufen,zugewiesen,
+261000477,772951000,"Knappschaft Kliniken Saar, Krankenhaus Sulzbach",Knappschaft Kliniken Sulzbach,Saarland,Regionalverband Saarbrücken,Intensivmedizin,64,,,,,,,,,"Sulzbach, Saar",49.29761,7.054008,Stufen,zugewiesen,
+261600996,772954000,MEDIAN Klinik Bad Tennstedt,MEDIAN Klinik Bad Tennstedt,Thüringen,Unstrut-Hainich-Kreis,Intensivmedizin,64,,,,,,,,,Bad Tennstedt,51.1558,10.84163,Stufen,zugewiesen,
+260620589,772956000,Hospital zum Heiligen Geist,Hospital zum Heiligen Geist Fritzlar,Hessen,Schwalm-Eder-Kreis,Intensivmedizin,64,,,,,,,,,Fritzlar,51.13287,9.277409,Stufen,zugewiesen,
+260611668,772961000,St. Josefs-Hospital Rheingau,St. Josefs-Hospital Rheingau Rüdesheim,Hessen,Rheingau-Taunus-Kreis,Intensivmedizin,64,,,,,,,,,Rüdesheim am Rhein,49.98286,7.926482,Stufen,zugewiesen,
+260620395,772962000,Klinik- und Rehabilitationszentrum Lippoldsberg,Klinik und Rehabilitationszentrum Lippoldsberg Wesertal,Hessen,Landkreis Kassel,Intensivmedizin,64,,,,,,,,,"Wahlsburg, Weser",51.6168,9.590693,Stufen,zugewiesen,
+260700041,772971000,St. Vincenz-Krankenhaus Diez,St. Vincenz Krankenhaus Diez,Rheinland-Pfalz,Rhein-Lahn-Kreis,Intensivmedizin,64,,,,,,,,,Diez,50.37411,8.009026,Stufen,zugewiesen,
+261000990,772974000,Diakonie Klinikum Neunkirchen,Diakonie Klinikum Neunkirchen,Saarland,Neunkirchen,Intensivmedizin,64,,,,,,,,,"Neunkirchen, Saar",49.34097,7.18325,Stufen,zugewiesen,
+260611076,772975000,Kaiserin-Auguste-Victoria Krankenhaus,Kaiserin-Auguste-Victoria-Krankenhaus Ehringshausen,Hessen,Lahn-Dill-Kreis,Intensivmedizin,64,,,,,,,,,"Ehringshausen, Dill",50.60436,8.384708,Stufen,zugewiesen,
+260913117,772983000,Ilmtalklinik,Ilmtalklinik Pfaffenhofen,Bayern,Pfaffenhofen a.d.Ilm,Intensivmedizin,64,,,,,,,,,Pfaffenhofen an der Ilm,48.51846,11.49879,Stufen,zugewiesen,
+260730025,772988000,Westpfalz-Klinikum Kaiserslautern - Kusel,Westpfalz-Klinikum | Standort I Kaiserslautern,Rheinland-Pfalz,Kaiserslautern,Intensivmedizin,64,,,,,,,,,Kaiserslautern,49.44231,7.756798,Stufen,zugewiesen,
+260730025,772989000,Westpfalz-Klinikum Kaiserslautern - Kusel,Westpfalz-Klinikum | Standort II Kusel,Rheinland-Pfalz,Kusel,Intensivmedizin,64,,,,,,,,,Kusel,49.54652,7.376882,Stufen,zugewiesen,
+260730423,772990000,Westpfalz-Klinikum Kirchheimbolanden - Rockenhausen,Westpfalz-Klinikum | Standort III Kirchheimbolanden,Rheinland-Pfalz,Donnersbergkreis,Intensivmedizin,64,,,,,,,,,Kirchheimbolanden,49.6591,8.007584,Stufen,zugewiesen,
+260730423,772991000,Westpfalz-Klinikum Kirchheimbolanden - Rockenhausen,Westpfalz-Klinikum | Standort IV Rockenhausen,Rheinland-Pfalz,Donnersbergkreis,Intensivmedizin,64,,,,,,,,,Rockenhausen,49.63048,7.815351,Stufen,zugewiesen,
+260913845,772992000,Asklepios Fachkliniken München-Gauting,Asklepios Lungenklink Gauting,Bayern,Starnberg,Intensivmedizin,64,,,,,,,,,Gauting,48.0663,11.35359,Stufen,zugewiesen,
+260930447,772994000,Asklepios Orthopädische Klinik Lindenlohe,Asklepios Orthopädische Klinik Lindenlohe,Bayern,Schwandorf,Intensivmedizin,64,,,,,,,,,"Schwandorf, Bayern",49.35945,12.15802,Stufen,zugewiesen,
+260610792,772998000,Hochtaunus-Kliniken,Hochtaunus-Kliniken Bad Homburg,Hessen,Hochtaunuskreis,Intensivmedizin,64,,,,,,,,,Bad Homburg v d Höhe,50.21252,8.618134,Stufen,zugewiesen,
+260610792,772999000,Hochtaunus-Kliniken,Hochtaunus-Kliniken Usingen,Hessen,Hochtaunuskreis,Intensivmedizin,64,,,,,,,,,Usingen,50.34284,8.530887,Stufen,zugewiesen,
+260510212,773003000,Sana Klinik Duisburg,Sana Kliniken Duisburg (Wedau-Kliniken),Nordrhein-Westfalen,Duisburg,Intensivmedizin,64,2789,,,,,,,,Duisburg,51.39695,6.783369,Stufen,zugewiesen,hochkomplex
+260970220,773008000,Kliniken an der Paar - Krankenhaus Aichach,Kliniken an der Paar Krankenhaus Aichach,Bayern,Aichach-Friedberg,Intensivmedizin,64,,,,,,,,,Aichach,48.46205,11.13908,Stufen,zugewiesen,
+260970242,773009000,Kliniken an der Paar - Krankenhaus Friedberg,Kliniken an der Paar Krankenhaus Friedberg,Bayern,Aichach-Friedberg,Intensivmedizin,64,,,,,,,,,"Friedberg, Bayern",48.35611,10.98617,Stufen,zugewiesen,
+260510984,773026000,St. Clemens-Hospital,St.-Clemens-Hospital Geldern,Nordrhein-Westfalen,Kleve,Intensivmedizin,64,1450,,,,,,,,Geldern,51.5285,6.327309,Stufen,zugewiesen,hochkomplex
+260620066,773027000,Marien-Elisabeth-Kliniken Kassel,Elisabeth-Krankenhaus Kassel,Hessen,"Kassel, documenta-Stadt",Intensivmedizin,64,,,,,,,,,"Kassel, Hess",51.31011,9.491412,Stufen,zugewiesen,
+260730559,773030000,Heilig-Geist-Hospital Bingen,Heilig-Geist-Hospital Bingen,Rheinland-Pfalz,Mainz-Bingen,Intensivmedizin,64,,,,,,,,,Bingen am Rhein,49.96814,7.896953,Stufen,zugewiesen,
+260200284,773032000,Israelitisches Krankenhaus Hamburg,Israelitisches Krankenhaus,Hamburg,Hamburg,Intensivmedizin,64,,,,,,,,,Hamburg,53.60563,9.99068,Stufen,zugewiesen,hochkomplex
+260610428,773037000,Asklepios Paulinen Klinik Wiesbaden,Asklepios Paulinen Klinik Wiesbaden,Hessen,"Wiesbaden, Landeshauptstadt",Intensivmedizin,64,,,,,,,,,Wiesbaden,50.07244,8.226557,Stufen,zugewiesen,
+260550142,773050000,Ludgerus-Kliniken Münster (Standort Clemenshospital & Standort R,Raphaelsklinik,Nordrhein-Westfalen,Münster,Intensivmedizin,64,950,,,,,,,,"Münster, Westfalen",51.95909,7.630129,Stufen,zugewiesen,komplex
+260590969,773051000,Klinikum Lüdenscheid,Klinikum Lüdenscheid,Nordrhein-Westfalen,Märkischer Kreis,Intensivmedizin,64,3000,,,,,,,,Lüdenscheid,51.20721,7.662002,Stufen,zugewiesen,hochkomplex
+260591049,773052000,Stadtklinik Werdohl,Stadtklinik Werdohl,Nordrhein-Westfalen,Märkischer Kreis,Intensivmedizin,64,300,,,,,,,,Werdohl,51.25685,7.76501,Stufen,zugewiesen,Intensivmedizin
+260512101,773058000,Kath. Kliniken Ruhrhalbinsel,St. Josef-Krankenhaus Kupferdreh,Nordrhein-Westfalen,Essen,Intensivmedizin,64,750,,,,,,,,"Essen, Ruhr",51.39153,7.085998,Stufen,zugewiesen,hochkomplex
+260510768,773060000,Helios St. Elisabeth Klinik,Helios St.Elisabeth Klinik Oberhausen,Nordrhein-Westfalen,Oberhausen,Intensivmedizin,64,663,,,,,,,,"Oberhausen, Rheinland",51.46212,6.854625,Stufen,zugewiesen,komplex
+261000934,773075000,CaritasKlinikum Saarbrücken,"CaritasKlinikum Saarbrücken, St. Theresia",Saarland,Regionalverband Saarbrücken,Intensivmedizin,64,,,,,,,,,Saarbrücken,49.24781,6.959279,Stufen,zugewiesen,
+260920695,773076000,Klinik Mallersdorf,Klinik Mallersdorf,Bayern,Straubing-Bogen,Intensivmedizin,64,,,,,,,,,Mallersdorf-Pfaffenberg,48.77798,12.24636,Stufen,zugewiesen,
+260950486,773078000,"KU Kreisklinik Roth, AöR des Landkreises Roth",Kreisklinik Roth,Bayern,Roth,Intensivmedizin,64,,,,,,,,,"Roth, Mittelfranken",49.2356,11.07273,Stufen,zugewiesen,
+260200386,773111000,Helios Mariahilf Klinikum,Helios Mariahilf Klinik Hamburg,Hamburg,Hamburg,Intensivmedizin,64,,,,,,,,,Hamburg,53.4706,9.937347,Stufen,zugewiesen,Intensivmedizin
+260620431,773132000,"Universitätsklinikum Gießen und Marburg, Standort Marburg",Universitätsklinikum Marburg,Hessen,Landkreis Marburg-Biedenkopf,Intensivmedizin,64,,,,,,,,,Marburg,50.81527,8.80586,Stufen,zugewiesen,
+260510132,773140000,Ev. Krankenhaus,Evangelisches Krankenhaus Düsseldorf,Nordrhein-Westfalen,Düsseldorf,Intensivmedizin,64,300,,,,,,,,Düsseldorf,51.21262,6.773146,Stufen,zugewiesen,hochkomplex
+260910535,773142000,Dr. Lubos Kliniken Pasing,Dr. Lubos Kliniken Pasing,Bayern,München,Intensivmedizin,64,,,,,,,,,München,48.14649,11.45776,Stufen,zugewiesen,
+260730833,773152000,Asklepios Südpfalzkliniken,Asklepios Südpfalzklinik - Kandel,Rheinland-Pfalz,Germersheim,Intensivmedizin,64,,,,,,,,,"Kandel, Pfalz",49.08604,8.20045,Stufen,zugewiesen,
+260730833,773153000,Asklepios Südpfalzkliniken,Asklepios Südpfalzklinik - Germersheim,Rheinland-Pfalz,Germersheim,Intensivmedizin,64,,,,,,,,,Germersheim,49.22003,8.365712,Stufen,zugewiesen,
+260660441,773158000,Asklepios Kliniken Bad Wildungen,Asklepios Stadtklinik Bad Wildungen,Hessen,Landkreis Waldeck-Frankenberg,Intensivmedizin,64,,,,,,,,,Bad Wildungen,51.11725,9.114189,Stufen,zugewiesen,
+260621045,773162000,Orthopädische Klinik Hessisch Lichtenau,Orthopädische Klinik Hessisch Lichtenau,Hessen,Werra-Meißner-Kreis,Intensivmedizin,64,,,,,,,,,Hessisch Lichtenau,51.21282,9.705642,Stufen,zugewiesen,
+260590402,773164000,Ev. Krankenhaus Hamm,Evangelisches Krankenhaus Hamm,Nordrhein-Westfalen,Hamm,Intensivmedizin,64,2000,,,,,,,,"Hamm, Westfalen",51.66999,7.827076,Stufen,zugewiesen,hochkomplex
+260510893,773165000,Krankenhaus Bethanien,Krankenhaus Bethanien,Nordrhein-Westfalen,Solingen,Intensivmedizin,64,750,,,,,,,,Solingen,51.13794,7.012585,Stufen,zugewiesen,hochkomplex
+260510508,773166000,Kliniken Essen-Mitte,KEM - Evangelisches Krankenhaus Essen-Werden,Nordrhein-Westfalen,Essen,Intensivmedizin,64,320,,,,,,,,"Essen, Ruhr",51.38983,7.005736,Stufen,zugewiesen,hochkomplex
+260510508,773167000,Kliniken Essen-Mitte,KEM - Knappschafts-Krankenhaus,Nordrhein-Westfalen,Essen,Intensivmedizin,64,260,,,,,,,,"Essen, Ruhr",51.44219,7.061728,Stufen,zugewiesen,komplex
+260510508,773168000,Kliniken Essen-Mitte,KEM - Evang. Kliniken Essen-Mitte,Nordrhein-Westfalen,Essen,Intensivmedizin,64,1300,,,,,,,,"Essen, Ruhr",51.44197,7.030423,Stufen,zugewiesen,hochkomplex
+260912285,773170000,Klinikum Starnberg,Klinikum Starnberg,Bayern,Starnberg,Intensivmedizin,64,,,,,,,,,Starnberg,48.00707,11.33519,Stufen,zugewiesen,
+260914846,773172000,Klinikum Penzberg,Klinikum Penzberg,Bayern,Weilheim-Schongau,Intensivmedizin,64,,,,,,,,,Penzberg,47.75475,11.37594,Stufen,zugewiesen,
+260510735,773176000,St. Marien-Hospital,St. Marien-Hospital Mülheim an der Ruhr,Nordrhein-Westfalen,Mülheim an der Ruhr,Intensivmedizin,64,1250,,,,,,,,Mülheim an der Ruhr,51.4258,6.887214,Stufen,zugewiesen,hochkomplex
+260531160,773200000,Ev. Krankenhaus Bergisch Gladbach,Evangelisches Krankenhaus Bergisch Gladbach,Nordrhein-Westfalen,Kreis: Rheinisch-Bergischer Kreis,Intensivmedizin,64,1620,,,,,,,,Bergisch Gladbach,50.99003,7.137549,Stufen,zugewiesen,hochkomplex
+260912070,773208000,kbo-Inn-Salzach-Klinikum gemGmbH,kbo-Inn-Salzach-Klinikum Wasserburg am Inn,Bayern,Rosenheim,Intensivmedizin,64,,,,,,,,,Wasserburg am Inn,48.0617,12.20208,Stufen,zugewiesen,
+260591539,773210000,Christliches Klinikum Unna,Christliches Klinikum Unna West,Nordrhein-Westfalen,Unna,Intensivmedizin,64,1400,,,,,,,,Unna,51.53321,7.677077,Stufen,zugewiesen,komplex
+260590696,773218000,Städt. Krankenhaus Maria-Hilf Brilon,Städtisches Krankenhaus Maria-Hilf Brilon,Nordrhein-Westfalen,Hochsauerlandkreis,Intensivmedizin,64,3387,,,,,,,,Brilon,51.38631,8.582633,Stufen,zugewiesen,komplex
+260200068,773229000,Asklepios Klinik Altona,Asklepios Klinik Altona,Hamburg,Hamburg,Intensivmedizin,64,,,,,,,,,Hamburg,53.55427,9.901287,Stufen,zugewiesen,hochkomplex
+260912274,773230000,Klinikum Seefeld,Klinikum Seefeld,Bayern,Starnberg,Intensivmedizin,64,,,,,,,,,"Seefeld, Oberbayern",48.0341,11.21336,Stufen,zugewiesen,
+260610075,773233000,Klinikum Frankfurt Höchst,Klinikum Frankfurt Höchst,Hessen,"Frankfurt am Main, Stadt",Intensivmedizin,64,,,,,,,,,Frankfurt am Main,50.10794,8.543833,Stufen,zugewiesen,
+260570306,773235000,Kreiskliniken Herford-Bünde,Klinikum Herford,Nordrhein-Westfalen,Herford,Intensivmedizin,64,2700,,,,,,,,Herford,52.1264,8.700473,Stufen,zugewiesen,hochkomplex
+260590037,773238000,Berufsgenossenschaftliches Universitätsklinikum Bergmannsheil Bochum,Berufsgenossenschaftliches Universitätsklinikum Bergmannsheil,Nordrhein-Westfalen,Bochum,Intensivmedizin,64,4500,,,,,,,,Bochum,51.4684,7.212102,Stufen,zugewiesen,hochkomplex
+260500185,773245000,Neurologisches Rehabilitationszentrum Godeshöhe,Neurologisches Rehabilitationszentrum Godeshöhe,Nordrhein-Westfalen,Kreis: Bonn,Intensivmedizin,64,218,,,,,,,,Bonn - Bad Godesberg,50.68231,7.137631,Stufen,zugewiesen,komplex
+260900134,773249000,Klinikum Aschaffenburg-Alzenau,Klinikum Aschaffenburg-Alzenau -Standort Aschaffenburg -,Bayern,Aschaffenburg,Intensivmedizin,64,,,,,,,,,Aschaffenburg,49.97727,9.187191,Stufen,zugewiesen,
+260900134,773250000,Klinikum Aschaffenburg-Alzenau,Klinikum Aschaffenburg-Alzenau -Standort Alzenau -,Bayern,Aschaffenburg,Intensivmedizin,64,,,,,,,,,Alzenau in Unterfranken,50.0695,9.075522,Stufen,zugewiesen,
+260200171,773271000,Albertinen Krankenhaus-Albertinen Haus,Albertinen Krankenhaus,Hamburg,Hamburg,Intensivmedizin,64,,,,,,,,,Hamburg,53.63145,9.905477,Stufen,zugewiesen,hochkomplex
+260901157,773273000,SUAVIA Donauklinik Neu-Ulm,Donauklinik Neu-Ulm,Bayern,Neu-Ulm,Intensivmedizin,64,,,,,,,,,Neu-Ulm,48.39392,9.993973,Stufen,zugewiesen,
+260901168,773274000,SUAVIA Stiftungsklinik Weißenhorn,Stiftungsklinik Weißenhorn,Bayern,Neu-Ulm,Intensivmedizin,64,,,,,,,,,Weißenhorn,48.31123,10.15631,Stufen,zugewiesen,
+260593030,773277000,Kath. Kliniken im Märkischen Kreis,St. Elisabeth Hospital Iserlohn,Nordrhein-Westfalen,Märkischer Kreis,Intensivmedizin,64,2200,,,,,,,,Iserlohn,51.37946,7.690669,Stufen,zugewiesen,komplex
+260593030,773278000,Kath. Kliniken im Märkischen Kreis,St. Vincenz Krankenhaus,Nordrhein-Westfalen,Märkischer Kreis,Intensivmedizin,64,2500,,,,,,,,Menden,51.43704,7.799817,Stufen,zugewiesen,Intensivmedizin
+260591960,773279000,Kath. Krankenhaus Hagen,St.-Josefs-Hospital,Nordrhein-Westfalen,Hagen,Intensivmedizin,64,1000,,,,,,,,"Hagen, Westfalen",51.367,7.466377,Stufen,zugewiesen,komplex
+260571421,773289000,Kath. Hospitalvereinigung Ostwestfalen,Kath. Hospitalvereinigung Ostwestfalen - Franziskus Hospital,Nordrhein-Westfalen,Bielefeld,Intensivmedizin,64,1500,,,,,,,,Bielefeld,52.02323,8.523211,Stufen,zugewiesen,hochkomplex
+260571421,773290000,Kath. Hospitalvereinigung Ostwestfalen,Kath. Hospitalvereinigung Ostwestfalen - Mathilden-Hospital,Nordrhein-Westfalen,Herford,Intensivmedizin,64,1200,,,,,,,,Herford,52.11218,8.675174,Stufen,zugewiesen,komplex
+260571421,773291000,Kath. Hospitalvereinigung Ostwestfalen,Kath. Hospitalvereinigung Ostwestfalen - St. Vinzenz Hospital,Nordrhein-Westfalen,Gütersloh,Intensivmedizin,64,900,,,,,,,,Rheda-Wiedenbrück,51.833,8.330377,Stufen,zugewiesen,komplex
+260570351,773298000,Klinikum Weser-Egge,Katholische Hospitalvereinigung Weser-Egge - St. Ansgar Krankenhaus Höxter,Nordrhein-Westfalen,Höxter,Intensivmedizin,64,2611,,,,,,,,Höxter,51.78537,9.365724,Stufen,zugewiesen,hochkomplex
+260570351,773299000,Klinikum Weser-Egge,Katholische Hospitalvereinigung Weser-Egge - St. Vincenz Hospital Brakel,Nordrhein-Westfalen,Höxter,Intensivmedizin,64,1877,,,,,,,,"Brakel, Westfalen",51.7277,9.18061,Stufen,zugewiesen,Intensivmedizin
+260570351,773300000,Klinikum Weser-Egge,Katholische Hospitalvereinigung Weser-Egge - St. Josef Hospital Bad Driburg,Nordrhein-Westfalen,Höxter,Intensivmedizin,64,1212,,,,,,,,Bad Driburg,51.74199,9.010452,Stufen,zugewiesen,komplex
+260510223,773308000,BG Klinikum Duisburg,BG Klinikum Duisburg,Nordrhein-Westfalen,Duisburg,Intensivmedizin,64,850,,,,,,,,Duisburg,51.38068,6.785429,Stufen,zugewiesen,hochkomplex
+260960569,773323000,Klinik Kitzinger Land,Klinik Kitzinger Land,Bayern,Kitzingen,Intensivmedizin,64,,,,,,,,,Kitzingen,49.74371,10.13924,Stufen,zugewiesen,
+261601145,773338000,KMG Klinikum Thueringen Brandenburg,"KMG Klinikum Thüringen Brandenburg, Standort Sömmerda",Thüringen,Sömmerda,Intensivmedizin,64,,,,,,,,,Sömmerda,51.1624,11.12149,Stufen,zugewiesen,
+261601145,773340000,KMG Klinikum Thueringen Brandenburg,"KMG Klinikum Thüringen Brandenburg, Standort Sondershausen",Thüringen,Kyffhäuserkreis,Intensivmedizin,64,,,,,,,,,"Sondershausen, Thüringen",51.37315,10.87931,Stufen,zugewiesen,
+260511348,773342000,Hospital Zum Heiligen Geist,Hospital zum Heiligen Geist Standort Kempen,Nordrhein-Westfalen,Viersen,Intensivmedizin,64,950,,,,,,,,"Kempen, Niederrhein",51.36301,6.411148,Stufen,zugewiesen,komplex
+260611383,773347000,Kliniken des Main-Taunus-Kreises,Kliniken des Main-Taunus-Kreises Bad Soden,Hessen,Main-Taunus-Kreis,Intensivmedizin,64,,,,,,,,,Bad Soden am Taunus,50.15061,8.513597,Stufen,zugewiesen,
+260960525,773356000,Thoraxzentrum Bezirk Unterfranken,Thoraxzentrum Bezirk Unterfranken,Bayern,Bad Kissingen,Intensivmedizin,64,,,,,,,,,Münnerstadt,50.25092,10.17825,Stufen,zugewiesen,
+261600941,773357000,SRH Zentralklinikum Suhl,SRH Zentralklinikum Suhl,Thüringen,Suhl,Intensivmedizin,64,,,,,,,,,Suhl,50.60233,10.70887,Stufen,zugewiesen,
+260730263,773361000,Städtisches Krankenhaus Pirmasens,Städtisches Krankenhaus Pirmasens,Rheinland-Pfalz,Pirmasens,Intensivmedizin,64,,,,,,,,,Pirmasens,49.19266,7.617323,Stufen,zugewiesen,
+260911707,773372000,InnKlinikum Mühldorf,InnKlinikum Mühldorf am Inn,Bayern,Mühldorf a.Inn,Intensivmedizin,64,,,,,,,,,Mühldorf,48.24258,12.52882,Stufen,zugewiesen,
+260551381,773391000,Klinikum Ibbenbüren,Klinikum Ibbenbüren - St. Elisabeth Krankenhaus,Nordrhein-Westfalen,Steinfurt,Intensivmedizin,64,1600,,,,,,,,Ibbenbüren,52.2787,7.713697,Stufen,zugewiesen,hochkomplex
+261000160,773407000,Klinikum Merzig,Klinikum Merzig,Saarland,Merzig-Wadern,Intensivmedizin,64,,,,,,,,,Merzig,49.45649,6.634383,Stufen,zugewiesen,
+260510018,773410000,Universitätsklinikum Düsseldorf,Universitätsklinikum Düsseldorf,Nordrhein-Westfalen,Düsseldorf,Intensivmedizin,64,6000,,,,,,,,Düsseldorf,51.19635,6.789506,Stufen,zugewiesen,hochkomplex
+260610279,773411000,Universitätsklinikum Gießen und Marburg Standort Gießen,Universitätsklinikum Gießen,Hessen,Landkreis Gießen,Intensivmedizin,64,,,,,,,,,"Gießen, Lahn",50.57655,8.664676,Stufen,zugewiesen,
+260550905,773430000,Klinikum Rheine,Mathias-Spital Rheine (incl. Tagesklinik),Nordrhein-Westfalen,Steinfurt,Intensivmedizin,64,1800,,,,,,,,Rheine,52.27655,7.424584,Stufen,zugewiesen,hochkomplex
+260960240,773431000,Helios St. Elisabeth-Krankenhaus Bad Kissingen,HELIOS St. Elisabeth-Krankenhaus Bad Kissingen,Bayern,Bad Kissingen,Intensivmedizin,64,,,,,,,,,Bad Kissingen,50.18983,10.08295,Stufen,zugewiesen,
+261000353,773436000,Caritas Krankenhaus Lebach,Caritas-Krankenhaus Lebach,Saarland,Saarlouis,Intensivmedizin,64,,,,,,,,,Lebach,49.41916,6.889798,Stufen,zugewiesen,
+260950011,773458000,ANregiomed gKU,ANregiomed Klinik Dinkelsbühl,Bayern,Ansbach,Intensivmedizin,64,,,,,,,,,Dinkelsbühl,49.07477,10.31781,Stufen,zugewiesen,
+260950011,773459000,ANregiomed gKU,ANregiomed Klinik Rothenburg o.d.T.,Bayern,Ansbach,Intensivmedizin,64,,,,,,,,,Rothenburg ob der Tauber,49.37744,10.19991,Stufen,zugewiesen,
+260950011,773460000,ANregiomed gKU,ANregiomed Klinikum Ansbach,Bayern,Ansbach,Intensivmedizin,64,,,,,,,,,Ansbach,49.32117,10.55878,Stufen,zugewiesen,
+260200865,773463000,Asklepios Klinik Nord,Asklepios Klinik Nord - Heidberg,Hamburg,Hamburg,Intensivmedizin,64,,,,,,,,,Hamburg,53.67473,10.02927,Stufen,zugewiesen,hochkomplex
+260611737,773470000,Kreiskrankenhaus des Vogelsbergkreises in Alsfeld,Kreiskrankenhaus des Vogelsbergkreises Alsfeld,Hessen,Vogelsbergkreis,Intensivmedizin,64,,,,,,,,,Alsfeld,50.76254,9.26853,Stufen,zugewiesen,
+261600623,773479000,Klinikum Altenburger Land,"Klinikum Altenburger Land, Altenburg",Thüringen,Altenburger Land,Intensivmedizin,64,,,,,,,,,"Altenburg, Thüringen",50.97166,12.43966,Stufen,zugewiesen,
+260970060,773482000,KJF Klinik Josefinum,Fachklinik KJF Josefinum,Bayern,Augsburg,Intensivmedizin,64,,,,,,,,,"Augsburg, Bayern",48.38506,10.87489,Stufen,zugewiesen,
+260911832,773487000,AMEOS Klinikum St. Elisabeth Neuburg a.d. Donau,AMEOS Klinikum St. Elisabeth Neuburg,Bayern,Neuburg-Schrobenhausen,Intensivmedizin,64,,,,,,,,,Neuburg an der Donau,48.73092,11.17433,Stufen,zugewiesen,
+260530283,773491000,Universitätsklinikum Köln AöR,Uniklinik Köln,Nordrhein-Westfalen,Kreis: Köln,Intensivmedizin,64,8515,,,,,,,,Köln,50.92331,6.917503,Stufen,zugewiesen,hochkomplex
+260720249,773492000,Kreiskrankenhaus St. Franziskus Saarburg,Kreiskrankenhaus St. Franziskus Saarburg,Rheinland-Pfalz,Trier-Saarburg,Intensivmedizin,64,,,,,,,,,"Saarburg, Saar",49.60261,6.537867,Stufen,zugewiesen,
+260592164,773499000,VAMED Klinik Hagen-Ambrock,VAMED Klinik Hagen-Ambrock,Nordrhein-Westfalen,Hagen,Intensivmedizin,64,520,,,,,,,,"Hagen, Westfalen",51.3149,7.515307,Stufen,zugewiesen,komplex
+260512021,773500000,Philippusstift Essen,Kath. Klinikum Essen (Philippusstift),Nordrhein-Westfalen,Essen,Intensivmedizin,64,1050,,,,,,,,"Essen, Ruhr",51.47577,6.950351,Stufen,zugewiesen,hochkomplex
+260610155,773516000,BG Unfallklinik Frankfurt am Main,Berufsgenossenschaftliche Unfallklinik Frankfurt,Hessen,"Frankfurt am Main, Stadt",Intensivmedizin,64,,,,,,,,,Frankfurt am Main,50.14569,8.709523,Stufen,zugewiesen,
+260700109,773518000,Gemeinschaftsklinikum Mittelrhein,Gemeinschaftsklinikum Mittelrhein Kemperhof Koblenz,Rheinland-Pfalz,Koblenz,Intensivmedizin,64,,,,,,,,,Koblenz,50.35598,7.564584,Stufen,zugewiesen,
+260700109,773519000,Gemeinschaftsklinikum Mittelrhein,Gemeinschaftsklinikum Mittelrhein Ev. Stift St. Martin Koblenz,Rheinland-Pfalz,Koblenz,Intensivmedizin,64,,,,,,,,,Koblenz,50.34889,7.593954,Stufen,zugewiesen,
+260700109,773520000,Gemeinschaftsklinikum Mittelrhein,Gemeinschaftsklinikum Mittelrhein St. Elisabeth Mayen,Rheinland-Pfalz,Mayen-Koblenz,Intensivmedizin,64,,,,,,,,,Mayen,50.32552,7.218252,Stufen,zugewiesen,
+260620556,773531000,"Asklepios Schwalm-Eder-Kliniken, Schwalmstadt-Ziegenhain",Asklepios Klinik Schwalmstadt,Hessen,Schwalm-Eder-Kreis,Intensivmedizin,64,,,,,,,,,Schwalmstadt,50.92214,9.256481,Stufen,zugewiesen,
+260531741,773533000,Städt. Kinderkrankenhaus,Kliniken Köln - Kinderkrankenhaus Amsterdamer Straße,Nordrhein-Westfalen,Kreis: Köln,Intensivmedizin,64,715,,,,,,,,Köln,50.96286,6.966713,Stufen,zugewiesen,hochkomplex
+260200091,773544000,Asklepios Westklinikum,Asklepios Westklinikum Hamburg,Hamburg,Hamburg,Intensivmedizin,64,,,,,,,,,Hamburg,53.58246,9.776989,Stufen,zugewiesen,komplex
+260971210,773547000,Klinikverbund Allgäu - Klinik Mindelheim,Klinik Mindelheim,Bayern,Unterallgäu,Intensivmedizin,64,,,,,,,,,Mindelheim,48.04101,10.49349,Stufen,zugewiesen,
+260971232,773548000,Klinikverbund Allgäu - Klinik Ottobeuren,Klinik Ottobeuren,Bayern,Unterallgäu,Intensivmedizin,64,,,,,,,,,Ottobeuren,47.94361,10.29327,Stufen,zugewiesen,
+260951023,773550000,310Klinik,310Klinik Nürnberg,Bayern,Nürnberg,Intensivmedizin,64,,,,,,,,,Nürnberg,49.48132,11.1213,Stufen,zugewiesen,
+260510347,773551000,Ev. Krankenhaus Bethesda,Ev. Krankenhaus BETHESDA,Nordrhein-Westfalen,Duisburg,Intensivmedizin,64,900,,,,,,,,Duisburg,51.41659,6.761754,Stufen,zugewiesen,hochkomplex
+261601032,773554000,MEDIAN Heinrich-Mann-Klinik,MEDIAN Heinrich-Mann-Klinik Bad Liebenstein,Thüringen,Wartburgkreis,Intensivmedizin,64,,,,,,,,,Bad Liebenstein,50.81058,10.35197,Stufen,zugewiesen,
+260640641,773559000,St. Elisabethen- Krankenhaus Frankfurt,St. Elisabethen-Krankenhaus Frankfurt,Hessen,"Frankfurt am Main, Stadt",Intensivmedizin,64,,,,,,,,,Frankfurt am Main,50.12608,8.638256,Stufen,zugewiesen,
+261601203,773583000,Ilm-Kreis-Kliniken Arnstadt-Ilmenau,Ilm-Kreis-Kliniken Arnstadt-Ilmenau – Standort Ilmenau,Thüringen,Ilm-Kreis,Intensivmedizin,64,,,,,,,,,"Ilmenau, Thüringen",50.67908,10.91711,Stufen,zugewiesen,
+260591265,773584000,DRK-Kinderklinik Siegen,DRK-Kinderklinik Siegen,Nordrhein-Westfalen,Siegen-Wittgenstein,Intensivmedizin,64,86,,,,,,,,Siegen,50.88408,8.019025,Stufen,zugewiesen,hochkomplex
+261601203,773594000,Ilm-Kreis-Kliniken Arnstadt-Ilmenau,"Ilm-Kreis-Kliniken Arnstadt-Ilmenau, Standort Arnstadt",Thüringen,Ilm-Kreis,Intensivmedizin,64,,,,,,,,,Arnstadt,50.83948,10.94123,Stufen,zugewiesen,
+260970082,773598000,Orthopädische Fachkliniken der Hessing Stiftung,Orthopädische Fachkliniken der Hessing Stiftung,Bayern,Augsburg,Intensivmedizin,64,,,,,,,,,"Augsburg, Bayern",48.33959,10.86591,Stufen,zugewiesen,
+260500243,773603000,Rheinisch-westfälisches Zentrum für Frührehabilitation und Beatmung in d,Rheinisch-westfälisches Zentrum für Frührehabilitation und Beatmung in der Dr. Becker Rhein-Sieg-Klinik,Nordrhein-Westfalen,Kreis: Oberbergischer Kreis,Intensivmedizin,64,302,,,,,,,,Nümbrecht,50.90741,7.54938,Stufen,zugewiesen,Intensivmedizin
+260970889,773612000,"Kliniken Ostallgäu-Kaufbeuren, AöR des Landkreises Ostallgäu und der Stadt Kaufbeuren - Klinik St. Josef Buchloe",Klinik St. Josef Buchloe,Bayern,Ostallgäu,Intensivmedizin,64,,,,,,,,,Buchloe,48.03348,10.72381,Stufen,zugewiesen,
+260972233,773621000,Donau-Ries Kliniken,Donau-Ries Klinik Oettingen,Bayern,Donau-Ries,Intensivmedizin,64,,,,,,,,,Oettingen in Bayern,48.95713,10.59711,Stufen,zugewiesen,
+260901011,773628000,Caritas-Krankenhaus St. Maria,Caritas-Krankenhaus St. Maria,Bayern,Regensburg,Intensivmedizin,64,,,,,,,,,Donaustauf,49.03666,12.20784,Stufen,zugewiesen,
+260570692,773638000,Johannes Wesling Klinikum,Krankenhaus Rahden,Nordrhein-Westfalen,Minden-Lübbecke,Intensivmedizin,64,800,,,,,,,,"Rahden, Westfalen",52.43051,8.610681,Stufen,abgelehnt,
+260570044,773641000,Ev. Klinikum Bethel,Ev .Klinikum Bethel - Standort Bethel,Nordrhein-Westfalen,Bielefeld,Intensivmedizin,64,2800,,,,,,,,Bielefeld,52.01366,8.526041,Stufen,zugewiesen,hochkomplex
+260930163,773646000,St. Anna Krankenhaus,St. Anna Krankenhaus Sulzbach-Rosenberg,Bayern,Amberg-Sulzbach,Intensivmedizin,64,,,,,,,,,Sulzbach-Rosenberg,49.50492,11.72988,Stufen,zugewiesen,
+260550574,773650000,Ev. Krankenhaus Castrop-Rauxel,Ev. Krankenhaus Castrop-Rauxel,Nordrhein-Westfalen,Recklinghausen,Intensivmedizin,64,1500,,,,,,,,Castrop-Rauxel,51.56732,7.319482,Stufen,zugewiesen,hochkomplex
+260590139,773659000,Klinikum Dortmund,Klinikum Dortmund Mitte,Nordrhein-Westfalen,Dortmund,Intensivmedizin,64,4430,,,,,,,,Dortmund,51.50873,7.456813,Stufen,zugewiesen,hochkomplex
+260590139,773660000,Klinikum Dortmund,Klinikum Dortmund Nord,Nordrhein-Westfalen,Dortmund,Intensivmedizin,64,2794,,,,,,,,Dortmund,51.53403,7.454065,Stufen,zugewiesen,hochkomplex
+260970071,773673000,Klinik Vincentinum,Klinik Vincentinum,Bayern,Augsburg,Intensivmedizin,64,,,,,,,,,"Augsburg, Bayern",48.37454,10.90405,Stufen,zugewiesen,
+260912321,773674000,Benedictus Krankenhaus Tutzing Akut (Tutzing),Benedictus Krankenhaus Tutzing,Bayern,Starnberg,Intensivmedizin,64,,,,,,,,,Tutzing,47.90703,11.27656,Stufen,zugewiesen,
+260200013,773675000,Universitätsklinikum Hamburg-Eppendorf (UKE),Universitätsklinikum Hamburg-Eppendorf,Hamburg,Hamburg,Intensivmedizin,64,,,,,,,,,Hamburg,53.58991,9.974762,Stufen,zugewiesen,hochkomplex
+261600543,773690000,SRH Wald-Klinikum Gera,SRH Wald-Klinikum Gera,Thüringen,Gera,Intensivmedizin,64,,,,,,,,,Gera,50.86859,12.05215,Stufen,zugewiesen,
+260200193,773693000,AKK Altonaer Kinderkrankenhaus,Altonaer Kinderkrankenhaus - Hauptstandort,Hamburg,Hamburg,Intensivmedizin,64,,,,,,,,,Hamburg,53.55116,9.913027,Stufen,zugewiesen,hochkomplex
+260550701,773709000,Stiftungsklinikum PROSELIS,St. Elisabeth-Hospital,Nordrhein-Westfalen,Recklinghausen,Intensivmedizin,64,1000,,,,,,,,"Herten, Westfalen",51.59205,7.124288,Stufen,zugewiesen,hochkomplex
+260590106,773738000,Augusta-Kranken-Anstalt,Evangelisches Krankenhaus Hattingen,Nordrhein-Westfalen,Ennepe-Ruhr-Kreis,Intensivmedizin,64,615,,,,,,,,"Hattingen, Ruhr",51.39418,7.192779,Stufen,zugewiesen,hochkomplex
+260610199,773852000,Frankfurter Rotkreuz-Kliniken,"Frankfurter Rotkreuz-Kliniken, Klinik Maingau",Hessen,"Frankfurt am Main, Stadt",Intensivmedizin,64,,,,,,,,,Frankfurt am Main,50.11987,8.68828,Stufen,zugewiesen,
+260610393,773912000,Helios Dr. Horst Schmidt Kliniken,"HSK, Helios Dr. Horst-Schmidt-Kliniken Wiesbaden",Hessen,"Wiesbaden, Landeshauptstadt",Intensivmedizin,64,,,,,,,,,Wiesbaden,50.065403,8.193208,Stufen,zugewiesen,
+260710862,773932000,Evangelisches Krankenhaus Dierdorf/Selters,"Ev. Krankenhaus Dierdorf/Selters, Standort Hachenburg",Rheinland-Pfalz,Westerwaldkreis,Intensivmedizin,64,,,,,,,,,Hachenburg,50.65686,7.830845,Stufen,zugewiesen,
+260550905,999000059,Klinikum Rheine,"Klinikum Rheine, Betriebsstelle Jakobi-Krankenhaus Rheine",Nordrhein-Westfalen,Steinfurt,Intensivmedizin,64,400,,,,,,,,,52.27353,7.444865,Stufen,zugewiesen,hochkomplex
+,BY-S100,Klinikum Freising,Klinikum Freising,Bayern,Freising,Intensivmedizin,64,,,,,,,,,Freising,,,Stufen,zugewiesen,
+,BY-S101,Klinikum Fürstenfeldbruck,Klinikum Fürstenfeldbruck,Bayern,Fürstenfeldbruck,Intensivmedizin,64,,,,,,,,,Fürstenfeldbruck,,,Stufen,zugewiesen,
+,BY-S102,Klinikum Fürth,Klinikum Fürth,Bayern,Fürth,Intensivmedizin,64,,,,,,,,,Fürth,,,Stufen,zugewiesen,
+,BY-S103,Klinikum Garmisch-Partenkirchen,Klinikum Garmisch-Partenkirchen,Bayern,Garmisch-Partenkirchen,Intensivmedizin,64,,,,,,,,,Garmisch-Partenkirchen,,,Stufen,zugewiesen,
+,BY-S104,Klinikum Garmisch-Partenkirchen -Außenstelle Murnau-,Klinikum Garmisch-Partenkirchen -Außenstelle Murnau-,Bayern,Garmisch-Partenkirchen,Intensivmedizin,64,,,,,,,,,Garmisch-Partenkirchen,,,Stufen,zugewiesen,
+,BY-S106,Klinikum Ingolstadt,Klinikum Ingolstadt,Bayern,Ingolstadt,Intensivmedizin,64,,,,,,,,,Ingolstadt,,,Stufen,zugewiesen,
+,BY-S107,Klinikum Kaufbeuren,Klinikum Kaufbeuren,Bayern,Kaufbeuren,Intensivmedizin,64,,,,,,,,,Kaufbeuren,,,Stufen,zugewiesen,
+,BY-S108,Klinikum Kempten,Klinikum Kempten,Bayern,Kempten (Allgäu),Intensivmedizin,64,,,,,,,,,Kempten (Allgäu),,,Stufen,zugewiesen,
+,BY-S111,Klinikum Landsberg am Lech,Klinikum Landsberg am Lech,Bayern,Landsberg am Lech,Intensivmedizin,64,,,,,,,,,Landsberg am Lech,,,Stufen,zugewiesen,
+,BY-S113,Klinikum Memmingen,Klinikum Memmingen,Bayern,Memmingen,Intensivmedizin,64,,,,,,,,,Memmingen,,,Stufen,zugewiesen,
+,BY-S114,Klinikum Neumarkt,Klinikum Neumarkt,Bayern,Neumarkt i.d.OPf.,Intensivmedizin,64,,,,,,,,,Neumarkt i.d.OPf.,,,Stufen,zugewiesen,
+,BY-S118,Klinikum Passau,Klinikum Passau,Bayern,Passau,Intensivmedizin,64,,,,,,,,,Passau,,,Stufen,zugewiesen,
+,BY-S124,Klinikum Weiden,Klinikum Weiden,Bayern,Weiden i.d.OPf.,Intensivmedizin,64,,,,,,,,,Weiden i.d.OPf.,,,Stufen,zugewiesen,
+,BY-S125,Klinikum Würzburg Mitte,Klinikum Würzburg Mitte,Bayern,Würzburg,Intensivmedizin,64,,,,,,,,,Würzburg,,,Stufen,zugewiesen,
+,BY-S127,Krankenhaus Agatharied,Krankenhaus Agatharied,Bayern,Miesbach,Intensivmedizin,64,,,,,,,,,,,,Stufen,zugewiesen,
+,BY-S131,Krankenhaus Martha-Maria Nürnberg,Krankenhaus Martha-Maria Nürnberg,Bayern,Nürnberg,Intensivmedizin,64,,,,,,,,,Nürnberg,,,Stufen,zugewiesen,
+,BY-S141,Kreisklinik Ebersberg,Kreisklinik Ebersberg,Bayern,Ebersberg,Intensivmedizin,64,,,,,,,,,Ebersberg,,,Stufen,zugewiesen,
+,BY-S158,LA-Regio Kliniken Landshut,LA-Regio Kliniken Landshut,Bayern,Landshut,Intensivmedizin,64,,,,,,,,,Landshut,,,Stufen,zugewiesen,
+,BY-S164,München Klinik Bogenhausen,München Klinik Bogenhausen,Bayern,München,Intensivmedizin,64,,,,,,,,,München,,,Stufen,zugewiesen,
+,BY-S165,München Klinik Harlaching,München Klinik Harlaching,Bayern,München,Intensivmedizin,64,,,,,,,,,München,,,Stufen,zugewiesen,
+,BY-S167,München Klinik Schwabing,München Klinik Schwabing,Bayern,München,Intensivmedizin,64,,,,,,,,,München,,,Stufen,zugewiesen,
+,BY-S182,RoMed Klinik Wasserburg am Inn,RoMed Klinik Wasserburg am Inn,Bayern,Rosenheim,Intensivmedizin,64,,,,,,,,,Wasserburg a.Inn,,,Stufen,zugewiesen,
+,BY-S196,Schön Klinik Vogtareuth,Schön Klinik Vogtareuth,Bayern,Rosenheim,Intensivmedizin,64,,,,,,,,,Vogtareuth,,,Stufen,zugewiesen,
+,BY-S20,Augustinum Klinik München,Augustinum Klinik München,Bayern,München,Intensivmedizin,64,,,,,,,,,München,,,Stufen,zugewiesen,
+,BY-S200,St. Theresien-Krankenhaus Nürnberg,St. Theresien-Krankenhaus Nürnberg,Bayern,Nürnberg,Intensivmedizin,64,,,,,,,,,Nürnberg,,,Stufen,zugewiesen,
+,BY-S216,kbo-Isar-Amper-Klinikum München-Ost,kbo-Isar-Amper-Klinikum München-Ost,Bayern,München,Intensivmedizin,64,,,,,,,,,München,,,Stufen,zugewiesen,
+,BY-S26,Berufsgenossenschaftliche Unfallklinik,Berufsgenossenschaftliche Unfallklinik,Bayern,Garmisch-Partenkirchen,Intensivmedizin,64,,,,,,,,,,,,Stufen,zugewiesen,
+,BY-S33,DONAUISAR Klinikum Deggendorf,DONAUISAR Klinikum Deggendorf,Bayern,Deggendorf,Intensivmedizin,64,,,,,,,,,Deggendorf,,,Stufen,zugewiesen,
+,BY-S43,Evangelische Diakonissenanstalt Augsburg,Evangelische Diakonissenanstalt Augsburg,Bayern,Augsburg,Intensivmedizin,64,,,,,,,,,Augsburg,,,Stufen,zugewiesen,
+,BY-S66,Klinik Bogen,Klinik Bogen,Bayern,Straubing-Bogen,Intensivmedizin,64,,,,,,,,,Bogen,,,Stufen,zugewiesen,
+,BY-S70,Klinik Günzburg,Klinik Günzburg,Bayern,Günzburg,Intensivmedizin,64,,,,,,,,,Günzburg,,,Stufen,zugewiesen,
+,BY-S96,Klinikum Bayreuth,Klinikum Bayreuth,Bayern,Bayreuth,Intensivmedizin,64,,,,,,,,,Bayreuth,,,Stufen,zugewiesen,
+,BY-S97,"Klinikum Dritter Orden, München-Nymphenburg","Klinikum Dritter Orden, München-Nymphenburg",Bayern,München,Intensivmedizin,64,,,,,,,,,München,,,Stufen,zugewiesen,
+,BY-S99,Klinikum Forchheim,Klinikum Forchheim,Bayern,Forchheim,Intensivmedizin,64,,,,,,,,,Forchheim,,,Stufen,zugewiesen,

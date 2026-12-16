@@ -1,0 +1,6 @@
+IK,Standortnummer,Name_Krankenhaus,beantragender_Standort_Name,Bundesland,Kreis,Leistungsgruppe,Leistungsgruppe_Id,beantragte_Fallzahl,genehmigte_Fallzahl,Zuweisung_ab,Zuweisung_bis,Bemerkung,historische_fallzahl,mm_leistungsbereich,Mindestmenge_2027,Ort,lat,lon,Zuweisungstyp,status,intensiv_stufe
+260510381,771967000,Universitätsklinikum Essen AöR,Universitätsklinikum Essen,Nordrhein-Westfalen,Essen,Darmtransplantation,58,1,0,,,,,,,"Essen, Ruhr",51.43627,6.989787,Fallzahl,abgelehnt,
+260530103,772247000,Universitätsklinikum Bonn AöR,Universitätsklinikum Bonn - Campus Venusberg,Nordrhein-Westfalen,Bonn,Darmtransplantation,58,1,0,,,,,,,Bonn,50.70153,7.102468,Fallzahl,abgelehnt,
+260550131,772432000,Universitätskliniken Münster AöR,Universitätsklinikum Münster,Nordrhein-Westfalen,Münster,Darmtransplantation,58,5,4,,,,,,,"Münster, Westfalen",51.9612,7.595886,Fallzahl,zugewiesen,
+261600736,772874000,Universitätsklinikum Jena,"Universitätsklinikum Jena, Standort Jena Lobeda",Thüringen,Jena,Darmtransplantation,58,,1,,,,,,,Jena,50.88527,11.62147,Fallzahl,zugewiesen,
+260200013,773675000,Universitätsklinikum Hamburg-Eppendorf (UKE),Universitätsklinikum Hamburg-Eppendorf,Hamburg,Hamburg,Darmtransplantation,58,,1,,,,,,,Hamburg,53.58991,9.974762,Fallzahl,zugewiesen,

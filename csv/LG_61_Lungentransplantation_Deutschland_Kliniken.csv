@@ -1,0 +1,9 @@
+IK,Standortnummer,Name_Krankenhaus,beantragender_Standort_Name,Bundesland,Kreis,Leistungsgruppe,Leistungsgruppe_Id,beantragte_Fallzahl,genehmigte_Fallzahl,Zuweisung_ab,Zuweisung_bis,Bemerkung,historische_fallzahl,mm_leistungsbereich,Mindestmenge_2027,Ort,lat,lon,Zuweisungstyp,status,intensiv_stufe
+260570603,771056000,Herz- und Diabeteszentrum Nordrhein-Westfalen,Herz- und Diabeteszentrum Nordrhein-Westfalen,Nordrhein-Westfalen,Minden-Lübbecke,Lungentransplantation,61,10,11,,,,,,,Bad Oeynhausen,52.19184,8.795144,Fallzahl,zugewiesen,
+261000386,771261000,Universitätsklinikum des Saarlandes,Universitätsklinikum des Saarlandes,Saarland,Saarpfalz-Kreis,Lungentransplantation,61,,,,,,,,,"Homburg, Saar",49.30952,7.34514,Fallzahl,zugewiesen,
+260510381,771967000,Universitätsklinikum Essen AöR,Universitätsklinikum Essen,Nordrhein-Westfalen,Essen,Lungentransplantation,61,60,36,,,,,,,"Essen, Ruhr",51.43627,6.989787,Fallzahl,zugewiesen,
+260531730,772819000,Städt. Krankenhaus Köln-Merheim,Kliniken Köln - Krankenhaus Köln-Merheim,Nordrhein-Westfalen,Köln,Lungentransplantation,61,30,0,,,,,,,Köln,50.93828,7.053504,Fallzahl,abgelehnt,
+261600736,772874000,Universitätsklinikum Jena,"Universitätsklinikum Jena, Standort Jena Lobeda",Thüringen,Jena,Lungentransplantation,61,,11,,,,,,,Jena,50.88527,11.62147,Fallzahl,zugewiesen,
+260610279,773411000,Universitätsklinikum Gießen und Marburg Standort Gießen,Universitätsklinikum Gießen,Hessen,Landkreis Gießen,Lungentransplantation,61,,,,,,,,,"Gießen, Lahn",50.57655,8.664676,Fallzahl,zugewiesen,
+260530283,773491000,Universitätsklinikum Köln AöR,Uniklinik Köln,Nordrhein-Westfalen,Köln,Lungentransplantation,61,1,0,,,,,,,Köln,50.92331,6.917503,Fallzahl,abgelehnt,
+260200013,773675000,Universitätsklinikum Hamburg-Eppendorf (UKE),Universitätsklinikum Hamburg-Eppendorf,Hamburg,Hamburg,Lungentransplantation,61,,16,,,,,,,Hamburg,53.58991,9.974762,Fallzahl,zugewiesen,

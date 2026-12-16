@@ -1,0 +1,10 @@
+IK,Standortnummer,Name_Krankenhaus,beantragender_Standort_Name,Bundesland,Kreis,Leistungsgruppe,Leistungsgruppe_Id,beantragte_Fallzahl,genehmigte_Fallzahl,Zuweisung_ab,Zuweisung_bis,Bemerkung,historische_fallzahl,mm_leistungsbereich,Mindestmenge_2027,Ort,lat,lon,Zuweisungstyp,status,intensiv_stufe
+260570603,771056000,Herz- und Diabeteszentrum Nordrhein-Westfalen,Herz- und Diabeteszentrum Nordrhein-Westfalen,Nordrhein-Westfalen,Minden-Lübbecke,Herztransplantation,59,90,85,,,,,,,Bad Oeynhausen,52.19184,8.795144,Fallzahl,zugewiesen,
+260510381,771967000,Universitätsklinikum Essen AöR,Universitätsklinikum Essen,Nordrhein-Westfalen,Essen,Herztransplantation,59,20,10,,,,,,,"Essen, Ruhr",51.43627,6.989787,Fallzahl,zugewiesen,
+260530103,772247000,Universitätsklinikum Bonn AöR,Universitätsklinikum Bonn - Campus Venusberg,Nordrhein-Westfalen,Bonn,Herztransplantation,59,12,0,,,,,,,Bonn,50.70153,7.102468,Fallzahl,abgelehnt,
+260611862,772431000,Kerckhoff-Klinik,Kerckhoff-Klinik Bad Nauheim,Hessen,Wetteraukreis,Herztransplantation,59,,,,,,,,,Bad Nauheim,50.36981,8.742328,Fallzahl,zugewiesen,
+261600736,772874000,Universitätsklinikum Jena,"Universitätsklinikum Jena, Standort Jena Lobeda",Thüringen,Jena,Herztransplantation,59,,4,,,,,,,Jena,50.88527,11.62147,Fallzahl,zugewiesen,
+260510018,773410000,Universitätsklinikum Düsseldorf,Universitätsklinikum Düsseldorf,Nordrhein-Westfalen,Düsseldorf,Herztransplantation,59,45,30,,,,,,,Düsseldorf,51.19635,6.789506,Fallzahl,zugewiesen,
+260610279,773411000,Universitätsklinikum Gießen und Marburg Standort Gießen,Universitätsklinikum Gießen,Hessen,Landkreis Gießen,Herztransplantation,59,,,,,,,,,"Gießen, Lahn",50.57655,8.664676,Fallzahl,zugewiesen,
+260530283,773491000,Universitätsklinikum Köln AöR,Uniklinik Köln,Nordrhein-Westfalen,Köln,Herztransplantation,59,5,0,,,,,,,Köln,50.92331,6.917503,Fallzahl,abgelehnt,
+260200013,773675000,Universitätsklinikum Hamburg-Eppendorf (UKE),Universitätsklinikum Hamburg-Eppendorf,Hamburg,Hamburg,Herztransplantation,59,,30,,,,,,,Hamburg,53.58991,9.974762,Fallzahl,zugewiesen,
